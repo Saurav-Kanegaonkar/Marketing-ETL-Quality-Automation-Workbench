@@ -1,0 +1,221 @@
+action_id,entity_id,action_type,effort_hours,expected_lift_pct,status
+ACT0001,CAM031,prioritize,28,14.3,Complete
+ACT0002,CAM018,monitor,10,18.0,Ready
+ACT0003,CAM007,monitor,12,2.1,Ready
+ACT0004,CAM002,validate,5,23.0,In Review
+ACT0005,CAM034,automate,36,3.0,Proposed
+ACT0006,CAM032,automate,14,23.2,Proposed
+ACT0007,CAM011,automate,18,23.9,Proposed
+ACT0008,CAM015,automate,17,9.1,In Review
+ACT0009,CAM018,automate,2,16.6,In Review
+ACT0010,CAM031,automate,29,6.9,Proposed
+ACT0011,CAM006,escalate,43,10.1,Ready
+ACT0012,CAM017,document,37,16.5,Proposed
+ACT0013,CAM018,document,18,19.0,Proposed
+ACT0014,CAM012,document,31,7.3,Ready
+ACT0015,CAM008,escalate,38,13.5,Ready
+ACT0016,CAM005,document,2,10.1,Ready
+ACT0017,CAM023,document,11,2.2,Complete
+ACT0018,CAM010,prioritize,31,7.1,Complete
+ACT0019,CAM024,prioritize,42,23.2,Proposed
+ACT0020,CAM002,monitor,17,7.0,Complete
+ACT0021,CAM008,automate,23,6.7,Complete
+ACT0022,CAM005,document,36,18.4,In Review
+ACT0023,CAM006,document,17,22.7,Complete
+ACT0024,CAM007,escalate,15,16.2,Proposed
+ACT0025,CAM028,monitor,40,4.2,Ready
+ACT0026,CAM011,document,29,7.0,Complete
+ACT0027,CAM023,validate,3,14.7,Complete
+ACT0028,CAM014,escalate,18,23.9,Proposed
+ACT0029,CAM034,prioritize,15,17.7,In Review
+ACT0030,CAM020,monitor,8,13.0,Ready
+ACT0031,CAM011,escalate,37,5.9,Ready
+ACT0032,CAM021,document,17,14.0,Complete
+ACT0033,CAM018,prioritize,40,2.2,Complete
+ACT0034,CAM011,escalate,34,16.6,Ready
+ACT0035,CAM033,escalate,11,17.3,Proposed
+ACT0036,CAM011,monitor,30,12.9,Ready
+ACT0037,CAM003,escalate,19,5.9,Ready
+ACT0038,CAM004,prioritize,24,7.4,Proposed
+ACT0039,CAM026,validate,37,13.5,Ready
+ACT0040,CAM005,document,35,5.0,Complete
+ACT0041,CAM034,escalate,31,12.5,Ready
+ACT0042,CAM012,escalate,13,13.5,Complete
+ACT0043,CAM019,automate,27,4.0,Complete
+ACT0044,CAM007,escalate,28,5.2,In Review
+ACT0045,CAM018,automate,10,17.6,Complete
+ACT0046,CAM015,prioritize,4,10.3,Complete
+ACT0047,CAM011,escalate,3,23.7,Ready
+ACT0048,CAM004,monitor,37,13.4,Proposed
+ACT0049,CAM025,monitor,35,15.8,Proposed
+ACT0050,CAM033,validate,39,5.2,Complete
+ACT0051,CAM020,validate,20,12.6,Complete
+ACT0052,CAM033,validate,9,17.8,In Review
+ACT0053,CAM024,automate,37,21.0,Ready
+ACT0054,CAM017,escalate,34,6.6,Proposed
+ACT0055,CAM006,monitor,14,18.6,In Review
+ACT0056,CAM033,monitor,19,22.7,Proposed
+ACT0057,CAM028,escalate,40,6.9,Complete
+ACT0058,CAM034,monitor,7,11.1,Complete
+ACT0059,CAM028,document,26,6.9,Ready
+ACT0060,CAM009,automate,27,16.3,Complete
+ACT0061,CAM008,validate,5,11.0,In Review
+ACT0062,CAM023,escalate,39,13.4,Complete
+ACT0063,CAM007,escalate,7,16.6,Ready
+ACT0064,CAM029,automate,14,19.0,In Review
+ACT0065,CAM002,document,41,12.7,Ready
+ACT0066,CAM024,document,40,6.4,Proposed
+ACT0067,CAM014,validate,13,4.5,Proposed
+ACT0068,CAM035,document,23,5.5,Ready
+ACT0069,CAM027,document,38,17.6,Complete
+ACT0070,CAM007,prioritize,23,11.5,Ready
+ACT0071,CAM004,validate,12,18.6,Proposed
+ACT0072,CAM031,validate,12,8.0,Complete
+ACT0073,CAM003,prioritize,36,12.8,Complete
+ACT0074,CAM025,validate,43,5.6,Proposed
+ACT0075,CAM007,prioritize,8,6.4,Complete
+ACT0076,CAM016,validate,35,5.4,Complete
+ACT0077,CAM033,prioritize,41,15.7,Ready
+ACT0078,CAM006,prioritize,42,15.9,Ready
+ACT0079,CAM024,automate,24,22.0,Complete
+ACT0080,CAM022,prioritize,17,5.4,Proposed
+ACT0081,CAM035,prioritize,2,4.0,Complete
+ACT0082,CAM003,prioritize,26,20.2,Ready
+ACT0083,CAM034,monitor,30,17.5,In Review
+ACT0084,CAM029,escalate,31,23.5,Proposed
+ACT0085,CAM030,prioritize,40,23.7,In Review
+ACT0086,CAM012,monitor,31,20.0,Proposed
+ACT0087,CAM009,validate,19,13.5,Ready
+ACT0088,CAM010,monitor,20,2.0,In Review
+ACT0089,CAM029,prioritize,5,12.0,Ready
+ACT0090,CAM021,prioritize,2,2.3,Ready
+ACT0091,CAM005,automate,36,23.3,Ready
+ACT0092,CAM024,validate,41,23.1,Complete
+ACT0093,CAM036,automate,23,16.4,Complete
+ACT0094,CAM035,document,31,14.5,Proposed
+ACT0095,CAM025,automate,15,7.3,Complete
+ACT0096,CAM021,escalate,13,11.8,In Review
+ACT0097,CAM013,escalate,34,4.7,Proposed
+ACT0098,CAM024,escalate,27,13.9,Proposed
+ACT0099,CAM036,document,43,12.9,Proposed
+ACT0100,CAM015,automate,38,19.0,Ready
+ACT0101,CAM006,monitor,14,4.3,Ready
+ACT0102,CAM034,monitor,25,11.6,In Review
+ACT0103,CAM026,escalate,33,19.2,Ready
+ACT0104,CAM031,monitor,9,6.5,Ready
+ACT0105,CAM036,document,12,16.2,Complete
+ACT0106,CAM034,escalate,8,8.0,Ready
+ACT0107,CAM036,document,20,2.6,Ready
+ACT0108,CAM004,validate,35,15.1,In Review
+ACT0109,CAM029,escalate,26,15.2,In Review
+ACT0110,CAM029,monitor,43,10.5,Ready
+ACT0111,CAM003,document,17,19.4,Complete
+ACT0112,CAM009,validate,24,21.9,In Review
+ACT0113,CAM034,monitor,32,19.2,Complete
+ACT0114,CAM016,prioritize,8,12.0,Ready
+ACT0115,CAM009,validate,39,17.2,In Review
+ACT0116,CAM027,document,8,5.0,Complete
+ACT0117,CAM029,monitor,34,22.3,Proposed
+ACT0118,CAM029,validate,41,14.8,Ready
+ACT0119,CAM030,automate,26,19.1,In Review
+ACT0120,CAM032,escalate,18,17.9,Ready
+ACT0121,CAM035,automate,17,7.4,Proposed
+ACT0122,CAM004,document,16,10.3,Proposed
+ACT0123,CAM029,automate,18,6.9,In Review
+ACT0124,CAM016,document,3,10.3,In Review
+ACT0125,CAM015,automate,34,16.7,Ready
+ACT0126,CAM005,prioritize,18,10.8,Proposed
+ACT0127,CAM001,prioritize,18,4.5,Ready
+ACT0128,CAM036,automate,43,20.7,Complete
+ACT0129,CAM005,document,26,3.4,Proposed
+ACT0130,CAM002,escalate,5,9.5,In Review
+ACT0131,CAM026,document,28,7.2,Ready
+ACT0132,CAM032,document,20,7.3,In Review
+ACT0133,CAM025,monitor,7,3.8,Ready
+ACT0134,CAM007,document,24,20.7,Proposed
+ACT0135,CAM020,prioritize,24,3.9,In Review
+ACT0136,CAM019,validate,28,18.3,Complete
+ACT0137,CAM009,prioritize,22,11.0,Proposed
+ACT0138,CAM011,prioritize,41,22.7,Complete
+ACT0139,CAM030,automate,23,14.3,In Review
+ACT0140,CAM013,validate,42,23.3,Complete
+ACT0141,CAM033,escalate,41,12.8,Proposed
+ACT0142,CAM031,prioritize,28,7.4,Proposed
+ACT0143,CAM023,automate,43,2.3,Proposed
+ACT0144,CAM008,validate,17,6.7,In Review
+ACT0145,CAM006,escalate,39,4.2,In Review
+ACT0146,CAM011,escalate,11,16.7,In Review
+ACT0147,CAM017,validate,42,16.3,Proposed
+ACT0148,CAM020,automate,10,10.4,Proposed
+ACT0149,CAM027,validate,32,8.3,In Review
+ACT0150,CAM030,automate,16,6.3,Ready
+ACT0151,CAM005,document,31,11.7,In Review
+ACT0152,CAM011,prioritize,39,9.3,Ready
+ACT0153,CAM027,document,14,14.5,Proposed
+ACT0154,CAM019,validate,39,20.1,In Review
+ACT0155,CAM001,escalate,11,2.7,Proposed
+ACT0156,CAM023,validate,19,22.5,Ready
+ACT0157,CAM011,automate,37,11.7,Complete
+ACT0158,CAM006,automate,33,22.9,Proposed
+ACT0159,CAM023,document,32,9.9,Proposed
+ACT0160,CAM028,escalate,15,4.4,Proposed
+ACT0161,CAM003,escalate,26,12.2,Complete
+ACT0162,CAM007,monitor,37,17.6,In Review
+ACT0163,CAM003,prioritize,11,20.6,Ready
+ACT0164,CAM010,validate,14,14.2,Proposed
+ACT0165,CAM032,escalate,5,16.0,In Review
+ACT0166,CAM021,prioritize,36,23.8,In Review
+ACT0167,CAM019,document,29,13.7,Complete
+ACT0168,CAM008,validate,15,2.6,In Review
+ACT0169,CAM029,monitor,27,18.6,In Review
+ACT0170,CAM006,document,9,6.3,Ready
+ACT0171,CAM026,automate,26,11.2,Proposed
+ACT0172,CAM024,escalate,25,9.2,In Review
+ACT0173,CAM025,monitor,30,22.3,Proposed
+ACT0174,CAM010,monitor,22,23.9,Proposed
+ACT0175,CAM026,validate,12,21.1,Complete
+ACT0176,CAM007,escalate,4,10.2,Proposed
+ACT0177,CAM035,prioritize,23,12.3,Complete
+ACT0178,CAM022,monitor,32,14.2,Ready
+ACT0179,CAM008,monitor,22,22.4,Complete
+ACT0180,CAM028,validate,37,23.9,Ready
+ACT0181,CAM005,prioritize,20,22.7,In Review
+ACT0182,CAM011,escalate,14,3.7,Ready
+ACT0183,CAM007,document,25,20.3,Complete
+ACT0184,CAM007,automate,10,10.3,Proposed
+ACT0185,CAM006,document,42,21.9,Proposed
+ACT0186,CAM001,document,7,15.4,Complete
+ACT0187,CAM003,automate,16,4.2,Proposed
+ACT0188,CAM021,prioritize,26,7.1,In Review
+ACT0189,CAM009,escalate,25,17.8,Proposed
+ACT0190,CAM014,monitor,26,10.1,Ready
+ACT0191,CAM012,escalate,11,23.0,Ready
+ACT0192,CAM003,monitor,13,5.6,In Review
+ACT0193,CAM031,validate,5,13.0,Proposed
+ACT0194,CAM005,document,30,6.6,Ready
+ACT0195,CAM009,automate,21,2.0,Complete
+ACT0196,CAM010,escalate,40,19.0,Complete
+ACT0197,CAM021,prioritize,13,2.4,Ready
+ACT0198,CAM024,document,13,21.0,Ready
+ACT0199,CAM013,validate,8,10.5,Ready
+ACT0200,CAM011,validate,27,13.4,In Review
+ACT0201,CAM006,prioritize,11,5.9,Proposed
+ACT0202,CAM036,monitor,26,2.7,Proposed
+ACT0203,CAM026,validate,4,21.1,Ready
+ACT0204,CAM026,monitor,30,9.3,Proposed
+ACT0205,CAM011,validate,12,8.0,Proposed
+ACT0206,CAM014,monitor,7,16.0,In Review
+ACT0207,CAM003,document,23,13.4,Complete
+ACT0208,CAM013,validate,39,12.7,In Review
+ACT0209,CAM030,document,31,9.0,Proposed
+ACT0210,CAM034,monitor,34,16.3,Complete
+ACT0211,CAM024,escalate,32,2.1,In Review
+ACT0212,CAM028,escalate,22,9.3,In Review
+ACT0213,CAM021,escalate,40,2.6,Ready
+ACT0214,CAM034,escalate,31,9.5,In Review
+ACT0215,CAM032,escalate,41,16.3,Proposed
+ACT0216,CAM005,prioritize,14,18.2,Complete
+ACT0217,CAM023,monitor,5,7.7,Complete
+ACT0218,CAM033,automate,17,22.9,In Review
+ACT0219,CAM011,prioritize,4,18.4,Proposed
+ACT0220,CAM031,monitor,35,12.2,In Review

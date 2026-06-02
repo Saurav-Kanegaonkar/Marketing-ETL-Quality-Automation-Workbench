@@ -1,0 +1,26 @@
+entity_id,entity_name,segment,priority_score,avg_risk_score,avg_quality_score,estimated_impact
+CAM016,Campaign process 16,Strategic,106.46,53.0,78.2,933079
+CAM019,Campaign process 19,Strategic,97.27,51.2,79.6,826295
+CAM022,Campaign process 22,Strategic,93.36,47.5,82.0,814184
+CAM027,Campaign process 27,Watch,90.27,51.7,78.2,717385
+CAM034,Campaign process 34,Core,89.13,50.5,81.1,724929
+CAM004,Campaign process 4,Watch,87.55,50.1,79.9,700364
+CAM033,Campaign process 33,Growth,84.69,47.7,81.3,688408
+CAM015,Campaign process 15,Strategic,83.38,52.4,83.0,636216
+CAM010,Campaign process 10,Growth,82.99,50.5,80.2,634625
+CAM028,Campaign process 28,Strategic,82.11,49.0,80.7,638151
+CAM025,Campaign process 25,Core,81.50,50.7,80.1,612303
+CAM012,Campaign process 12,Growth,81.09,50.6,79.5,604473
+CAM031,Campaign process 31,Watch,80.03,52.6,81.5,581168
+CAM008,Campaign process 8,Watch,79.90,50.9,80.6,589735
+CAM009,Campaign process 9,Growth,79.67,51.2,81.5,587807
+CAM003,Campaign process 3,Watch,78.51,50.8,82.5,580251
+CAM014,Campaign process 14,Growth,78.43,45.5,81.7,621297
+CAM035,Campaign process 35,Growth,78.30,48.4,80.3,587807
+CAM001,Campaign process 1,Growth,78.25,52.0,81.5,561359
+CAM011,Campaign process 11,Strategic,77.28,48.9,80.6,570291
+CAM002,Campaign process 2,Strategic,76.57,51.4,81.0,540462
+CAM026,Campaign process 26,Core,76.21,50.1,80.1,542608
+CAM018,Campaign process 18,Watch,75.68,51.8,80.8,524044
+CAM023,Campaign process 23,Watch,72.99,50.0,80.1,498686
+CAM024,Campaign process 24,Core,72.81,50.1,80.9,499169
