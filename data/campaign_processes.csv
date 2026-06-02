@@ -1,0 +1,19 @@
+process_id,campaign_program,process_type,client_vertical,owner_team,scheduled_frequency,criticality,expected_input_rows,business_term
+MKP001,Telecom lifecycle program 01,Prospect file intake,Telecom,Data Processing,Weekly,Standard,372597,renewal propensity
+MKP002,Travel and Leisure lifecycle program 02,Trigger append,Travel and Leisure,Analytics,Daily,High,49773,response lift
+MKP003,Financial Services lifecycle program 03,Audience build,Financial Services,Reporting,Daily,High,167181,matchback attribution
+MKP004,Insurance lifecycle program 04,DWH load,Insurance,Client Success,Twice weekly,High,340115,response lift
+MKP005,Telecom lifecycle program 05,Client report,Telecom,Campaign Ops,Weekly,High,291625,net new households
+MKP006,Travel and Leisure lifecycle program 06,Prospect file intake,Travel and Leisure,Data Processing,Daily,High,71153,renewal propensity
+MKP007,Financial Services lifecycle program 07,Trigger append,Financial Services,Analytics,Daily,Standard,47851,net new households
+MKP008,Insurance lifecycle program 08,Audience build,Insurance,Reporting,Daily,Standard,383266,response lift
+MKP009,Telecom lifecycle program 09,DWH load,Telecom,Client Success,Daily,High,66296,renewal propensity
+MKP010,Travel and Leisure lifecycle program 10,Client report,Travel and Leisure,Campaign Ops,Twice weekly,High,91574,response lift
+MKP011,Financial Services lifecycle program 11,Prospect file intake,Financial Services,Data Processing,Weekly,High,115884,renewal propensity
+MKP012,Insurance lifecycle program 12,Trigger append,Insurance,Analytics,Daily,Mission Critical,321009,offer eligibility
+MKP013,Telecom lifecycle program 13,Audience build,Telecom,Reporting,Twice weekly,Standard,311829,matchback attribution
+MKP014,Travel and Leisure lifecycle program 14,DWH load,Travel and Leisure,Client Success,Twice weekly,Standard,179748,net new households
+MKP015,Financial Services lifecycle program 15,Client report,Financial Services,Campaign Ops,Weekly,High,211577,net new households
+MKP016,Insurance lifecycle program 16,Prospect file intake,Insurance,Data Processing,Daily,High,411763,renewal propensity
+MKP017,Telecom lifecycle program 17,Trigger append,Telecom,Analytics,Daily,High,308744,response lift
+MKP018,Travel and Leisure lifecycle program 18,Audience build,Travel and Leisure,Reporting,Weekly,Standard,344927,matchback attribution

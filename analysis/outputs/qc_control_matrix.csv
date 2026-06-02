@@ -1,0 +1,7 @@
+check_name,runs_checked,fail_count,critical_count,pass_rate_pct,evidence_owner,recommended_control
+critical_field_presence,219,21,1,90.4,Programmer Analyst,Add mandatory sign-off for critical_field_presence before report release.
+dedupe_key_uniqueness,219,28,1,87.2,Programmer Analyst,Add mandatory sign-off for dedupe_key_uniqueness before report release.
+dwh_load_completeness,219,48,13,78.1,Programmer Analyst,Add mandatory sign-off for dwh_load_completeness before report release.
+report_metric_tieout,219,22,5,90.0,Programmer Analyst,Add mandatory sign-off for report_metric_tieout before report release.
+row_count_reconciliation,219,72,18,67.1,Programmer Analyst,Add mandatory sign-off for row_count_reconciliation before report release.
+suppression_logic_review,219,16,3,92.7,Programmer Analyst,Add mandatory sign-off for suppression_logic_review before report release.

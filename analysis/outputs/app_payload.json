@@ -1,0 +1,541 @@
+{
+  "summary": {
+    "process_count": 18,
+    "run_count": 219,
+    "file_input_count": 657,
+    "qc_check_count": 1314,
+    "report_review_count": 75,
+    "wiki_page_count": 18,
+    "automation_candidate_count": 18,
+    "late_or_failed_runs": 59,
+    "qc_failure_count": 207,
+    "held_report_count": 36,
+    "total_hours_saved_weekly": 92.2,
+    "top_process": "Insurance lifecycle program 16",
+    "top_score": 235.4
+  },
+  "kpis": [
+    {
+      "label": "Process runs monitored",
+      "value": "219",
+      "detail": "scheduled jobs"
+    },
+    {
+      "label": "Late or failed runs",
+      "value": "59",
+      "detail": "need review"
+    },
+    {
+      "label": "QC failures found",
+      "value": "207",
+      "detail": "evidence items"
+    },
+    {
+      "label": "Weekly automation value",
+      "value": "92.2 hrs",
+      "detail": "candidate savings"
+    }
+  ],
+  "runStatusCounts": {
+    "Complete": 160,
+    "Late Complete": 56,
+    "Failed": 3
+  },
+  "schedulerCounts": {
+    "Control-M": 56,
+    "SQL Agent": 56,
+    "Autosys": 63,
+    "Airflow": 44
+  },
+  "topQueue": [
+    {
+      "process_id": "MKP016",
+      "campaign_program": "Insurance lifecycle program 16",
+      "process_type": "Prospect file intake",
+      "owner_team": "Data Processing",
+      "criticality": "High",
+      "runs_reviewed": 20,
+      "late_or_failed_runs": 9,
+      "qc_failures": 19,
+      "critical_qc_failures": 6,
+      "held_reports": 2,
+      "avg_row_variance_pct": 2.7,
+      "avg_lateness_minutes": 33.9,
+      "wiki_missing_steps": 4,
+      "automation_hours_saved_weekly": 7.3,
+      "priority_score": 235.4,
+      "risk_band": "Escalate",
+      "next_action": "Hold report release until metric tieout and DWH evidence are attached."
+    },
+    {
+      "process_id": "MKP002",
+      "campaign_program": "Travel and Leisure lifecycle program 02",
+      "process_type": "Trigger append",
+      "owner_team": "Analytics",
+      "criticality": "High",
+      "runs_reviewed": 20,
+      "late_or_failed_runs": 6,
+      "qc_failures": 23,
+      "critical_qc_failures": 4,
+      "held_reports": 4,
+      "avg_row_variance_pct": 3.6,
+      "avg_lateness_minutes": 22.1,
+      "wiki_missing_steps": 6,
+      "automation_hours_saved_weekly": 6.0,
+      "priority_score": 234.4,
+      "risk_band": "Escalate",
+      "next_action": "Hold report release until metric tieout and DWH evidence are attached."
+    },
+    {
+      "process_id": "MKP012",
+      "campaign_program": "Insurance lifecycle program 12",
+      "process_type": "Trigger append",
+      "owner_team": "Analytics",
+      "criticality": "Mission Critical",
+      "runs_reviewed": 20,
+      "late_or_failed_runs": 5,
+      "qc_failures": 18,
+      "critical_qc_failures": 5,
+      "held_reports": 8,
+      "avg_row_variance_pct": 2.4,
+      "avg_lateness_minutes": 30.9,
+      "wiki_missing_steps": 2,
+      "automation_hours_saved_weekly": 2.2,
+      "priority_score": 216.2,
+      "risk_band": "Escalate",
+      "next_action": "Hold report release until metric tieout and DWH evidence are attached."
+    },
+    {
+      "process_id": "MKP017",
+      "campaign_program": "Telecom lifecycle program 17",
+      "process_type": "Trigger append",
+      "owner_team": "Analytics",
+      "criticality": "High",
+      "runs_reviewed": 20,
+      "late_or_failed_runs": 3,
+      "qc_failures": 22,
+      "critical_qc_failures": 3,
+      "held_reports": 6,
+      "avg_row_variance_pct": 4.2,
+      "avg_lateness_minutes": 21.1,
+      "wiki_missing_steps": 1,
+      "automation_hours_saved_weekly": 6.8,
+      "priority_score": 191.9,
+      "risk_band": "Escalate",
+      "next_action": "Hold report release until metric tieout and DWH evidence are attached."
+    },
+    {
+      "process_id": "MKP008",
+      "campaign_program": "Insurance lifecycle program 08",
+      "process_type": "Audience build",
+      "owner_team": "Reporting",
+      "criticality": "Standard",
+      "runs_reviewed": 20,
+      "late_or_failed_runs": 8,
+      "qc_failures": 15,
+      "critical_qc_failures": 4,
+      "held_reports": 2,
+      "avg_row_variance_pct": 1.6,
+      "avg_lateness_minutes": 34.4,
+      "wiki_missing_steps": 1,
+      "automation_hours_saved_weekly": 3.7,
+      "priority_score": 180.3,
+      "risk_band": "Escalate",
+      "next_action": "Hold report release until metric tieout and DWH evidence are attached."
+    },
+    {
+      "process_id": "MKP009",
+      "campaign_program": "Telecom lifecycle program 09",
+      "process_type": "DWH load",
+      "owner_team": "Client Success",
+      "criticality": "High",
+      "runs_reviewed": 20,
+      "late_or_failed_runs": 5,
+      "qc_failures": 16,
+      "critical_qc_failures": 3,
+      "held_reports": 1,
+      "avg_row_variance_pct": 2.7,
+      "avg_lateness_minutes": 20.5,
+      "wiki_missing_steps": 2,
+      "automation_hours_saved_weekly": 5.7,
+      "priority_score": 160.3,
+      "risk_band": "Escalate",
+      "next_action": "Hold report release until metric tieout and DWH evidence are attached."
+    },
+    {
+      "process_id": "MKP007",
+      "campaign_program": "Financial Services lifecycle program 07",
+      "process_type": "Trigger append",
+      "owner_team": "Analytics",
+      "criticality": "Standard",
+      "runs_reviewed": 20,
+      "late_or_failed_runs": 4,
+      "qc_failures": 22,
+      "critical_qc_failures": 2,
+      "held_reports": 1,
+      "avg_row_variance_pct": 3.5,
+      "avg_lateness_minutes": 28.8,
+      "wiki_missing_steps": 4,
+      "automation_hours_saved_weekly": 2.4,
+      "priority_score": 159.5,
+      "risk_band": "Escalate",
+      "next_action": "Hold report release until metric tieout and DWH evidence are attached."
+    },
+    {
+      "process_id": "MKP006",
+      "campaign_program": "Travel and Leisure lifecycle program 06",
+      "process_type": "Prospect file intake",
+      "owner_team": "Data Processing",
+      "criticality": "High",
+      "runs_reviewed": 20,
+      "late_or_failed_runs": 5,
+      "qc_failures": 14,
+      "critical_qc_failures": 3,
+      "held_reports": 0,
+      "avg_row_variance_pct": 3.3,
+      "avg_lateness_minutes": 23.8,
+      "wiki_missing_steps": 3,
+      "automation_hours_saved_weekly": 3.3,
+      "priority_score": 147.1,
+      "risk_band": "Escalate",
+      "next_action": "Run QC drilldown and document root cause before the next scheduled job."
+    }
+  ],
+  "qcMatrix": [
+    {
+      "check_name": "critical_field_presence",
+      "runs_checked": 219,
+      "fail_count": 21,
+      "critical_count": 1,
+      "pass_rate_pct": 90.4,
+      "evidence_owner": "Programmer Analyst",
+      "recommended_control": "Add mandatory sign-off for critical_field_presence before report release."
+    },
+    {
+      "check_name": "dedupe_key_uniqueness",
+      "runs_checked": 219,
+      "fail_count": 28,
+      "critical_count": 1,
+      "pass_rate_pct": 87.2,
+      "evidence_owner": "Programmer Analyst",
+      "recommended_control": "Add mandatory sign-off for dedupe_key_uniqueness before report release."
+    },
+    {
+      "check_name": "dwh_load_completeness",
+      "runs_checked": 219,
+      "fail_count": 48,
+      "critical_count": 13,
+      "pass_rate_pct": 78.1,
+      "evidence_owner": "Programmer Analyst",
+      "recommended_control": "Add mandatory sign-off for dwh_load_completeness before report release."
+    },
+    {
+      "check_name": "report_metric_tieout",
+      "runs_checked": 219,
+      "fail_count": 22,
+      "critical_count": 5,
+      "pass_rate_pct": 90.0,
+      "evidence_owner": "Programmer Analyst",
+      "recommended_control": "Add mandatory sign-off for report_metric_tieout before report release."
+    },
+    {
+      "check_name": "row_count_reconciliation",
+      "runs_checked": 219,
+      "fail_count": 72,
+      "critical_count": 18,
+      "pass_rate_pct": 67.1,
+      "evidence_owner": "Programmer Analyst",
+      "recommended_control": "Add mandatory sign-off for row_count_reconciliation before report release."
+    },
+    {
+      "check_name": "suppression_logic_review",
+      "runs_checked": 219,
+      "fail_count": 16,
+      "critical_count": 3,
+      "pass_rate_pct": 92.7,
+      "evidence_owner": "Programmer Analyst",
+      "recommended_control": "Add mandatory sign-off for suppression_logic_review before report release."
+    }
+  ],
+  "reportHandoff": [
+    {
+      "report_id": "RPT-RUN-MKP002-20260420",
+      "run_id": "RUN-MKP002-20260420",
+      "process_id": "MKP002",
+      "report_name": "Travel and Leisure campaign performance workbook",
+      "tableau_extract_status": "Refreshed",
+      "metric_tieout_status": "Needs review",
+      "stakeholder_feedback": "Clarify suppression count",
+      "minor_enhancement": "Rename KPI label",
+      "release_decision": "Hold"
+    },
+    {
+      "report_id": "RPT-RUN-MKP002-20260423",
+      "run_id": "RUN-MKP002-20260423",
+      "process_id": "MKP002",
+      "report_name": "Travel and Leisure campaign performance workbook",
+      "tableau_extract_status": "Refreshed",
+      "metric_tieout_status": "Needs review",
+      "stakeholder_feedback": "Clarify suppression count",
+      "minor_enhancement": "Add prior-week variance",
+      "release_decision": "Hold"
+    },
+    {
+      "report_id": "RPT-RUN-MKP002-20260425",
+      "run_id": "RUN-MKP002-20260425",
+      "process_id": "MKP002",
+      "report_name": "Travel and Leisure campaign performance workbook",
+      "tableau_extract_status": "Refreshed",
+      "metric_tieout_status": "Needs review",
+      "stakeholder_feedback": "Add notes on match rate",
+      "minor_enhancement": "Add prior-week variance",
+      "release_decision": "Hold"
+    },
+    {
+      "report_id": "RPT-RUN-MKP002-20260503",
+      "run_id": "RUN-MKP002-20260503",
+      "process_id": "MKP002",
+      "report_name": "Travel and Leisure campaign performance workbook",
+      "tableau_extract_status": "Refreshed",
+      "metric_tieout_status": "Needs review",
+      "stakeholder_feedback": "Clarify suppression count",
+      "minor_enhancement": "Rename KPI label",
+      "release_decision": "Hold"
+    },
+    {
+      "report_id": "RPT-RUN-MKP003-20260430",
+      "run_id": "RUN-MKP003-20260430",
+      "process_id": "MKP003",
+      "report_name": "Financial Services campaign performance workbook",
+      "tableau_extract_status": "Refreshed",
+      "metric_tieout_status": "Needs review",
+      "stakeholder_feedback": "Clarify suppression count",
+      "minor_enhancement": "Add prior-week variance",
+      "release_decision": "Hold"
+    },
+    {
+      "report_id": "RPT-RUN-MKP003-20260503",
+      "run_id": "RUN-MKP003-20260503",
+      "process_id": "MKP003",
+      "report_name": "Financial Services campaign performance workbook",
+      "tableau_extract_status": "Refreshed",
+      "metric_tieout_status": "Needs review",
+      "stakeholder_feedback": "Hold for QC fix",
+      "minor_enhancement": "Rename KPI label",
+      "release_decision": "Hold"
+    },
+    {
+      "report_id": "RPT-RUN-MKP005-20260421",
+      "run_id": "RUN-MKP005-20260421",
+      "process_id": "MKP005",
+      "report_name": "Telecom campaign performance workbook",
+      "tableau_extract_status": "Refreshed",
+      "metric_tieout_status": "Needs review",
+      "stakeholder_feedback": "Hold for QC fix",
+      "minor_enhancement": "No change",
+      "release_decision": "Hold"
+    },
+    {
+      "report_id": "RPT-RUN-MKP005-20260505",
+      "run_id": "RUN-MKP005-20260505",
+      "process_id": "MKP005",
+      "report_name": "Telecom campaign performance workbook",
+      "tableau_extract_status": "Refreshed",
+      "metric_tieout_status": "Needs review",
+      "stakeholder_feedback": "Add notes on match rate",
+      "minor_enhancement": "Add campaign filter",
+      "release_decision": "Hold"
+    },
+    {
+      "report_id": "RPT-RUN-MKP007-20260509",
+      "run_id": "RUN-MKP007-20260509",
+      "process_id": "MKP007",
+      "report_name": "Financial Services campaign performance workbook",
+      "tableau_extract_status": "Refreshed",
+      "metric_tieout_status": "Needs review",
+      "stakeholder_feedback": "Clarify suppression count",
+      "minor_enhancement": "Add campaign filter",
+      "release_decision": "Hold"
+    },
+    {
+      "report_id": "RPT-RUN-MKP008-20260424",
+      "run_id": "RUN-MKP008-20260424",
+      "process_id": "MKP008",
+      "report_name": "Insurance campaign performance workbook",
+      "tableau_extract_status": "Refreshed",
+      "metric_tieout_status": "Needs review",
+      "stakeholder_feedback": "Clarify suppression count",
+      "minor_enhancement": "Add prior-week variance",
+      "release_decision": "Hold"
+    }
+  ],
+  "docAutomation": [
+    {
+      "process_id": "MKP002",
+      "wiki_page": "Trigger append SOP for Travel and Leisure",
+      "last_updated_days": 80,
+      "missing_steps": 6,
+      "manual_step": "Summarize report review notes for stakeholders",
+      "hours_saved_weekly": 6.0,
+      "defect_reduction_pct": 27.0,
+      "implementation_effort": "Low",
+      "queue_note": "Runbook gap is high, refresh documentation before automating."
+    },
+    {
+      "process_id": "MKP010",
+      "wiki_page": "Client report SOP for Travel and Leisure",
+      "last_updated_days": 67,
+      "missing_steps": 6,
+      "manual_step": "Compare row counts across input and DWH tables",
+      "hours_saved_weekly": 5.1,
+      "defect_reduction_pct": 27.4,
+      "implementation_effort": "Medium",
+      "queue_note": "Runbook gap is high, refresh documentation before automating."
+    },
+    {
+      "process_id": "MKP003",
+      "wiki_page": "Audience build SOP for Financial Services",
+      "last_updated_days": 75,
+      "missing_steps": 5,
+      "manual_step": "Summarize report review notes for stakeholders",
+      "hours_saved_weekly": 6.9,
+      "defect_reduction_pct": 28.8,
+      "implementation_effort": "Low",
+      "queue_note": "Runbook gap is high, refresh documentation before automating."
+    },
+    {
+      "process_id": "MKP014",
+      "wiki_page": "DWH load SOP for Travel and Leisure",
+      "last_updated_days": 62,
+      "missing_steps": 5,
+      "manual_step": "Copy QC exceptions into status email",
+      "hours_saved_weekly": 6.9,
+      "defect_reduction_pct": 9.9,
+      "implementation_effort": "High",
+      "queue_note": "Runbook gap is high, refresh documentation before automating."
+    },
+    {
+      "process_id": "MKP018",
+      "wiki_page": "Audience build SOP for Travel and Leisure",
+      "last_updated_days": 86,
+      "missing_steps": 5,
+      "manual_step": "Summarize report review notes for stakeholders",
+      "hours_saved_weekly": 5.9,
+      "defect_reduction_pct": 22.0,
+      "implementation_effort": "High",
+      "queue_note": "Runbook gap is high, refresh documentation before automating."
+    },
+    {
+      "process_id": "MKP016",
+      "wiki_page": "Prospect file intake SOP for Insurance",
+      "last_updated_days": 23,
+      "missing_steps": 4,
+      "manual_step": "Copy QC exceptions into status email",
+      "hours_saved_weekly": 7.3,
+      "defect_reduction_pct": 9.3,
+      "implementation_effort": "High",
+      "queue_note": "Runbook gap is high, refresh documentation before automating."
+    },
+    {
+      "process_id": "MKP001",
+      "wiki_page": "Prospect file intake SOP for Telecom",
+      "last_updated_days": 11,
+      "missing_steps": 4,
+      "manual_step": "Copy QC exceptions into status email",
+      "hours_saved_weekly": 5.1,
+      "defect_reduction_pct": 31.7,
+      "implementation_effort": "Medium",
+      "queue_note": "Runbook gap is high, refresh documentation before automating."
+    },
+    {
+      "process_id": "MKP007",
+      "wiki_page": "Trigger append SOP for Financial Services",
+      "last_updated_days": 43,
+      "missing_steps": 4,
+      "manual_step": "Summarize report review notes for stakeholders",
+      "hours_saved_weekly": 2.4,
+      "defect_reduction_pct": 20.4,
+      "implementation_effort": "Medium",
+      "queue_note": "Runbook gap is high, refresh documentation before automating."
+    },
+    {
+      "process_id": "MKP015",
+      "wiki_page": "Client report SOP for Financial Services",
+      "last_updated_days": 49,
+      "missing_steps": 3,
+      "manual_step": "Refresh Tableau extract and save evidence",
+      "hours_saved_weekly": 3.6,
+      "defect_reduction_pct": 16.1,
+      "implementation_effort": "Medium",
+      "queue_note": "Maintain in normal documentation review cadence."
+    }
+  ],
+  "processExamples": [
+    {
+      "process_id": "MKP001",
+      "campaign_program": "Telecom lifecycle program 01",
+      "process_type": "Prospect file intake",
+      "client_vertical": "Telecom",
+      "owner_team": "Data Processing",
+      "scheduled_frequency": "Weekly",
+      "criticality": "Standard",
+      "expected_input_rows": 372597,
+      "business_term": "renewal propensity"
+    },
+    {
+      "process_id": "MKP002",
+      "campaign_program": "Travel and Leisure lifecycle program 02",
+      "process_type": "Trigger append",
+      "client_vertical": "Travel and Leisure",
+      "owner_team": "Analytics",
+      "scheduled_frequency": "Daily",
+      "criticality": "High",
+      "expected_input_rows": 49773,
+      "business_term": "response lift"
+    },
+    {
+      "process_id": "MKP003",
+      "campaign_program": "Financial Services lifecycle program 03",
+      "process_type": "Audience build",
+      "client_vertical": "Financial Services",
+      "owner_team": "Reporting",
+      "scheduled_frequency": "Daily",
+      "criticality": "High",
+      "expected_input_rows": 167181,
+      "business_term": "matchback attribution"
+    },
+    {
+      "process_id": "MKP004",
+      "campaign_program": "Insurance lifecycle program 04",
+      "process_type": "DWH load",
+      "client_vertical": "Insurance",
+      "owner_team": "Client Success",
+      "scheduled_frequency": "Twice weekly",
+      "criticality": "High",
+      "expected_input_rows": 340115,
+      "business_term": "response lift"
+    },
+    {
+      "process_id": "MKP005",
+      "campaign_program": "Telecom lifecycle program 05",
+      "process_type": "Client report",
+      "client_vertical": "Telecom",
+      "owner_team": "Campaign Ops",
+      "scheduled_frequency": "Weekly",
+      "criticality": "High",
+      "expected_input_rows": 291625,
+      "business_term": "net new households"
+    },
+    {
+      "process_id": "MKP006",
+      "campaign_program": "Travel and Leisure lifecycle program 06",
+      "process_type": "Prospect file intake",
+      "client_vertical": "Travel and Leisure",
+      "owner_team": "Data Processing",
+      "scheduled_frequency": "Daily",
+      "criticality": "High",
+      "expected_input_rows": 71153,
+      "business_term": "renewal propensity"
+    }
+  ]
+}

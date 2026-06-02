@@ -1,0 +1,19 @@
+process_id,campaign_program,process_type,owner_team,criticality,runs_reviewed,late_or_failed_runs,qc_failures,critical_qc_failures,held_reports,avg_row_variance_pct,avg_lateness_minutes,wiki_missing_steps,automation_hours_saved_weekly,priority_score,risk_band,next_action
+MKP016,Insurance lifecycle program 16,Prospect file intake,Data Processing,High,20,9,19,6,2,2.7,33.9,4,7.3,235.4,Escalate,Hold report release until metric tieout and DWH evidence are attached.
+MKP002,Travel and Leisure lifecycle program 02,Trigger append,Analytics,High,20,6,23,4,4,3.6,22.1,6,6.0,234.4,Escalate,Hold report release until metric tieout and DWH evidence are attached.
+MKP012,Insurance lifecycle program 12,Trigger append,Analytics,Mission Critical,20,5,18,5,8,2.4,30.9,2,2.2,216.2,Escalate,Hold report release until metric tieout and DWH evidence are attached.
+MKP017,Telecom lifecycle program 17,Trigger append,Analytics,High,20,3,22,3,6,4.2,21.1,1,6.8,191.9,Escalate,Hold report release until metric tieout and DWH evidence are attached.
+MKP008,Insurance lifecycle program 08,Audience build,Reporting,Standard,20,8,15,4,2,1.6,34.4,1,3.7,180.3,Escalate,Hold report release until metric tieout and DWH evidence are attached.
+MKP009,Telecom lifecycle program 09,DWH load,Client Success,High,20,5,16,3,1,2.7,20.5,2,5.7,160.3,Escalate,Hold report release until metric tieout and DWH evidence are attached.
+MKP007,Financial Services lifecycle program 07,Trigger append,Analytics,Standard,20,4,22,2,1,3.5,28.8,4,2.4,159.5,Escalate,Hold report release until metric tieout and DWH evidence are attached.
+MKP006,Travel and Leisure lifecycle program 06,Prospect file intake,Data Processing,High,20,5,14,3,0,3.3,23.8,3,3.3,147.1,Escalate,Run QC drilldown and document root cause before the next scheduled job.
+MKP003,Financial Services lifecycle program 03,Audience build,Reporting,High,20,0,15,3,2,3.5,9.7,5,6.9,145.6,Escalate,Hold report release until metric tieout and DWH evidence are attached.
+MKP004,Insurance lifecycle program 04,DWH load,Client Success,High,6,4,8,1,0,3.2,46.4,2,5.7,128.6,Escalate,Add to weekly watchlist and automate the recurring row-count check.
+MKP010,Travel and Leisure lifecycle program 10,Client report,Campaign Ops,High,6,3,4,0,2,3.1,48.8,6,5.1,126.9,Escalate,Hold report release until metric tieout and DWH evidence are attached.
+MKP014,Travel and Leisure lifecycle program 14,DWH load,Client Success,Standard,6,1,6,2,2,3.5,31.5,5,6.9,123.2,Escalate,Hold report release until metric tieout and DWH evidence are attached.
+MKP018,Travel and Leisure lifecycle program 18,Audience build,Reporting,Standard,3,1,3,1,2,1.6,29.7,5,5.9,101.5,Escalate,Hold report release until metric tieout and DWH evidence are attached.
+MKP013,Telecom lifecycle program 13,Audience build,Reporting,Standard,6,2,7,1,1,4.3,26.3,3,3.4,100.4,Escalate,Hold report release until metric tieout and DWH evidence are attached.
+MKP015,Financial Services lifecycle program 15,Client report,Campaign Ops,High,3,0,4,3,1,4.5,3.7,3,3.6,96.3,Escalate,Hold report release until metric tieout and DWH evidence are attached.
+MKP005,Telecom lifecycle program 05,Client report,Campaign Ops,High,3,1,3,0,2,4.0,39.1,2,5.5,87.5,Escalate,Hold report release until metric tieout and DWH evidence are attached.
+MKP001,Telecom lifecycle program 01,Prospect file intake,Data Processing,Standard,3,1,4,0,0,5.3,20.7,4,5.1,78.0,Watch,Update the wiki runbook with exception handling and restart steps.
+MKP011,Financial Services lifecycle program 11,Prospect file intake,Data Processing,High,3,1,4,0,0,3.0,17.6,2,6.7,73.1,Watch,Add to weekly watchlist and automate the recurring row-count check.

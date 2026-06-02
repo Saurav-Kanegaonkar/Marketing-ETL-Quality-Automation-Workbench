@@ -1,0 +1,19 @@
+process_id,wiki_page,last_updated_days,missing_steps,manual_step,hours_saved_weekly,defect_reduction_pct,implementation_effort,queue_note
+MKP002,Trigger append SOP for Travel and Leisure,80,6,Summarize report review notes for stakeholders,6.0,27.0,Low,"Runbook gap is high, refresh documentation before automating."
+MKP010,Client report SOP for Travel and Leisure,67,6,Compare row counts across input and DWH tables,5.1,27.4,Medium,"Runbook gap is high, refresh documentation before automating."
+MKP003,Audience build SOP for Financial Services,75,5,Summarize report review notes for stakeholders,6.9,28.8,Low,"Runbook gap is high, refresh documentation before automating."
+MKP014,DWH load SOP for Travel and Leisure,62,5,Copy QC exceptions into status email,6.9,9.9,High,"Runbook gap is high, refresh documentation before automating."
+MKP018,Audience build SOP for Travel and Leisure,86,5,Summarize report review notes for stakeholders,5.9,22.0,High,"Runbook gap is high, refresh documentation before automating."
+MKP016,Prospect file intake SOP for Insurance,23,4,Copy QC exceptions into status email,7.3,9.3,High,"Runbook gap is high, refresh documentation before automating."
+MKP001,Prospect file intake SOP for Telecom,11,4,Copy QC exceptions into status email,5.1,31.7,Medium,"Runbook gap is high, refresh documentation before automating."
+MKP007,Trigger append SOP for Financial Services,43,4,Summarize report review notes for stakeholders,2.4,20.4,Medium,"Runbook gap is high, refresh documentation before automating."
+MKP015,Client report SOP for Financial Services,49,3,Refresh Tableau extract and save evidence,3.6,16.1,Medium,Maintain in normal documentation review cadence.
+MKP013,Audience build SOP for Telecom,33,3,Refresh Tableau extract and save evidence,3.4,19.6,High,Maintain in normal documentation review cadence.
+MKP006,Prospect file intake SOP for Travel and Leisure,29,3,Copy QC exceptions into status email,3.3,31.9,Low,Maintain in normal documentation review cadence.
+MKP011,Prospect file intake SOP for Financial Services,44,2,Refresh Tableau extract and save evidence,6.7,14.9,Low,Good automation candidate after current QC evidence is stable.
+MKP004,DWH load SOP for Insurance,91,2,Summarize report review notes for stakeholders,5.7,15.7,Medium,Good automation candidate after current QC evidence is stable.
+MKP009,DWH load SOP for Telecom,59,2,Refresh Tableau extract and save evidence,5.7,16.8,Low,Good automation candidate after current QC evidence is stable.
+MKP005,Client report SOP for Telecom,16,2,Summarize report review notes for stakeholders,5.5,11.9,Medium,Good automation candidate after current QC evidence is stable.
+MKP012,Trigger append SOP for Insurance,11,2,Summarize report review notes for stakeholders,2.2,12.1,Medium,Maintain in normal documentation review cadence.
+MKP017,Trigger append SOP for Telecom,40,1,Refresh Tableau extract and save evidence,6.8,32.0,High,Good automation candidate after current QC evidence is stable.
+MKP008,Audience build SOP for Insurance,60,1,Summarize report review notes for stakeholders,3.7,10.9,Medium,Maintain in normal documentation review cadence.

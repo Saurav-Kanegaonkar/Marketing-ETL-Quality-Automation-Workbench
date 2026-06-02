@@ -1,0 +1,15 @@
+{
+  "process_count": 18,
+  "run_count": 219,
+  "file_input_count": 657,
+  "qc_check_count": 1314,
+  "report_review_count": 75,
+  "wiki_page_count": 18,
+  "automation_candidate_count": 18,
+  "late_or_failed_runs": 59,
+  "qc_failure_count": 207,
+  "held_report_count": 36,
+  "total_hours_saved_weekly": 92.2,
+  "top_process": "Insurance lifecycle program 16",
+  "top_score": 235.4
+}

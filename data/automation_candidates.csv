@@ -1,0 +1,19 @@
+automation_id,process_id,manual_step,hours_saved_weekly,defect_reduction_pct,implementation_effort,suggested_owner
+AUTO-MKP001,MKP001,Copy QC exceptions into status email,5.1,31.7,Medium,Programmer Analyst
+AUTO-MKP002,MKP002,Summarize report review notes for stakeholders,6.0,27.0,Low,SQL Developer
+AUTO-MKP003,MKP003,Summarize report review notes for stakeholders,6.9,28.8,Low,SQL Developer
+AUTO-MKP004,MKP004,Summarize report review notes for stakeholders,5.7,15.7,Medium,SQL Developer
+AUTO-MKP005,MKP005,Summarize report review notes for stakeholders,5.5,11.9,Medium,Reporting Analyst
+AUTO-MKP006,MKP006,Copy QC exceptions into status email,3.3,31.9,Low,SQL Developer
+AUTO-MKP007,MKP007,Summarize report review notes for stakeholders,2.4,20.4,Medium,Programmer Analyst
+AUTO-MKP008,MKP008,Summarize report review notes for stakeholders,3.7,10.9,Medium,SQL Developer
+AUTO-MKP009,MKP009,Refresh Tableau extract and save evidence,5.7,16.8,Low,SQL Developer
+AUTO-MKP010,MKP010,Compare row counts across input and DWH tables,5.1,27.4,Medium,Reporting Analyst
+AUTO-MKP011,MKP011,Refresh Tableau extract and save evidence,6.7,14.9,Low,Reporting Analyst
+AUTO-MKP012,MKP012,Summarize report review notes for stakeholders,2.2,12.1,Medium,Reporting Analyst
+AUTO-MKP013,MKP013,Refresh Tableau extract and save evidence,3.4,19.6,High,Reporting Analyst
+AUTO-MKP014,MKP014,Copy QC exceptions into status email,6.9,9.9,High,SQL Developer
+AUTO-MKP015,MKP015,Refresh Tableau extract and save evidence,3.6,16.1,Medium,Programmer Analyst
+AUTO-MKP016,MKP016,Copy QC exceptions into status email,7.3,9.3,High,Reporting Analyst
+AUTO-MKP017,MKP017,Refresh Tableau extract and save evidence,6.8,32.0,High,Programmer Analyst
+AUTO-MKP018,MKP018,Summarize report review notes for stakeholders,5.9,22.0,High,Programmer Analyst

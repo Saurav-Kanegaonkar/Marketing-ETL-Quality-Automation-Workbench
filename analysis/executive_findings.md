@@ -2,14 +2,16 @@
 
 ## What I analyzed
 
-I joined 5,040 daily metric rows, 760 source events, and 220 action candidates for database marketing ETL monitoring, warehouse QC, campaign file intake, client reporting, and process documentation.
+I generated and scored 219 scheduled process runs, 657 file input records, 1314 QC checks, 75 report reviews, 18 wiki records, and 18 automation candidates for a synthetic database marketing operations environment.
 
 ## Findings
 
-- The highest-priority campaign process is CAM016 with a priority score of 106.46.
-- The top queue combines 53.0 average risk with 78.2 quality score and $933,079 estimated impact.
-- The strongest use case is turning repeated stakeholder questions into a ranked operating digest.
+- The highest-priority process is `Insurance lifecycle program 16` with a priority score of 235.4.
+- The top queue item combines 9 late or failed runs, 19 QC failures, 2 held reports, and 4 missing wiki steps.
+- The QC control with the lowest pass rate is `row_count_reconciliation`, which should be reviewed before report release decisions are automated.
+- The report handoff queue contains 36 held report decisions that need metric tieout or DWH evidence before external delivery.
+- The automation backlog estimates 92.2 weekly hours saved if recurring row-count comparison, QC summaries, Tableau refresh evidence, and stakeholder notes are automated.
 
 ## Recommendation
 
-Prioritize the top queue before scaling more dashboards. The project should help leaders decide which campaign process risks need action, validation, or monitoring.
+Use the run exception queue as the daily operating artifact, use the QC matrix as the evidence pack, and use the documentation automation board to reduce repeated manual review work without hiding control failures.

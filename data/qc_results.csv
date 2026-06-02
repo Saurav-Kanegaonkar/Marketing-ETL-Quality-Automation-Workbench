@@ -1,0 +1,1315 @@
+qc_id,run_id,process_id,check_name,passed,severity,owner,evidence_note
+QC-RUN-MKP001-20260421-row_count_reconciliation,RUN-MKP001-20260421,MKP001,row_count_reconciliation,No,Medium,Programmer Analyst,Investigate source file variance
+QC-RUN-MKP001-20260421-critical_field_presence,RUN-MKP001-20260421,MKP001,critical_field_presence,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP001-20260421-dedupe_key_uniqueness,RUN-MKP001-20260421,MKP001,dedupe_key_uniqueness,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP001-20260421-dwh_load_completeness,RUN-MKP001-20260421,MKP001,dwh_load_completeness,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP001-20260421-suppression_logic_review,RUN-MKP001-20260421,MKP001,suppression_logic_review,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP001-20260421-report_metric_tieout,RUN-MKP001-20260421,MKP001,report_metric_tieout,No,High,Reporting Analyst,Confirm business rule before report release
+QC-RUN-MKP001-20260428-row_count_reconciliation,RUN-MKP001-20260428,MKP001,row_count_reconciliation,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP001-20260428-critical_field_presence,RUN-MKP001-20260428,MKP001,critical_field_presence,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP001-20260428-dedupe_key_uniqueness,RUN-MKP001-20260428,MKP001,dedupe_key_uniqueness,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP001-20260428-dwh_load_completeness,RUN-MKP001-20260428,MKP001,dwh_load_completeness,No,Medium,Programmer Analyst,Update wiki with exception handling step
+QC-RUN-MKP001-20260428-suppression_logic_review,RUN-MKP001-20260428,MKP001,suppression_logic_review,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP001-20260428-report_metric_tieout,RUN-MKP001-20260428,MKP001,report_metric_tieout,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP001-20260505-row_count_reconciliation,RUN-MKP001-20260505,MKP001,row_count_reconciliation,No,Medium,SQL Developer,Confirm business rule before report release
+QC-RUN-MKP001-20260505-critical_field_presence,RUN-MKP001-20260505,MKP001,critical_field_presence,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP001-20260505-dedupe_key_uniqueness,RUN-MKP001-20260505,MKP001,dedupe_key_uniqueness,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP001-20260505-dwh_load_completeness,RUN-MKP001-20260505,MKP001,dwh_load_completeness,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP001-20260505-suppression_logic_review,RUN-MKP001-20260505,MKP001,suppression_logic_review,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP001-20260505-report_metric_tieout,RUN-MKP001-20260505,MKP001,report_metric_tieout,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP002-20260420-row_count_reconciliation,RUN-MKP002-20260420,MKP002,row_count_reconciliation,No,Medium,Programmer Analyst,Rerun DWH load and capture tieout
+QC-RUN-MKP002-20260420-critical_field_presence,RUN-MKP002-20260420,MKP002,critical_field_presence,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP002-20260420-dedupe_key_uniqueness,RUN-MKP002-20260420,MKP002,dedupe_key_uniqueness,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP002-20260420-dwh_load_completeness,RUN-MKP002-20260420,MKP002,dwh_load_completeness,No,High,SQL Developer,Investigate source file variance
+QC-RUN-MKP002-20260420-suppression_logic_review,RUN-MKP002-20260420,MKP002,suppression_logic_review,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP002-20260420-report_metric_tieout,RUN-MKP002-20260420,MKP002,report_metric_tieout,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP002-20260421-row_count_reconciliation,RUN-MKP002-20260421,MKP002,row_count_reconciliation,No,High,Reporting Analyst,Investigate source file variance
+QC-RUN-MKP002-20260421-critical_field_presence,RUN-MKP002-20260421,MKP002,critical_field_presence,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP002-20260421-dedupe_key_uniqueness,RUN-MKP002-20260421,MKP002,dedupe_key_uniqueness,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP002-20260421-dwh_load_completeness,RUN-MKP002-20260421,MKP002,dwh_load_completeness,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP002-20260421-suppression_logic_review,RUN-MKP002-20260421,MKP002,suppression_logic_review,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP002-20260421-report_metric_tieout,RUN-MKP002-20260421,MKP002,report_metric_tieout,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP002-20260422-row_count_reconciliation,RUN-MKP002-20260422,MKP002,row_count_reconciliation,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP002-20260422-critical_field_presence,RUN-MKP002-20260422,MKP002,critical_field_presence,No,Critical,Reporting Analyst,Confirm business rule before report release
+QC-RUN-MKP002-20260422-dedupe_key_uniqueness,RUN-MKP002-20260422,MKP002,dedupe_key_uniqueness,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP002-20260422-dwh_load_completeness,RUN-MKP002-20260422,MKP002,dwh_load_completeness,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP002-20260422-suppression_logic_review,RUN-MKP002-20260422,MKP002,suppression_logic_review,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP002-20260422-report_metric_tieout,RUN-MKP002-20260422,MKP002,report_metric_tieout,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP002-20260423-row_count_reconciliation,RUN-MKP002-20260423,MKP002,row_count_reconciliation,No,High,SQL Developer,Rerun DWH load and capture tieout
+QC-RUN-MKP002-20260423-critical_field_presence,RUN-MKP002-20260423,MKP002,critical_field_presence,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP002-20260423-dedupe_key_uniqueness,RUN-MKP002-20260423,MKP002,dedupe_key_uniqueness,No,High,SQL Developer,Rerun DWH load and capture tieout
+QC-RUN-MKP002-20260423-dwh_load_completeness,RUN-MKP002-20260423,MKP002,dwh_load_completeness,No,High,Reporting Analyst,Update wiki with exception handling step
+QC-RUN-MKP002-20260423-suppression_logic_review,RUN-MKP002-20260423,MKP002,suppression_logic_review,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP002-20260423-report_metric_tieout,RUN-MKP002-20260423,MKP002,report_metric_tieout,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP002-20260424-row_count_reconciliation,RUN-MKP002-20260424,MKP002,row_count_reconciliation,No,Medium,SQL Developer,Investigate source file variance
+QC-RUN-MKP002-20260424-critical_field_presence,RUN-MKP002-20260424,MKP002,critical_field_presence,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP002-20260424-dedupe_key_uniqueness,RUN-MKP002-20260424,MKP002,dedupe_key_uniqueness,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP002-20260424-dwh_load_completeness,RUN-MKP002-20260424,MKP002,dwh_load_completeness,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP002-20260424-suppression_logic_review,RUN-MKP002-20260424,MKP002,suppression_logic_review,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP002-20260424-report_metric_tieout,RUN-MKP002-20260424,MKP002,report_metric_tieout,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP002-20260425-row_count_reconciliation,RUN-MKP002-20260425,MKP002,row_count_reconciliation,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP002-20260425-critical_field_presence,RUN-MKP002-20260425,MKP002,critical_field_presence,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP002-20260425-dedupe_key_uniqueness,RUN-MKP002-20260425,MKP002,dedupe_key_uniqueness,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP002-20260425-dwh_load_completeness,RUN-MKP002-20260425,MKP002,dwh_load_completeness,No,High,SQL Developer,Update wiki with exception handling step
+QC-RUN-MKP002-20260425-suppression_logic_review,RUN-MKP002-20260425,MKP002,suppression_logic_review,No,Medium,Programmer Analyst,Rerun DWH load and capture tieout
+QC-RUN-MKP002-20260425-report_metric_tieout,RUN-MKP002-20260425,MKP002,report_metric_tieout,No,Medium,Reporting Analyst,Investigate source file variance
+QC-RUN-MKP002-20260426-row_count_reconciliation,RUN-MKP002-20260426,MKP002,row_count_reconciliation,No,Medium,SQL Developer,Confirm business rule before report release
+QC-RUN-MKP002-20260426-critical_field_presence,RUN-MKP002-20260426,MKP002,critical_field_presence,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP002-20260426-dedupe_key_uniqueness,RUN-MKP002-20260426,MKP002,dedupe_key_uniqueness,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP002-20260426-dwh_load_completeness,RUN-MKP002-20260426,MKP002,dwh_load_completeness,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP002-20260426-suppression_logic_review,RUN-MKP002-20260426,MKP002,suppression_logic_review,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP002-20260426-report_metric_tieout,RUN-MKP002-20260426,MKP002,report_metric_tieout,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP002-20260427-row_count_reconciliation,RUN-MKP002-20260427,MKP002,row_count_reconciliation,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP002-20260427-critical_field_presence,RUN-MKP002-20260427,MKP002,critical_field_presence,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP002-20260427-dedupe_key_uniqueness,RUN-MKP002-20260427,MKP002,dedupe_key_uniqueness,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP002-20260427-dwh_load_completeness,RUN-MKP002-20260427,MKP002,dwh_load_completeness,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP002-20260427-suppression_logic_review,RUN-MKP002-20260427,MKP002,suppression_logic_review,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP002-20260427-report_metric_tieout,RUN-MKP002-20260427,MKP002,report_metric_tieout,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP002-20260428-row_count_reconciliation,RUN-MKP002-20260428,MKP002,row_count_reconciliation,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP002-20260428-critical_field_presence,RUN-MKP002-20260428,MKP002,critical_field_presence,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP002-20260428-dedupe_key_uniqueness,RUN-MKP002-20260428,MKP002,dedupe_key_uniqueness,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP002-20260428-dwh_load_completeness,RUN-MKP002-20260428,MKP002,dwh_load_completeness,No,High,SQL Developer,Confirm business rule before report release
+QC-RUN-MKP002-20260428-suppression_logic_review,RUN-MKP002-20260428,MKP002,suppression_logic_review,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP002-20260428-report_metric_tieout,RUN-MKP002-20260428,MKP002,report_metric_tieout,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP002-20260429-row_count_reconciliation,RUN-MKP002-20260429,MKP002,row_count_reconciliation,No,Critical,Reporting Analyst,Confirm business rule before report release
+QC-RUN-MKP002-20260429-critical_field_presence,RUN-MKP002-20260429,MKP002,critical_field_presence,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP002-20260429-dedupe_key_uniqueness,RUN-MKP002-20260429,MKP002,dedupe_key_uniqueness,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP002-20260429-dwh_load_completeness,RUN-MKP002-20260429,MKP002,dwh_load_completeness,No,High,SQL Developer,Update wiki with exception handling step
+QC-RUN-MKP002-20260429-suppression_logic_review,RUN-MKP002-20260429,MKP002,suppression_logic_review,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP002-20260429-report_metric_tieout,RUN-MKP002-20260429,MKP002,report_metric_tieout,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP002-20260430-row_count_reconciliation,RUN-MKP002-20260430,MKP002,row_count_reconciliation,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP002-20260430-critical_field_presence,RUN-MKP002-20260430,MKP002,critical_field_presence,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP002-20260430-dedupe_key_uniqueness,RUN-MKP002-20260430,MKP002,dedupe_key_uniqueness,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP002-20260430-dwh_load_completeness,RUN-MKP002-20260430,MKP002,dwh_load_completeness,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP002-20260430-suppression_logic_review,RUN-MKP002-20260430,MKP002,suppression_logic_review,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP002-20260430-report_metric_tieout,RUN-MKP002-20260430,MKP002,report_metric_tieout,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP002-20260501-row_count_reconciliation,RUN-MKP002-20260501,MKP002,row_count_reconciliation,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP002-20260501-critical_field_presence,RUN-MKP002-20260501,MKP002,critical_field_presence,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP002-20260501-dedupe_key_uniqueness,RUN-MKP002-20260501,MKP002,dedupe_key_uniqueness,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP002-20260501-dwh_load_completeness,RUN-MKP002-20260501,MKP002,dwh_load_completeness,No,High,Programmer Analyst,Investigate source file variance
+QC-RUN-MKP002-20260501-suppression_logic_review,RUN-MKP002-20260501,MKP002,suppression_logic_review,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP002-20260501-report_metric_tieout,RUN-MKP002-20260501,MKP002,report_metric_tieout,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP002-20260502-row_count_reconciliation,RUN-MKP002-20260502,MKP002,row_count_reconciliation,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP002-20260502-critical_field_presence,RUN-MKP002-20260502,MKP002,critical_field_presence,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP002-20260502-dedupe_key_uniqueness,RUN-MKP002-20260502,MKP002,dedupe_key_uniqueness,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP002-20260502-dwh_load_completeness,RUN-MKP002-20260502,MKP002,dwh_load_completeness,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP002-20260502-suppression_logic_review,RUN-MKP002-20260502,MKP002,suppression_logic_review,No,Critical,SQL Developer,Update wiki with exception handling step
+QC-RUN-MKP002-20260502-report_metric_tieout,RUN-MKP002-20260502,MKP002,report_metric_tieout,No,Medium,SQL Developer,Confirm business rule before report release
+QC-RUN-MKP002-20260503-row_count_reconciliation,RUN-MKP002-20260503,MKP002,row_count_reconciliation,No,High,SQL Developer,Update wiki with exception handling step
+QC-RUN-MKP002-20260503-critical_field_presence,RUN-MKP002-20260503,MKP002,critical_field_presence,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP002-20260503-dedupe_key_uniqueness,RUN-MKP002-20260503,MKP002,dedupe_key_uniqueness,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP002-20260503-dwh_load_completeness,RUN-MKP002-20260503,MKP002,dwh_load_completeness,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP002-20260503-suppression_logic_review,RUN-MKP002-20260503,MKP002,suppression_logic_review,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP002-20260503-report_metric_tieout,RUN-MKP002-20260503,MKP002,report_metric_tieout,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP002-20260504-row_count_reconciliation,RUN-MKP002-20260504,MKP002,row_count_reconciliation,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP002-20260504-critical_field_presence,RUN-MKP002-20260504,MKP002,critical_field_presence,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP002-20260504-dedupe_key_uniqueness,RUN-MKP002-20260504,MKP002,dedupe_key_uniqueness,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP002-20260504-dwh_load_completeness,RUN-MKP002-20260504,MKP002,dwh_load_completeness,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP002-20260504-suppression_logic_review,RUN-MKP002-20260504,MKP002,suppression_logic_review,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP002-20260504-report_metric_tieout,RUN-MKP002-20260504,MKP002,report_metric_tieout,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP002-20260505-row_count_reconciliation,RUN-MKP002-20260505,MKP002,row_count_reconciliation,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP002-20260505-critical_field_presence,RUN-MKP002-20260505,MKP002,critical_field_presence,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP002-20260505-dedupe_key_uniqueness,RUN-MKP002-20260505,MKP002,dedupe_key_uniqueness,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP002-20260505-dwh_load_completeness,RUN-MKP002-20260505,MKP002,dwh_load_completeness,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP002-20260505-suppression_logic_review,RUN-MKP002-20260505,MKP002,suppression_logic_review,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP002-20260505-report_metric_tieout,RUN-MKP002-20260505,MKP002,report_metric_tieout,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP002-20260506-row_count_reconciliation,RUN-MKP002-20260506,MKP002,row_count_reconciliation,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP002-20260506-critical_field_presence,RUN-MKP002-20260506,MKP002,critical_field_presence,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP002-20260506-dedupe_key_uniqueness,RUN-MKP002-20260506,MKP002,dedupe_key_uniqueness,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP002-20260506-dwh_load_completeness,RUN-MKP002-20260506,MKP002,dwh_load_completeness,No,Medium,Programmer Analyst,Update wiki with exception handling step
+QC-RUN-MKP002-20260506-suppression_logic_review,RUN-MKP002-20260506,MKP002,suppression_logic_review,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP002-20260506-report_metric_tieout,RUN-MKP002-20260506,MKP002,report_metric_tieout,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP002-20260507-row_count_reconciliation,RUN-MKP002-20260507,MKP002,row_count_reconciliation,No,Medium,SQL Developer,Investigate source file variance
+QC-RUN-MKP002-20260507-critical_field_presence,RUN-MKP002-20260507,MKP002,critical_field_presence,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP002-20260507-dedupe_key_uniqueness,RUN-MKP002-20260507,MKP002,dedupe_key_uniqueness,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP002-20260507-dwh_load_completeness,RUN-MKP002-20260507,MKP002,dwh_load_completeness,No,Critical,SQL Developer,Update wiki with exception handling step
+QC-RUN-MKP002-20260507-suppression_logic_review,RUN-MKP002-20260507,MKP002,suppression_logic_review,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP002-20260507-report_metric_tieout,RUN-MKP002-20260507,MKP002,report_metric_tieout,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP002-20260508-row_count_reconciliation,RUN-MKP002-20260508,MKP002,row_count_reconciliation,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP002-20260508-critical_field_presence,RUN-MKP002-20260508,MKP002,critical_field_presence,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP002-20260508-dedupe_key_uniqueness,RUN-MKP002-20260508,MKP002,dedupe_key_uniqueness,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP002-20260508-dwh_load_completeness,RUN-MKP002-20260508,MKP002,dwh_load_completeness,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP002-20260508-suppression_logic_review,RUN-MKP002-20260508,MKP002,suppression_logic_review,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP002-20260508-report_metric_tieout,RUN-MKP002-20260508,MKP002,report_metric_tieout,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP002-20260509-row_count_reconciliation,RUN-MKP002-20260509,MKP002,row_count_reconciliation,No,Medium,Reporting Analyst,Confirm business rule before report release
+QC-RUN-MKP002-20260509-critical_field_presence,RUN-MKP002-20260509,MKP002,critical_field_presence,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP002-20260509-dedupe_key_uniqueness,RUN-MKP002-20260509,MKP002,dedupe_key_uniqueness,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP002-20260509-dwh_load_completeness,RUN-MKP002-20260509,MKP002,dwh_load_completeness,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP002-20260509-suppression_logic_review,RUN-MKP002-20260509,MKP002,suppression_logic_review,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP002-20260509-report_metric_tieout,RUN-MKP002-20260509,MKP002,report_metric_tieout,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP003-20260420-row_count_reconciliation,RUN-MKP003-20260420,MKP003,row_count_reconciliation,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP003-20260420-critical_field_presence,RUN-MKP003-20260420,MKP003,critical_field_presence,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP003-20260420-dedupe_key_uniqueness,RUN-MKP003-20260420,MKP003,dedupe_key_uniqueness,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP003-20260420-dwh_load_completeness,RUN-MKP003-20260420,MKP003,dwh_load_completeness,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP003-20260420-suppression_logic_review,RUN-MKP003-20260420,MKP003,suppression_logic_review,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP003-20260420-report_metric_tieout,RUN-MKP003-20260420,MKP003,report_metric_tieout,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP003-20260421-row_count_reconciliation,RUN-MKP003-20260421,MKP003,row_count_reconciliation,No,High,Programmer Analyst,Update wiki with exception handling step
+QC-RUN-MKP003-20260421-critical_field_presence,RUN-MKP003-20260421,MKP003,critical_field_presence,No,Medium,Programmer Analyst,Update wiki with exception handling step
+QC-RUN-MKP003-20260421-dedupe_key_uniqueness,RUN-MKP003-20260421,MKP003,dedupe_key_uniqueness,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP003-20260421-dwh_load_completeness,RUN-MKP003-20260421,MKP003,dwh_load_completeness,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP003-20260421-suppression_logic_review,RUN-MKP003-20260421,MKP003,suppression_logic_review,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP003-20260421-report_metric_tieout,RUN-MKP003-20260421,MKP003,report_metric_tieout,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP003-20260422-row_count_reconciliation,RUN-MKP003-20260422,MKP003,row_count_reconciliation,No,High,Reporting Analyst,Rerun DWH load and capture tieout
+QC-RUN-MKP003-20260422-critical_field_presence,RUN-MKP003-20260422,MKP003,critical_field_presence,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP003-20260422-dedupe_key_uniqueness,RUN-MKP003-20260422,MKP003,dedupe_key_uniqueness,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP003-20260422-dwh_load_completeness,RUN-MKP003-20260422,MKP003,dwh_load_completeness,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP003-20260422-suppression_logic_review,RUN-MKP003-20260422,MKP003,suppression_logic_review,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP003-20260422-report_metric_tieout,RUN-MKP003-20260422,MKP003,report_metric_tieout,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP003-20260423-row_count_reconciliation,RUN-MKP003-20260423,MKP003,row_count_reconciliation,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP003-20260423-critical_field_presence,RUN-MKP003-20260423,MKP003,critical_field_presence,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP003-20260423-dedupe_key_uniqueness,RUN-MKP003-20260423,MKP003,dedupe_key_uniqueness,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP003-20260423-dwh_load_completeness,RUN-MKP003-20260423,MKP003,dwh_load_completeness,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP003-20260423-suppression_logic_review,RUN-MKP003-20260423,MKP003,suppression_logic_review,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP003-20260423-report_metric_tieout,RUN-MKP003-20260423,MKP003,report_metric_tieout,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP003-20260424-row_count_reconciliation,RUN-MKP003-20260424,MKP003,row_count_reconciliation,No,Medium,SQL Developer,Update wiki with exception handling step
+QC-RUN-MKP003-20260424-critical_field_presence,RUN-MKP003-20260424,MKP003,critical_field_presence,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP003-20260424-dedupe_key_uniqueness,RUN-MKP003-20260424,MKP003,dedupe_key_uniqueness,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP003-20260424-dwh_load_completeness,RUN-MKP003-20260424,MKP003,dwh_load_completeness,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP003-20260424-suppression_logic_review,RUN-MKP003-20260424,MKP003,suppression_logic_review,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP003-20260424-report_metric_tieout,RUN-MKP003-20260424,MKP003,report_metric_tieout,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP003-20260425-row_count_reconciliation,RUN-MKP003-20260425,MKP003,row_count_reconciliation,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP003-20260425-critical_field_presence,RUN-MKP003-20260425,MKP003,critical_field_presence,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP003-20260425-dedupe_key_uniqueness,RUN-MKP003-20260425,MKP003,dedupe_key_uniqueness,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP003-20260425-dwh_load_completeness,RUN-MKP003-20260425,MKP003,dwh_load_completeness,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP003-20260425-suppression_logic_review,RUN-MKP003-20260425,MKP003,suppression_logic_review,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP003-20260425-report_metric_tieout,RUN-MKP003-20260425,MKP003,report_metric_tieout,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP003-20260426-row_count_reconciliation,RUN-MKP003-20260426,MKP003,row_count_reconciliation,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP003-20260426-critical_field_presence,RUN-MKP003-20260426,MKP003,critical_field_presence,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP003-20260426-dedupe_key_uniqueness,RUN-MKP003-20260426,MKP003,dedupe_key_uniqueness,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP003-20260426-dwh_load_completeness,RUN-MKP003-20260426,MKP003,dwh_load_completeness,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP003-20260426-suppression_logic_review,RUN-MKP003-20260426,MKP003,suppression_logic_review,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP003-20260426-report_metric_tieout,RUN-MKP003-20260426,MKP003,report_metric_tieout,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP003-20260427-row_count_reconciliation,RUN-MKP003-20260427,MKP003,row_count_reconciliation,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP003-20260427-critical_field_presence,RUN-MKP003-20260427,MKP003,critical_field_presence,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP003-20260427-dedupe_key_uniqueness,RUN-MKP003-20260427,MKP003,dedupe_key_uniqueness,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP003-20260427-dwh_load_completeness,RUN-MKP003-20260427,MKP003,dwh_load_completeness,No,High,SQL Developer,Investigate source file variance
+QC-RUN-MKP003-20260427-suppression_logic_review,RUN-MKP003-20260427,MKP003,suppression_logic_review,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP003-20260427-report_metric_tieout,RUN-MKP003-20260427,MKP003,report_metric_tieout,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP003-20260428-row_count_reconciliation,RUN-MKP003-20260428,MKP003,row_count_reconciliation,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP003-20260428-critical_field_presence,RUN-MKP003-20260428,MKP003,critical_field_presence,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP003-20260428-dedupe_key_uniqueness,RUN-MKP003-20260428,MKP003,dedupe_key_uniqueness,No,High,SQL Developer,Confirm business rule before report release
+QC-RUN-MKP003-20260428-dwh_load_completeness,RUN-MKP003-20260428,MKP003,dwh_load_completeness,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP003-20260428-suppression_logic_review,RUN-MKP003-20260428,MKP003,suppression_logic_review,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP003-20260428-report_metric_tieout,RUN-MKP003-20260428,MKP003,report_metric_tieout,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP003-20260429-row_count_reconciliation,RUN-MKP003-20260429,MKP003,row_count_reconciliation,No,Critical,SQL Developer,Confirm business rule before report release
+QC-RUN-MKP003-20260429-critical_field_presence,RUN-MKP003-20260429,MKP003,critical_field_presence,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP003-20260429-dedupe_key_uniqueness,RUN-MKP003-20260429,MKP003,dedupe_key_uniqueness,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP003-20260429-dwh_load_completeness,RUN-MKP003-20260429,MKP003,dwh_load_completeness,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP003-20260429-suppression_logic_review,RUN-MKP003-20260429,MKP003,suppression_logic_review,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP003-20260429-report_metric_tieout,RUN-MKP003-20260429,MKP003,report_metric_tieout,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP003-20260430-row_count_reconciliation,RUN-MKP003-20260430,MKP003,row_count_reconciliation,No,Critical,SQL Developer,Confirm business rule before report release
+QC-RUN-MKP003-20260430-critical_field_presence,RUN-MKP003-20260430,MKP003,critical_field_presence,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP003-20260430-dedupe_key_uniqueness,RUN-MKP003-20260430,MKP003,dedupe_key_uniqueness,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP003-20260430-dwh_load_completeness,RUN-MKP003-20260430,MKP003,dwh_load_completeness,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP003-20260430-suppression_logic_review,RUN-MKP003-20260430,MKP003,suppression_logic_review,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP003-20260430-report_metric_tieout,RUN-MKP003-20260430,MKP003,report_metric_tieout,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP003-20260501-row_count_reconciliation,RUN-MKP003-20260501,MKP003,row_count_reconciliation,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP003-20260501-critical_field_presence,RUN-MKP003-20260501,MKP003,critical_field_presence,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP003-20260501-dedupe_key_uniqueness,RUN-MKP003-20260501,MKP003,dedupe_key_uniqueness,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP003-20260501-dwh_load_completeness,RUN-MKP003-20260501,MKP003,dwh_load_completeness,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP003-20260501-suppression_logic_review,RUN-MKP003-20260501,MKP003,suppression_logic_review,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP003-20260501-report_metric_tieout,RUN-MKP003-20260501,MKP003,report_metric_tieout,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP003-20260502-row_count_reconciliation,RUN-MKP003-20260502,MKP003,row_count_reconciliation,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP003-20260502-critical_field_presence,RUN-MKP003-20260502,MKP003,critical_field_presence,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP003-20260502-dedupe_key_uniqueness,RUN-MKP003-20260502,MKP003,dedupe_key_uniqueness,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP003-20260502-dwh_load_completeness,RUN-MKP003-20260502,MKP003,dwh_load_completeness,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP003-20260502-suppression_logic_review,RUN-MKP003-20260502,MKP003,suppression_logic_review,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP003-20260502-report_metric_tieout,RUN-MKP003-20260502,MKP003,report_metric_tieout,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP003-20260503-row_count_reconciliation,RUN-MKP003-20260503,MKP003,row_count_reconciliation,No,Critical,Reporting Analyst,Investigate source file variance
+QC-RUN-MKP003-20260503-critical_field_presence,RUN-MKP003-20260503,MKP003,critical_field_presence,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP003-20260503-dedupe_key_uniqueness,RUN-MKP003-20260503,MKP003,dedupe_key_uniqueness,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP003-20260503-dwh_load_completeness,RUN-MKP003-20260503,MKP003,dwh_load_completeness,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP003-20260503-suppression_logic_review,RUN-MKP003-20260503,MKP003,suppression_logic_review,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP003-20260503-report_metric_tieout,RUN-MKP003-20260503,MKP003,report_metric_tieout,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP003-20260504-row_count_reconciliation,RUN-MKP003-20260504,MKP003,row_count_reconciliation,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP003-20260504-critical_field_presence,RUN-MKP003-20260504,MKP003,critical_field_presence,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP003-20260504-dedupe_key_uniqueness,RUN-MKP003-20260504,MKP003,dedupe_key_uniqueness,No,High,Reporting Analyst,Confirm business rule before report release
+QC-RUN-MKP003-20260504-dwh_load_completeness,RUN-MKP003-20260504,MKP003,dwh_load_completeness,No,Medium,SQL Developer,Update wiki with exception handling step
+QC-RUN-MKP003-20260504-suppression_logic_review,RUN-MKP003-20260504,MKP003,suppression_logic_review,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP003-20260504-report_metric_tieout,RUN-MKP003-20260504,MKP003,report_metric_tieout,No,High,Programmer Analyst,Confirm business rule before report release
+QC-RUN-MKP003-20260505-row_count_reconciliation,RUN-MKP003-20260505,MKP003,row_count_reconciliation,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP003-20260505-critical_field_presence,RUN-MKP003-20260505,MKP003,critical_field_presence,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP003-20260505-dedupe_key_uniqueness,RUN-MKP003-20260505,MKP003,dedupe_key_uniqueness,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP003-20260505-dwh_load_completeness,RUN-MKP003-20260505,MKP003,dwh_load_completeness,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP003-20260505-suppression_logic_review,RUN-MKP003-20260505,MKP003,suppression_logic_review,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP003-20260505-report_metric_tieout,RUN-MKP003-20260505,MKP003,report_metric_tieout,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP003-20260506-row_count_reconciliation,RUN-MKP003-20260506,MKP003,row_count_reconciliation,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP003-20260506-critical_field_presence,RUN-MKP003-20260506,MKP003,critical_field_presence,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP003-20260506-dedupe_key_uniqueness,RUN-MKP003-20260506,MKP003,dedupe_key_uniqueness,No,Medium,Programmer Analyst,Investigate source file variance
+QC-RUN-MKP003-20260506-dwh_load_completeness,RUN-MKP003-20260506,MKP003,dwh_load_completeness,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP003-20260506-suppression_logic_review,RUN-MKP003-20260506,MKP003,suppression_logic_review,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP003-20260506-report_metric_tieout,RUN-MKP003-20260506,MKP003,report_metric_tieout,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP003-20260507-row_count_reconciliation,RUN-MKP003-20260507,MKP003,row_count_reconciliation,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP003-20260507-critical_field_presence,RUN-MKP003-20260507,MKP003,critical_field_presence,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP003-20260507-dedupe_key_uniqueness,RUN-MKP003-20260507,MKP003,dedupe_key_uniqueness,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP003-20260507-dwh_load_completeness,RUN-MKP003-20260507,MKP003,dwh_load_completeness,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP003-20260507-suppression_logic_review,RUN-MKP003-20260507,MKP003,suppression_logic_review,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP003-20260507-report_metric_tieout,RUN-MKP003-20260507,MKP003,report_metric_tieout,No,Medium,Programmer Analyst,Rerun DWH load and capture tieout
+QC-RUN-MKP003-20260508-row_count_reconciliation,RUN-MKP003-20260508,MKP003,row_count_reconciliation,No,High,Reporting Analyst,Update wiki with exception handling step
+QC-RUN-MKP003-20260508-critical_field_presence,RUN-MKP003-20260508,MKP003,critical_field_presence,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP003-20260508-dedupe_key_uniqueness,RUN-MKP003-20260508,MKP003,dedupe_key_uniqueness,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP003-20260508-dwh_load_completeness,RUN-MKP003-20260508,MKP003,dwh_load_completeness,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP003-20260508-suppression_logic_review,RUN-MKP003-20260508,MKP003,suppression_logic_review,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP003-20260508-report_metric_tieout,RUN-MKP003-20260508,MKP003,report_metric_tieout,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP003-20260509-row_count_reconciliation,RUN-MKP003-20260509,MKP003,row_count_reconciliation,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP003-20260509-critical_field_presence,RUN-MKP003-20260509,MKP003,critical_field_presence,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP003-20260509-dedupe_key_uniqueness,RUN-MKP003-20260509,MKP003,dedupe_key_uniqueness,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP003-20260509-dwh_load_completeness,RUN-MKP003-20260509,MKP003,dwh_load_completeness,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP003-20260509-suppression_logic_review,RUN-MKP003-20260509,MKP003,suppression_logic_review,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP003-20260509-report_metric_tieout,RUN-MKP003-20260509,MKP003,report_metric_tieout,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP004-20260421-row_count_reconciliation,RUN-MKP004-20260421,MKP004,row_count_reconciliation,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP004-20260421-critical_field_presence,RUN-MKP004-20260421,MKP004,critical_field_presence,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP004-20260421-dedupe_key_uniqueness,RUN-MKP004-20260421,MKP004,dedupe_key_uniqueness,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP004-20260421-dwh_load_completeness,RUN-MKP004-20260421,MKP004,dwh_load_completeness,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP004-20260421-suppression_logic_review,RUN-MKP004-20260421,MKP004,suppression_logic_review,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP004-20260421-report_metric_tieout,RUN-MKP004-20260421,MKP004,report_metric_tieout,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP004-20260424-row_count_reconciliation,RUN-MKP004-20260424,MKP004,row_count_reconciliation,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP004-20260424-critical_field_presence,RUN-MKP004-20260424,MKP004,critical_field_presence,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP004-20260424-dedupe_key_uniqueness,RUN-MKP004-20260424,MKP004,dedupe_key_uniqueness,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP004-20260424-dwh_load_completeness,RUN-MKP004-20260424,MKP004,dwh_load_completeness,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP004-20260424-suppression_logic_review,RUN-MKP004-20260424,MKP004,suppression_logic_review,No,Medium,Programmer Analyst,Confirm business rule before report release
+QC-RUN-MKP004-20260424-report_metric_tieout,RUN-MKP004-20260424,MKP004,report_metric_tieout,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP004-20260428-row_count_reconciliation,RUN-MKP004-20260428,MKP004,row_count_reconciliation,No,Critical,Reporting Analyst,Update wiki with exception handling step
+QC-RUN-MKP004-20260428-critical_field_presence,RUN-MKP004-20260428,MKP004,critical_field_presence,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP004-20260428-dedupe_key_uniqueness,RUN-MKP004-20260428,MKP004,dedupe_key_uniqueness,No,High,Reporting Analyst,Update wiki with exception handling step
+QC-RUN-MKP004-20260428-dwh_load_completeness,RUN-MKP004-20260428,MKP004,dwh_load_completeness,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP004-20260428-suppression_logic_review,RUN-MKP004-20260428,MKP004,suppression_logic_review,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP004-20260428-report_metric_tieout,RUN-MKP004-20260428,MKP004,report_metric_tieout,No,Medium,Reporting Analyst,Confirm business rule before report release
+QC-RUN-MKP004-20260501-row_count_reconciliation,RUN-MKP004-20260501,MKP004,row_count_reconciliation,No,Medium,Programmer Analyst,Update wiki with exception handling step
+QC-RUN-MKP004-20260501-critical_field_presence,RUN-MKP004-20260501,MKP004,critical_field_presence,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP004-20260501-dedupe_key_uniqueness,RUN-MKP004-20260501,MKP004,dedupe_key_uniqueness,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP004-20260501-dwh_load_completeness,RUN-MKP004-20260501,MKP004,dwh_load_completeness,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP004-20260501-suppression_logic_review,RUN-MKP004-20260501,MKP004,suppression_logic_review,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP004-20260501-report_metric_tieout,RUN-MKP004-20260501,MKP004,report_metric_tieout,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP004-20260505-row_count_reconciliation,RUN-MKP004-20260505,MKP004,row_count_reconciliation,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP004-20260505-critical_field_presence,RUN-MKP004-20260505,MKP004,critical_field_presence,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP004-20260505-dedupe_key_uniqueness,RUN-MKP004-20260505,MKP004,dedupe_key_uniqueness,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP004-20260505-dwh_load_completeness,RUN-MKP004-20260505,MKP004,dwh_load_completeness,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP004-20260505-suppression_logic_review,RUN-MKP004-20260505,MKP004,suppression_logic_review,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP004-20260505-report_metric_tieout,RUN-MKP004-20260505,MKP004,report_metric_tieout,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP004-20260508-row_count_reconciliation,RUN-MKP004-20260508,MKP004,row_count_reconciliation,No,High,Programmer Analyst,Update wiki with exception handling step
+QC-RUN-MKP004-20260508-critical_field_presence,RUN-MKP004-20260508,MKP004,critical_field_presence,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP004-20260508-dedupe_key_uniqueness,RUN-MKP004-20260508,MKP004,dedupe_key_uniqueness,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP004-20260508-dwh_load_completeness,RUN-MKP004-20260508,MKP004,dwh_load_completeness,No,Medium,Programmer Analyst,Investigate source file variance
+QC-RUN-MKP004-20260508-suppression_logic_review,RUN-MKP004-20260508,MKP004,suppression_logic_review,No,High,SQL Developer,Update wiki with exception handling step
+QC-RUN-MKP004-20260508-report_metric_tieout,RUN-MKP004-20260508,MKP004,report_metric_tieout,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP005-20260421-row_count_reconciliation,RUN-MKP005-20260421,MKP005,row_count_reconciliation,No,High,Reporting Analyst,Confirm business rule before report release
+QC-RUN-MKP005-20260421-critical_field_presence,RUN-MKP005-20260421,MKP005,critical_field_presence,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP005-20260421-dedupe_key_uniqueness,RUN-MKP005-20260421,MKP005,dedupe_key_uniqueness,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP005-20260421-dwh_load_completeness,RUN-MKP005-20260421,MKP005,dwh_load_completeness,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP005-20260421-suppression_logic_review,RUN-MKP005-20260421,MKP005,suppression_logic_review,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP005-20260421-report_metric_tieout,RUN-MKP005-20260421,MKP005,report_metric_tieout,No,High,Reporting Analyst,Investigate source file variance
+QC-RUN-MKP005-20260428-row_count_reconciliation,RUN-MKP005-20260428,MKP005,row_count_reconciliation,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP005-20260428-critical_field_presence,RUN-MKP005-20260428,MKP005,critical_field_presence,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP005-20260428-dedupe_key_uniqueness,RUN-MKP005-20260428,MKP005,dedupe_key_uniqueness,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP005-20260428-dwh_load_completeness,RUN-MKP005-20260428,MKP005,dwh_load_completeness,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP005-20260428-suppression_logic_review,RUN-MKP005-20260428,MKP005,suppression_logic_review,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP005-20260428-report_metric_tieout,RUN-MKP005-20260428,MKP005,report_metric_tieout,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP005-20260505-row_count_reconciliation,RUN-MKP005-20260505,MKP005,row_count_reconciliation,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP005-20260505-critical_field_presence,RUN-MKP005-20260505,MKP005,critical_field_presence,No,High,Reporting Analyst,Investigate source file variance
+QC-RUN-MKP005-20260505-dedupe_key_uniqueness,RUN-MKP005-20260505,MKP005,dedupe_key_uniqueness,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP005-20260505-dwh_load_completeness,RUN-MKP005-20260505,MKP005,dwh_load_completeness,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP005-20260505-suppression_logic_review,RUN-MKP005-20260505,MKP005,suppression_logic_review,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP005-20260505-report_metric_tieout,RUN-MKP005-20260505,MKP005,report_metric_tieout,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP006-20260420-row_count_reconciliation,RUN-MKP006-20260420,MKP006,row_count_reconciliation,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP006-20260420-critical_field_presence,RUN-MKP006-20260420,MKP006,critical_field_presence,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP006-20260420-dedupe_key_uniqueness,RUN-MKP006-20260420,MKP006,dedupe_key_uniqueness,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP006-20260420-dwh_load_completeness,RUN-MKP006-20260420,MKP006,dwh_load_completeness,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP006-20260420-suppression_logic_review,RUN-MKP006-20260420,MKP006,suppression_logic_review,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP006-20260420-report_metric_tieout,RUN-MKP006-20260420,MKP006,report_metric_tieout,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP006-20260421-row_count_reconciliation,RUN-MKP006-20260421,MKP006,row_count_reconciliation,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP006-20260421-critical_field_presence,RUN-MKP006-20260421,MKP006,critical_field_presence,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP006-20260421-dedupe_key_uniqueness,RUN-MKP006-20260421,MKP006,dedupe_key_uniqueness,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP006-20260421-dwh_load_completeness,RUN-MKP006-20260421,MKP006,dwh_load_completeness,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP006-20260421-suppression_logic_review,RUN-MKP006-20260421,MKP006,suppression_logic_review,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP006-20260421-report_metric_tieout,RUN-MKP006-20260421,MKP006,report_metric_tieout,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP006-20260422-row_count_reconciliation,RUN-MKP006-20260422,MKP006,row_count_reconciliation,No,High,Programmer Analyst,Rerun DWH load and capture tieout
+QC-RUN-MKP006-20260422-critical_field_presence,RUN-MKP006-20260422,MKP006,critical_field_presence,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP006-20260422-dedupe_key_uniqueness,RUN-MKP006-20260422,MKP006,dedupe_key_uniqueness,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP006-20260422-dwh_load_completeness,RUN-MKP006-20260422,MKP006,dwh_load_completeness,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP006-20260422-suppression_logic_review,RUN-MKP006-20260422,MKP006,suppression_logic_review,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP006-20260422-report_metric_tieout,RUN-MKP006-20260422,MKP006,report_metric_tieout,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP006-20260423-row_count_reconciliation,RUN-MKP006-20260423,MKP006,row_count_reconciliation,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP006-20260423-critical_field_presence,RUN-MKP006-20260423,MKP006,critical_field_presence,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP006-20260423-dedupe_key_uniqueness,RUN-MKP006-20260423,MKP006,dedupe_key_uniqueness,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP006-20260423-dwh_load_completeness,RUN-MKP006-20260423,MKP006,dwh_load_completeness,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP006-20260423-suppression_logic_review,RUN-MKP006-20260423,MKP006,suppression_logic_review,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP006-20260423-report_metric_tieout,RUN-MKP006-20260423,MKP006,report_metric_tieout,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP006-20260424-row_count_reconciliation,RUN-MKP006-20260424,MKP006,row_count_reconciliation,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP006-20260424-critical_field_presence,RUN-MKP006-20260424,MKP006,critical_field_presence,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP006-20260424-dedupe_key_uniqueness,RUN-MKP006-20260424,MKP006,dedupe_key_uniqueness,No,High,Reporting Analyst,Rerun DWH load and capture tieout
+QC-RUN-MKP006-20260424-dwh_load_completeness,RUN-MKP006-20260424,MKP006,dwh_load_completeness,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP006-20260424-suppression_logic_review,RUN-MKP006-20260424,MKP006,suppression_logic_review,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP006-20260424-report_metric_tieout,RUN-MKP006-20260424,MKP006,report_metric_tieout,No,Medium,Reporting Analyst,Update wiki with exception handling step
+QC-RUN-MKP006-20260425-row_count_reconciliation,RUN-MKP006-20260425,MKP006,row_count_reconciliation,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP006-20260425-critical_field_presence,RUN-MKP006-20260425,MKP006,critical_field_presence,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP006-20260425-dedupe_key_uniqueness,RUN-MKP006-20260425,MKP006,dedupe_key_uniqueness,No,High,Reporting Analyst,Confirm business rule before report release
+QC-RUN-MKP006-20260425-dwh_load_completeness,RUN-MKP006-20260425,MKP006,dwh_load_completeness,No,Critical,SQL Developer,Confirm business rule before report release
+QC-RUN-MKP006-20260425-suppression_logic_review,RUN-MKP006-20260425,MKP006,suppression_logic_review,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP006-20260425-report_metric_tieout,RUN-MKP006-20260425,MKP006,report_metric_tieout,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP006-20260426-row_count_reconciliation,RUN-MKP006-20260426,MKP006,row_count_reconciliation,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP006-20260426-critical_field_presence,RUN-MKP006-20260426,MKP006,critical_field_presence,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP006-20260426-dedupe_key_uniqueness,RUN-MKP006-20260426,MKP006,dedupe_key_uniqueness,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP006-20260426-dwh_load_completeness,RUN-MKP006-20260426,MKP006,dwh_load_completeness,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP006-20260426-suppression_logic_review,RUN-MKP006-20260426,MKP006,suppression_logic_review,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP006-20260426-report_metric_tieout,RUN-MKP006-20260426,MKP006,report_metric_tieout,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP006-20260427-row_count_reconciliation,RUN-MKP006-20260427,MKP006,row_count_reconciliation,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP006-20260427-critical_field_presence,RUN-MKP006-20260427,MKP006,critical_field_presence,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP006-20260427-dedupe_key_uniqueness,RUN-MKP006-20260427,MKP006,dedupe_key_uniqueness,No,High,Reporting Analyst,Update wiki with exception handling step
+QC-RUN-MKP006-20260427-dwh_load_completeness,RUN-MKP006-20260427,MKP006,dwh_load_completeness,No,Medium,SQL Developer,Investigate source file variance
+QC-RUN-MKP006-20260427-suppression_logic_review,RUN-MKP006-20260427,MKP006,suppression_logic_review,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP006-20260427-report_metric_tieout,RUN-MKP006-20260427,MKP006,report_metric_tieout,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP006-20260428-row_count_reconciliation,RUN-MKP006-20260428,MKP006,row_count_reconciliation,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP006-20260428-critical_field_presence,RUN-MKP006-20260428,MKP006,critical_field_presence,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP006-20260428-dedupe_key_uniqueness,RUN-MKP006-20260428,MKP006,dedupe_key_uniqueness,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP006-20260428-dwh_load_completeness,RUN-MKP006-20260428,MKP006,dwh_load_completeness,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP006-20260428-suppression_logic_review,RUN-MKP006-20260428,MKP006,suppression_logic_review,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP006-20260428-report_metric_tieout,RUN-MKP006-20260428,MKP006,report_metric_tieout,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP006-20260429-row_count_reconciliation,RUN-MKP006-20260429,MKP006,row_count_reconciliation,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP006-20260429-critical_field_presence,RUN-MKP006-20260429,MKP006,critical_field_presence,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP006-20260429-dedupe_key_uniqueness,RUN-MKP006-20260429,MKP006,dedupe_key_uniqueness,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP006-20260429-dwh_load_completeness,RUN-MKP006-20260429,MKP006,dwh_load_completeness,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP006-20260429-suppression_logic_review,RUN-MKP006-20260429,MKP006,suppression_logic_review,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP006-20260429-report_metric_tieout,RUN-MKP006-20260429,MKP006,report_metric_tieout,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP006-20260430-row_count_reconciliation,RUN-MKP006-20260430,MKP006,row_count_reconciliation,No,Critical,SQL Developer,Investigate source file variance
+QC-RUN-MKP006-20260430-critical_field_presence,RUN-MKP006-20260430,MKP006,critical_field_presence,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP006-20260430-dedupe_key_uniqueness,RUN-MKP006-20260430,MKP006,dedupe_key_uniqueness,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP006-20260430-dwh_load_completeness,RUN-MKP006-20260430,MKP006,dwh_load_completeness,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP006-20260430-suppression_logic_review,RUN-MKP006-20260430,MKP006,suppression_logic_review,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP006-20260430-report_metric_tieout,RUN-MKP006-20260430,MKP006,report_metric_tieout,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP006-20260501-row_count_reconciliation,RUN-MKP006-20260501,MKP006,row_count_reconciliation,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP006-20260501-critical_field_presence,RUN-MKP006-20260501,MKP006,critical_field_presence,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP006-20260501-dedupe_key_uniqueness,RUN-MKP006-20260501,MKP006,dedupe_key_uniqueness,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP006-20260501-dwh_load_completeness,RUN-MKP006-20260501,MKP006,dwh_load_completeness,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP006-20260501-suppression_logic_review,RUN-MKP006-20260501,MKP006,suppression_logic_review,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP006-20260501-report_metric_tieout,RUN-MKP006-20260501,MKP006,report_metric_tieout,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP006-20260502-row_count_reconciliation,RUN-MKP006-20260502,MKP006,row_count_reconciliation,No,Medium,Programmer Analyst,Rerun DWH load and capture tieout
+QC-RUN-MKP006-20260502-critical_field_presence,RUN-MKP006-20260502,MKP006,critical_field_presence,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP006-20260502-dedupe_key_uniqueness,RUN-MKP006-20260502,MKP006,dedupe_key_uniqueness,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP006-20260502-dwh_load_completeness,RUN-MKP006-20260502,MKP006,dwh_load_completeness,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP006-20260502-suppression_logic_review,RUN-MKP006-20260502,MKP006,suppression_logic_review,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP006-20260502-report_metric_tieout,RUN-MKP006-20260502,MKP006,report_metric_tieout,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP006-20260503-row_count_reconciliation,RUN-MKP006-20260503,MKP006,row_count_reconciliation,No,Critical,SQL Developer,Investigate source file variance
+QC-RUN-MKP006-20260503-critical_field_presence,RUN-MKP006-20260503,MKP006,critical_field_presence,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP006-20260503-dedupe_key_uniqueness,RUN-MKP006-20260503,MKP006,dedupe_key_uniqueness,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP006-20260503-dwh_load_completeness,RUN-MKP006-20260503,MKP006,dwh_load_completeness,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP006-20260503-suppression_logic_review,RUN-MKP006-20260503,MKP006,suppression_logic_review,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP006-20260503-report_metric_tieout,RUN-MKP006-20260503,MKP006,report_metric_tieout,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP006-20260504-row_count_reconciliation,RUN-MKP006-20260504,MKP006,row_count_reconciliation,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP006-20260504-critical_field_presence,RUN-MKP006-20260504,MKP006,critical_field_presence,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP006-20260504-dedupe_key_uniqueness,RUN-MKP006-20260504,MKP006,dedupe_key_uniqueness,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP006-20260504-dwh_load_completeness,RUN-MKP006-20260504,MKP006,dwh_load_completeness,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP006-20260504-suppression_logic_review,RUN-MKP006-20260504,MKP006,suppression_logic_review,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP006-20260504-report_metric_tieout,RUN-MKP006-20260504,MKP006,report_metric_tieout,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP006-20260505-row_count_reconciliation,RUN-MKP006-20260505,MKP006,row_count_reconciliation,No,Medium,Reporting Analyst,Investigate source file variance
+QC-RUN-MKP006-20260505-critical_field_presence,RUN-MKP006-20260505,MKP006,critical_field_presence,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP006-20260505-dedupe_key_uniqueness,RUN-MKP006-20260505,MKP006,dedupe_key_uniqueness,No,Medium,Reporting Analyst,Rerun DWH load and capture tieout
+QC-RUN-MKP006-20260505-dwh_load_completeness,RUN-MKP006-20260505,MKP006,dwh_load_completeness,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP006-20260505-suppression_logic_review,RUN-MKP006-20260505,MKP006,suppression_logic_review,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP006-20260505-report_metric_tieout,RUN-MKP006-20260505,MKP006,report_metric_tieout,No,High,Reporting Analyst,Confirm business rule before report release
+QC-RUN-MKP006-20260506-row_count_reconciliation,RUN-MKP006-20260506,MKP006,row_count_reconciliation,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP006-20260506-critical_field_presence,RUN-MKP006-20260506,MKP006,critical_field_presence,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP006-20260506-dedupe_key_uniqueness,RUN-MKP006-20260506,MKP006,dedupe_key_uniqueness,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP006-20260506-dwh_load_completeness,RUN-MKP006-20260506,MKP006,dwh_load_completeness,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP006-20260506-suppression_logic_review,RUN-MKP006-20260506,MKP006,suppression_logic_review,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP006-20260506-report_metric_tieout,RUN-MKP006-20260506,MKP006,report_metric_tieout,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP006-20260507-row_count_reconciliation,RUN-MKP006-20260507,MKP006,row_count_reconciliation,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP006-20260507-critical_field_presence,RUN-MKP006-20260507,MKP006,critical_field_presence,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP006-20260507-dedupe_key_uniqueness,RUN-MKP006-20260507,MKP006,dedupe_key_uniqueness,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP006-20260507-dwh_load_completeness,RUN-MKP006-20260507,MKP006,dwh_load_completeness,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP006-20260507-suppression_logic_review,RUN-MKP006-20260507,MKP006,suppression_logic_review,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP006-20260507-report_metric_tieout,RUN-MKP006-20260507,MKP006,report_metric_tieout,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP006-20260508-row_count_reconciliation,RUN-MKP006-20260508,MKP006,row_count_reconciliation,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP006-20260508-critical_field_presence,RUN-MKP006-20260508,MKP006,critical_field_presence,No,High,SQL Developer,Investigate source file variance
+QC-RUN-MKP006-20260508-dedupe_key_uniqueness,RUN-MKP006-20260508,MKP006,dedupe_key_uniqueness,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP006-20260508-dwh_load_completeness,RUN-MKP006-20260508,MKP006,dwh_load_completeness,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP006-20260508-suppression_logic_review,RUN-MKP006-20260508,MKP006,suppression_logic_review,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP006-20260508-report_metric_tieout,RUN-MKP006-20260508,MKP006,report_metric_tieout,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP006-20260509-row_count_reconciliation,RUN-MKP006-20260509,MKP006,row_count_reconciliation,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP006-20260509-critical_field_presence,RUN-MKP006-20260509,MKP006,critical_field_presence,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP006-20260509-dedupe_key_uniqueness,RUN-MKP006-20260509,MKP006,dedupe_key_uniqueness,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP006-20260509-dwh_load_completeness,RUN-MKP006-20260509,MKP006,dwh_load_completeness,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP006-20260509-suppression_logic_review,RUN-MKP006-20260509,MKP006,suppression_logic_review,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP006-20260509-report_metric_tieout,RUN-MKP006-20260509,MKP006,report_metric_tieout,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP007-20260420-row_count_reconciliation,RUN-MKP007-20260420,MKP007,row_count_reconciliation,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP007-20260420-critical_field_presence,RUN-MKP007-20260420,MKP007,critical_field_presence,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP007-20260420-dedupe_key_uniqueness,RUN-MKP007-20260420,MKP007,dedupe_key_uniqueness,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP007-20260420-dwh_load_completeness,RUN-MKP007-20260420,MKP007,dwh_load_completeness,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP007-20260420-suppression_logic_review,RUN-MKP007-20260420,MKP007,suppression_logic_review,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP007-20260420-report_metric_tieout,RUN-MKP007-20260420,MKP007,report_metric_tieout,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP007-20260421-row_count_reconciliation,RUN-MKP007-20260421,MKP007,row_count_reconciliation,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP007-20260421-critical_field_presence,RUN-MKP007-20260421,MKP007,critical_field_presence,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP007-20260421-dedupe_key_uniqueness,RUN-MKP007-20260421,MKP007,dedupe_key_uniqueness,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP007-20260421-dwh_load_completeness,RUN-MKP007-20260421,MKP007,dwh_load_completeness,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP007-20260421-suppression_logic_review,RUN-MKP007-20260421,MKP007,suppression_logic_review,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP007-20260421-report_metric_tieout,RUN-MKP007-20260421,MKP007,report_metric_tieout,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP007-20260422-row_count_reconciliation,RUN-MKP007-20260422,MKP007,row_count_reconciliation,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP007-20260422-critical_field_presence,RUN-MKP007-20260422,MKP007,critical_field_presence,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP007-20260422-dedupe_key_uniqueness,RUN-MKP007-20260422,MKP007,dedupe_key_uniqueness,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP007-20260422-dwh_load_completeness,RUN-MKP007-20260422,MKP007,dwh_load_completeness,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP007-20260422-suppression_logic_review,RUN-MKP007-20260422,MKP007,suppression_logic_review,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP007-20260422-report_metric_tieout,RUN-MKP007-20260422,MKP007,report_metric_tieout,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP007-20260423-row_count_reconciliation,RUN-MKP007-20260423,MKP007,row_count_reconciliation,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP007-20260423-critical_field_presence,RUN-MKP007-20260423,MKP007,critical_field_presence,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP007-20260423-dedupe_key_uniqueness,RUN-MKP007-20260423,MKP007,dedupe_key_uniqueness,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP007-20260423-dwh_load_completeness,RUN-MKP007-20260423,MKP007,dwh_load_completeness,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP007-20260423-suppression_logic_review,RUN-MKP007-20260423,MKP007,suppression_logic_review,No,Medium,Reporting Analyst,Confirm business rule before report release
+QC-RUN-MKP007-20260423-report_metric_tieout,RUN-MKP007-20260423,MKP007,report_metric_tieout,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP007-20260424-row_count_reconciliation,RUN-MKP007-20260424,MKP007,row_count_reconciliation,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP007-20260424-critical_field_presence,RUN-MKP007-20260424,MKP007,critical_field_presence,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP007-20260424-dedupe_key_uniqueness,RUN-MKP007-20260424,MKP007,dedupe_key_uniqueness,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP007-20260424-dwh_load_completeness,RUN-MKP007-20260424,MKP007,dwh_load_completeness,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP007-20260424-suppression_logic_review,RUN-MKP007-20260424,MKP007,suppression_logic_review,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP007-20260424-report_metric_tieout,RUN-MKP007-20260424,MKP007,report_metric_tieout,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP007-20260425-row_count_reconciliation,RUN-MKP007-20260425,MKP007,row_count_reconciliation,No,High,Reporting Analyst,Investigate source file variance
+QC-RUN-MKP007-20260425-critical_field_presence,RUN-MKP007-20260425,MKP007,critical_field_presence,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP007-20260425-dedupe_key_uniqueness,RUN-MKP007-20260425,MKP007,dedupe_key_uniqueness,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP007-20260425-dwh_load_completeness,RUN-MKP007-20260425,MKP007,dwh_load_completeness,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP007-20260425-suppression_logic_review,RUN-MKP007-20260425,MKP007,suppression_logic_review,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP007-20260425-report_metric_tieout,RUN-MKP007-20260425,MKP007,report_metric_tieout,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP007-20260426-row_count_reconciliation,RUN-MKP007-20260426,MKP007,row_count_reconciliation,No,High,Reporting Analyst,Investigate source file variance
+QC-RUN-MKP007-20260426-critical_field_presence,RUN-MKP007-20260426,MKP007,critical_field_presence,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP007-20260426-dedupe_key_uniqueness,RUN-MKP007-20260426,MKP007,dedupe_key_uniqueness,No,High,SQL Developer,Update wiki with exception handling step
+QC-RUN-MKP007-20260426-dwh_load_completeness,RUN-MKP007-20260426,MKP007,dwh_load_completeness,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP007-20260426-suppression_logic_review,RUN-MKP007-20260426,MKP007,suppression_logic_review,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP007-20260426-report_metric_tieout,RUN-MKP007-20260426,MKP007,report_metric_tieout,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP007-20260427-row_count_reconciliation,RUN-MKP007-20260427,MKP007,row_count_reconciliation,No,Critical,Reporting Analyst,Investigate source file variance
+QC-RUN-MKP007-20260427-critical_field_presence,RUN-MKP007-20260427,MKP007,critical_field_presence,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP007-20260427-dedupe_key_uniqueness,RUN-MKP007-20260427,MKP007,dedupe_key_uniqueness,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP007-20260427-dwh_load_completeness,RUN-MKP007-20260427,MKP007,dwh_load_completeness,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP007-20260427-suppression_logic_review,RUN-MKP007-20260427,MKP007,suppression_logic_review,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP007-20260427-report_metric_tieout,RUN-MKP007-20260427,MKP007,report_metric_tieout,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP007-20260428-row_count_reconciliation,RUN-MKP007-20260428,MKP007,row_count_reconciliation,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP007-20260428-critical_field_presence,RUN-MKP007-20260428,MKP007,critical_field_presence,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP007-20260428-dedupe_key_uniqueness,RUN-MKP007-20260428,MKP007,dedupe_key_uniqueness,No,Medium,Reporting Analyst,Update wiki with exception handling step
+QC-RUN-MKP007-20260428-dwh_load_completeness,RUN-MKP007-20260428,MKP007,dwh_load_completeness,No,High,SQL Developer,Confirm business rule before report release
+QC-RUN-MKP007-20260428-suppression_logic_review,RUN-MKP007-20260428,MKP007,suppression_logic_review,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP007-20260428-report_metric_tieout,RUN-MKP007-20260428,MKP007,report_metric_tieout,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP007-20260429-row_count_reconciliation,RUN-MKP007-20260429,MKP007,row_count_reconciliation,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP007-20260429-critical_field_presence,RUN-MKP007-20260429,MKP007,critical_field_presence,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP007-20260429-dedupe_key_uniqueness,RUN-MKP007-20260429,MKP007,dedupe_key_uniqueness,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP007-20260429-dwh_load_completeness,RUN-MKP007-20260429,MKP007,dwh_load_completeness,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP007-20260429-suppression_logic_review,RUN-MKP007-20260429,MKP007,suppression_logic_review,No,Medium,Reporting Analyst,Update wiki with exception handling step
+QC-RUN-MKP007-20260429-report_metric_tieout,RUN-MKP007-20260429,MKP007,report_metric_tieout,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP007-20260430-row_count_reconciliation,RUN-MKP007-20260430,MKP007,row_count_reconciliation,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP007-20260430-critical_field_presence,RUN-MKP007-20260430,MKP007,critical_field_presence,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP007-20260430-dedupe_key_uniqueness,RUN-MKP007-20260430,MKP007,dedupe_key_uniqueness,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP007-20260430-dwh_load_completeness,RUN-MKP007-20260430,MKP007,dwh_load_completeness,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP007-20260430-suppression_logic_review,RUN-MKP007-20260430,MKP007,suppression_logic_review,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP007-20260430-report_metric_tieout,RUN-MKP007-20260430,MKP007,report_metric_tieout,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP007-20260501-row_count_reconciliation,RUN-MKP007-20260501,MKP007,row_count_reconciliation,No,Medium,Programmer Analyst,Confirm business rule before report release
+QC-RUN-MKP007-20260501-critical_field_presence,RUN-MKP007-20260501,MKP007,critical_field_presence,No,Medium,Programmer Analyst,Update wiki with exception handling step
+QC-RUN-MKP007-20260501-dedupe_key_uniqueness,RUN-MKP007-20260501,MKP007,dedupe_key_uniqueness,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP007-20260501-dwh_load_completeness,RUN-MKP007-20260501,MKP007,dwh_load_completeness,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP007-20260501-suppression_logic_review,RUN-MKP007-20260501,MKP007,suppression_logic_review,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP007-20260501-report_metric_tieout,RUN-MKP007-20260501,MKP007,report_metric_tieout,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP007-20260502-row_count_reconciliation,RUN-MKP007-20260502,MKP007,row_count_reconciliation,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP007-20260502-critical_field_presence,RUN-MKP007-20260502,MKP007,critical_field_presence,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP007-20260502-dedupe_key_uniqueness,RUN-MKP007-20260502,MKP007,dedupe_key_uniqueness,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP007-20260502-dwh_load_completeness,RUN-MKP007-20260502,MKP007,dwh_load_completeness,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP007-20260502-suppression_logic_review,RUN-MKP007-20260502,MKP007,suppression_logic_review,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP007-20260502-report_metric_tieout,RUN-MKP007-20260502,MKP007,report_metric_tieout,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP007-20260503-row_count_reconciliation,RUN-MKP007-20260503,MKP007,row_count_reconciliation,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP007-20260503-critical_field_presence,RUN-MKP007-20260503,MKP007,critical_field_presence,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP007-20260503-dedupe_key_uniqueness,RUN-MKP007-20260503,MKP007,dedupe_key_uniqueness,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP007-20260503-dwh_load_completeness,RUN-MKP007-20260503,MKP007,dwh_load_completeness,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP007-20260503-suppression_logic_review,RUN-MKP007-20260503,MKP007,suppression_logic_review,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP007-20260503-report_metric_tieout,RUN-MKP007-20260503,MKP007,report_metric_tieout,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP007-20260504-row_count_reconciliation,RUN-MKP007-20260504,MKP007,row_count_reconciliation,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP007-20260504-critical_field_presence,RUN-MKP007-20260504,MKP007,critical_field_presence,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP007-20260504-dedupe_key_uniqueness,RUN-MKP007-20260504,MKP007,dedupe_key_uniqueness,No,Medium,Programmer Analyst,Rerun DWH load and capture tieout
+QC-RUN-MKP007-20260504-dwh_load_completeness,RUN-MKP007-20260504,MKP007,dwh_load_completeness,No,High,SQL Developer,Confirm business rule before report release
+QC-RUN-MKP007-20260504-suppression_logic_review,RUN-MKP007-20260504,MKP007,suppression_logic_review,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP007-20260504-report_metric_tieout,RUN-MKP007-20260504,MKP007,report_metric_tieout,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP007-20260505-row_count_reconciliation,RUN-MKP007-20260505,MKP007,row_count_reconciliation,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP007-20260505-critical_field_presence,RUN-MKP007-20260505,MKP007,critical_field_presence,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP007-20260505-dedupe_key_uniqueness,RUN-MKP007-20260505,MKP007,dedupe_key_uniqueness,No,High,Reporting Analyst,Confirm business rule before report release
+QC-RUN-MKP007-20260505-dwh_load_completeness,RUN-MKP007-20260505,MKP007,dwh_load_completeness,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP007-20260505-suppression_logic_review,RUN-MKP007-20260505,MKP007,suppression_logic_review,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP007-20260505-report_metric_tieout,RUN-MKP007-20260505,MKP007,report_metric_tieout,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP007-20260506-row_count_reconciliation,RUN-MKP007-20260506,MKP007,row_count_reconciliation,No,Medium,SQL Developer,Investigate source file variance
+QC-RUN-MKP007-20260506-critical_field_presence,RUN-MKP007-20260506,MKP007,critical_field_presence,No,Medium,SQL Developer,Update wiki with exception handling step
+QC-RUN-MKP007-20260506-dedupe_key_uniqueness,RUN-MKP007-20260506,MKP007,dedupe_key_uniqueness,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP007-20260506-dwh_load_completeness,RUN-MKP007-20260506,MKP007,dwh_load_completeness,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP007-20260506-suppression_logic_review,RUN-MKP007-20260506,MKP007,suppression_logic_review,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP007-20260506-report_metric_tieout,RUN-MKP007-20260506,MKP007,report_metric_tieout,No,High,Reporting Analyst,Update wiki with exception handling step
+QC-RUN-MKP007-20260507-row_count_reconciliation,RUN-MKP007-20260507,MKP007,row_count_reconciliation,No,Critical,Reporting Analyst,Confirm business rule before report release
+QC-RUN-MKP007-20260507-critical_field_presence,RUN-MKP007-20260507,MKP007,critical_field_presence,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP007-20260507-dedupe_key_uniqueness,RUN-MKP007-20260507,MKP007,dedupe_key_uniqueness,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP007-20260507-dwh_load_completeness,RUN-MKP007-20260507,MKP007,dwh_load_completeness,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP007-20260507-suppression_logic_review,RUN-MKP007-20260507,MKP007,suppression_logic_review,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP007-20260507-report_metric_tieout,RUN-MKP007-20260507,MKP007,report_metric_tieout,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP007-20260508-row_count_reconciliation,RUN-MKP007-20260508,MKP007,row_count_reconciliation,No,High,Reporting Analyst,Update wiki with exception handling step
+QC-RUN-MKP007-20260508-critical_field_presence,RUN-MKP007-20260508,MKP007,critical_field_presence,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP007-20260508-dedupe_key_uniqueness,RUN-MKP007-20260508,MKP007,dedupe_key_uniqueness,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP007-20260508-dwh_load_completeness,RUN-MKP007-20260508,MKP007,dwh_load_completeness,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP007-20260508-suppression_logic_review,RUN-MKP007-20260508,MKP007,suppression_logic_review,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP007-20260508-report_metric_tieout,RUN-MKP007-20260508,MKP007,report_metric_tieout,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP007-20260509-row_count_reconciliation,RUN-MKP007-20260509,MKP007,row_count_reconciliation,No,High,Programmer Analyst,Update wiki with exception handling step
+QC-RUN-MKP007-20260509-critical_field_presence,RUN-MKP007-20260509,MKP007,critical_field_presence,No,High,Programmer Analyst,Rerun DWH load and capture tieout
+QC-RUN-MKP007-20260509-dedupe_key_uniqueness,RUN-MKP007-20260509,MKP007,dedupe_key_uniqueness,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP007-20260509-dwh_load_completeness,RUN-MKP007-20260509,MKP007,dwh_load_completeness,No,High,Programmer Analyst,Update wiki with exception handling step
+QC-RUN-MKP007-20260509-suppression_logic_review,RUN-MKP007-20260509,MKP007,suppression_logic_review,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP007-20260509-report_metric_tieout,RUN-MKP007-20260509,MKP007,report_metric_tieout,No,High,SQL Developer,Confirm business rule before report release
+QC-RUN-MKP008-20260420-row_count_reconciliation,RUN-MKP008-20260420,MKP008,row_count_reconciliation,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP008-20260420-critical_field_presence,RUN-MKP008-20260420,MKP008,critical_field_presence,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP008-20260420-dedupe_key_uniqueness,RUN-MKP008-20260420,MKP008,dedupe_key_uniqueness,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP008-20260420-dwh_load_completeness,RUN-MKP008-20260420,MKP008,dwh_load_completeness,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP008-20260420-suppression_logic_review,RUN-MKP008-20260420,MKP008,suppression_logic_review,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP008-20260420-report_metric_tieout,RUN-MKP008-20260420,MKP008,report_metric_tieout,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP008-20260421-row_count_reconciliation,RUN-MKP008-20260421,MKP008,row_count_reconciliation,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP008-20260421-critical_field_presence,RUN-MKP008-20260421,MKP008,critical_field_presence,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP008-20260421-dedupe_key_uniqueness,RUN-MKP008-20260421,MKP008,dedupe_key_uniqueness,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP008-20260421-dwh_load_completeness,RUN-MKP008-20260421,MKP008,dwh_load_completeness,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP008-20260421-suppression_logic_review,RUN-MKP008-20260421,MKP008,suppression_logic_review,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP008-20260421-report_metric_tieout,RUN-MKP008-20260421,MKP008,report_metric_tieout,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP008-20260422-row_count_reconciliation,RUN-MKP008-20260422,MKP008,row_count_reconciliation,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP008-20260422-critical_field_presence,RUN-MKP008-20260422,MKP008,critical_field_presence,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP008-20260422-dedupe_key_uniqueness,RUN-MKP008-20260422,MKP008,dedupe_key_uniqueness,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP008-20260422-dwh_load_completeness,RUN-MKP008-20260422,MKP008,dwh_load_completeness,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP008-20260422-suppression_logic_review,RUN-MKP008-20260422,MKP008,suppression_logic_review,No,Critical,SQL Developer,Update wiki with exception handling step
+QC-RUN-MKP008-20260422-report_metric_tieout,RUN-MKP008-20260422,MKP008,report_metric_tieout,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP008-20260423-row_count_reconciliation,RUN-MKP008-20260423,MKP008,row_count_reconciliation,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP008-20260423-critical_field_presence,RUN-MKP008-20260423,MKP008,critical_field_presence,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP008-20260423-dedupe_key_uniqueness,RUN-MKP008-20260423,MKP008,dedupe_key_uniqueness,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP008-20260423-dwh_load_completeness,RUN-MKP008-20260423,MKP008,dwh_load_completeness,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP008-20260423-suppression_logic_review,RUN-MKP008-20260423,MKP008,suppression_logic_review,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP008-20260423-report_metric_tieout,RUN-MKP008-20260423,MKP008,report_metric_tieout,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP008-20260424-row_count_reconciliation,RUN-MKP008-20260424,MKP008,row_count_reconciliation,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP008-20260424-critical_field_presence,RUN-MKP008-20260424,MKP008,critical_field_presence,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP008-20260424-dedupe_key_uniqueness,RUN-MKP008-20260424,MKP008,dedupe_key_uniqueness,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP008-20260424-dwh_load_completeness,RUN-MKP008-20260424,MKP008,dwh_load_completeness,No,High,Reporting Analyst,Confirm business rule before report release
+QC-RUN-MKP008-20260424-suppression_logic_review,RUN-MKP008-20260424,MKP008,suppression_logic_review,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP008-20260424-report_metric_tieout,RUN-MKP008-20260424,MKP008,report_metric_tieout,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP008-20260425-row_count_reconciliation,RUN-MKP008-20260425,MKP008,row_count_reconciliation,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP008-20260425-critical_field_presence,RUN-MKP008-20260425,MKP008,critical_field_presence,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP008-20260425-dedupe_key_uniqueness,RUN-MKP008-20260425,MKP008,dedupe_key_uniqueness,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP008-20260425-dwh_load_completeness,RUN-MKP008-20260425,MKP008,dwh_load_completeness,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP008-20260425-suppression_logic_review,RUN-MKP008-20260425,MKP008,suppression_logic_review,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP008-20260425-report_metric_tieout,RUN-MKP008-20260425,MKP008,report_metric_tieout,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP008-20260426-row_count_reconciliation,RUN-MKP008-20260426,MKP008,row_count_reconciliation,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP008-20260426-critical_field_presence,RUN-MKP008-20260426,MKP008,critical_field_presence,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP008-20260426-dedupe_key_uniqueness,RUN-MKP008-20260426,MKP008,dedupe_key_uniqueness,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP008-20260426-dwh_load_completeness,RUN-MKP008-20260426,MKP008,dwh_load_completeness,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP008-20260426-suppression_logic_review,RUN-MKP008-20260426,MKP008,suppression_logic_review,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP008-20260426-report_metric_tieout,RUN-MKP008-20260426,MKP008,report_metric_tieout,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP008-20260427-row_count_reconciliation,RUN-MKP008-20260427,MKP008,row_count_reconciliation,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP008-20260427-critical_field_presence,RUN-MKP008-20260427,MKP008,critical_field_presence,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP008-20260427-dedupe_key_uniqueness,RUN-MKP008-20260427,MKP008,dedupe_key_uniqueness,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP008-20260427-dwh_load_completeness,RUN-MKP008-20260427,MKP008,dwh_load_completeness,No,Medium,Reporting Analyst,Update wiki with exception handling step
+QC-RUN-MKP008-20260427-suppression_logic_review,RUN-MKP008-20260427,MKP008,suppression_logic_review,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP008-20260427-report_metric_tieout,RUN-MKP008-20260427,MKP008,report_metric_tieout,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP008-20260428-row_count_reconciliation,RUN-MKP008-20260428,MKP008,row_count_reconciliation,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP008-20260428-critical_field_presence,RUN-MKP008-20260428,MKP008,critical_field_presence,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP008-20260428-dedupe_key_uniqueness,RUN-MKP008-20260428,MKP008,dedupe_key_uniqueness,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP008-20260428-dwh_load_completeness,RUN-MKP008-20260428,MKP008,dwh_load_completeness,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP008-20260428-suppression_logic_review,RUN-MKP008-20260428,MKP008,suppression_logic_review,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP008-20260428-report_metric_tieout,RUN-MKP008-20260428,MKP008,report_metric_tieout,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP008-20260429-row_count_reconciliation,RUN-MKP008-20260429,MKP008,row_count_reconciliation,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP008-20260429-critical_field_presence,RUN-MKP008-20260429,MKP008,critical_field_presence,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP008-20260429-dedupe_key_uniqueness,RUN-MKP008-20260429,MKP008,dedupe_key_uniqueness,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP008-20260429-dwh_load_completeness,RUN-MKP008-20260429,MKP008,dwh_load_completeness,No,Critical,Programmer Analyst,Investigate source file variance
+QC-RUN-MKP008-20260429-suppression_logic_review,RUN-MKP008-20260429,MKP008,suppression_logic_review,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP008-20260429-report_metric_tieout,RUN-MKP008-20260429,MKP008,report_metric_tieout,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP008-20260430-row_count_reconciliation,RUN-MKP008-20260430,MKP008,row_count_reconciliation,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP008-20260430-critical_field_presence,RUN-MKP008-20260430,MKP008,critical_field_presence,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP008-20260430-dedupe_key_uniqueness,RUN-MKP008-20260430,MKP008,dedupe_key_uniqueness,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP008-20260430-dwh_load_completeness,RUN-MKP008-20260430,MKP008,dwh_load_completeness,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP008-20260430-suppression_logic_review,RUN-MKP008-20260430,MKP008,suppression_logic_review,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP008-20260430-report_metric_tieout,RUN-MKP008-20260430,MKP008,report_metric_tieout,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP008-20260501-row_count_reconciliation,RUN-MKP008-20260501,MKP008,row_count_reconciliation,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP008-20260501-critical_field_presence,RUN-MKP008-20260501,MKP008,critical_field_presence,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP008-20260501-dedupe_key_uniqueness,RUN-MKP008-20260501,MKP008,dedupe_key_uniqueness,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP008-20260501-dwh_load_completeness,RUN-MKP008-20260501,MKP008,dwh_load_completeness,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP008-20260501-suppression_logic_review,RUN-MKP008-20260501,MKP008,suppression_logic_review,No,Medium,Reporting Analyst,Rerun DWH load and capture tieout
+QC-RUN-MKP008-20260501-report_metric_tieout,RUN-MKP008-20260501,MKP008,report_metric_tieout,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP008-20260502-row_count_reconciliation,RUN-MKP008-20260502,MKP008,row_count_reconciliation,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP008-20260502-critical_field_presence,RUN-MKP008-20260502,MKP008,critical_field_presence,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP008-20260502-dedupe_key_uniqueness,RUN-MKP008-20260502,MKP008,dedupe_key_uniqueness,No,Medium,Programmer Analyst,Confirm business rule before report release
+QC-RUN-MKP008-20260502-dwh_load_completeness,RUN-MKP008-20260502,MKP008,dwh_load_completeness,No,High,SQL Developer,Update wiki with exception handling step
+QC-RUN-MKP008-20260502-suppression_logic_review,RUN-MKP008-20260502,MKP008,suppression_logic_review,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP008-20260502-report_metric_tieout,RUN-MKP008-20260502,MKP008,report_metric_tieout,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP008-20260503-row_count_reconciliation,RUN-MKP008-20260503,MKP008,row_count_reconciliation,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP008-20260503-critical_field_presence,RUN-MKP008-20260503,MKP008,critical_field_presence,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP008-20260503-dedupe_key_uniqueness,RUN-MKP008-20260503,MKP008,dedupe_key_uniqueness,No,High,Reporting Analyst,Confirm business rule before report release
+QC-RUN-MKP008-20260503-dwh_load_completeness,RUN-MKP008-20260503,MKP008,dwh_load_completeness,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP008-20260503-suppression_logic_review,RUN-MKP008-20260503,MKP008,suppression_logic_review,No,High,SQL Developer,Investigate source file variance
+QC-RUN-MKP008-20260503-report_metric_tieout,RUN-MKP008-20260503,MKP008,report_metric_tieout,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP008-20260504-row_count_reconciliation,RUN-MKP008-20260504,MKP008,row_count_reconciliation,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP008-20260504-critical_field_presence,RUN-MKP008-20260504,MKP008,critical_field_presence,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP008-20260504-dedupe_key_uniqueness,RUN-MKP008-20260504,MKP008,dedupe_key_uniqueness,No,High,Programmer Analyst,Rerun DWH load and capture tieout
+QC-RUN-MKP008-20260504-dwh_load_completeness,RUN-MKP008-20260504,MKP008,dwh_load_completeness,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP008-20260504-suppression_logic_review,RUN-MKP008-20260504,MKP008,suppression_logic_review,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP008-20260504-report_metric_tieout,RUN-MKP008-20260504,MKP008,report_metric_tieout,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP008-20260505-row_count_reconciliation,RUN-MKP008-20260505,MKP008,row_count_reconciliation,No,Critical,SQL Developer,Update wiki with exception handling step
+QC-RUN-MKP008-20260505-critical_field_presence,RUN-MKP008-20260505,MKP008,critical_field_presence,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP008-20260505-dedupe_key_uniqueness,RUN-MKP008-20260505,MKP008,dedupe_key_uniqueness,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP008-20260505-dwh_load_completeness,RUN-MKP008-20260505,MKP008,dwh_load_completeness,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP008-20260505-suppression_logic_review,RUN-MKP008-20260505,MKP008,suppression_logic_review,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP008-20260505-report_metric_tieout,RUN-MKP008-20260505,MKP008,report_metric_tieout,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP008-20260506-row_count_reconciliation,RUN-MKP008-20260506,MKP008,row_count_reconciliation,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP008-20260506-critical_field_presence,RUN-MKP008-20260506,MKP008,critical_field_presence,No,High,SQL Developer,Rerun DWH load and capture tieout
+QC-RUN-MKP008-20260506-dedupe_key_uniqueness,RUN-MKP008-20260506,MKP008,dedupe_key_uniqueness,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP008-20260506-dwh_load_completeness,RUN-MKP008-20260506,MKP008,dwh_load_completeness,No,High,Reporting Analyst,Investigate source file variance
+QC-RUN-MKP008-20260506-suppression_logic_review,RUN-MKP008-20260506,MKP008,suppression_logic_review,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP008-20260506-report_metric_tieout,RUN-MKP008-20260506,MKP008,report_metric_tieout,No,High,Programmer Analyst,Investigate source file variance
+QC-RUN-MKP008-20260507-row_count_reconciliation,RUN-MKP008-20260507,MKP008,row_count_reconciliation,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP008-20260507-critical_field_presence,RUN-MKP008-20260507,MKP008,critical_field_presence,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP008-20260507-dedupe_key_uniqueness,RUN-MKP008-20260507,MKP008,dedupe_key_uniqueness,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP008-20260507-dwh_load_completeness,RUN-MKP008-20260507,MKP008,dwh_load_completeness,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP008-20260507-suppression_logic_review,RUN-MKP008-20260507,MKP008,suppression_logic_review,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP008-20260507-report_metric_tieout,RUN-MKP008-20260507,MKP008,report_metric_tieout,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP008-20260508-row_count_reconciliation,RUN-MKP008-20260508,MKP008,row_count_reconciliation,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP008-20260508-critical_field_presence,RUN-MKP008-20260508,MKP008,critical_field_presence,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP008-20260508-dedupe_key_uniqueness,RUN-MKP008-20260508,MKP008,dedupe_key_uniqueness,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP008-20260508-dwh_load_completeness,RUN-MKP008-20260508,MKP008,dwh_load_completeness,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP008-20260508-suppression_logic_review,RUN-MKP008-20260508,MKP008,suppression_logic_review,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP008-20260508-report_metric_tieout,RUN-MKP008-20260508,MKP008,report_metric_tieout,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP008-20260509-row_count_reconciliation,RUN-MKP008-20260509,MKP008,row_count_reconciliation,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP008-20260509-critical_field_presence,RUN-MKP008-20260509,MKP008,critical_field_presence,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP008-20260509-dedupe_key_uniqueness,RUN-MKP008-20260509,MKP008,dedupe_key_uniqueness,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP008-20260509-dwh_load_completeness,RUN-MKP008-20260509,MKP008,dwh_load_completeness,No,Critical,SQL Developer,Confirm business rule before report release
+QC-RUN-MKP008-20260509-suppression_logic_review,RUN-MKP008-20260509,MKP008,suppression_logic_review,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP008-20260509-report_metric_tieout,RUN-MKP008-20260509,MKP008,report_metric_tieout,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP009-20260420-row_count_reconciliation,RUN-MKP009-20260420,MKP009,row_count_reconciliation,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP009-20260420-critical_field_presence,RUN-MKP009-20260420,MKP009,critical_field_presence,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP009-20260420-dedupe_key_uniqueness,RUN-MKP009-20260420,MKP009,dedupe_key_uniqueness,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP009-20260420-dwh_load_completeness,RUN-MKP009-20260420,MKP009,dwh_load_completeness,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP009-20260420-suppression_logic_review,RUN-MKP009-20260420,MKP009,suppression_logic_review,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP009-20260420-report_metric_tieout,RUN-MKP009-20260420,MKP009,report_metric_tieout,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP009-20260421-row_count_reconciliation,RUN-MKP009-20260421,MKP009,row_count_reconciliation,No,Medium,SQL Developer,Update wiki with exception handling step
+QC-RUN-MKP009-20260421-critical_field_presence,RUN-MKP009-20260421,MKP009,critical_field_presence,No,Medium,Reporting Analyst,Investigate source file variance
+QC-RUN-MKP009-20260421-dedupe_key_uniqueness,RUN-MKP009-20260421,MKP009,dedupe_key_uniqueness,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP009-20260421-dwh_load_completeness,RUN-MKP009-20260421,MKP009,dwh_load_completeness,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP009-20260421-suppression_logic_review,RUN-MKP009-20260421,MKP009,suppression_logic_review,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP009-20260421-report_metric_tieout,RUN-MKP009-20260421,MKP009,report_metric_tieout,No,Critical,SQL Developer,Investigate source file variance
+QC-RUN-MKP009-20260422-row_count_reconciliation,RUN-MKP009-20260422,MKP009,row_count_reconciliation,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP009-20260422-critical_field_presence,RUN-MKP009-20260422,MKP009,critical_field_presence,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP009-20260422-dedupe_key_uniqueness,RUN-MKP009-20260422,MKP009,dedupe_key_uniqueness,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP009-20260422-dwh_load_completeness,RUN-MKP009-20260422,MKP009,dwh_load_completeness,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP009-20260422-suppression_logic_review,RUN-MKP009-20260422,MKP009,suppression_logic_review,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP009-20260422-report_metric_tieout,RUN-MKP009-20260422,MKP009,report_metric_tieout,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP009-20260423-row_count_reconciliation,RUN-MKP009-20260423,MKP009,row_count_reconciliation,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP009-20260423-critical_field_presence,RUN-MKP009-20260423,MKP009,critical_field_presence,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP009-20260423-dedupe_key_uniqueness,RUN-MKP009-20260423,MKP009,dedupe_key_uniqueness,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP009-20260423-dwh_load_completeness,RUN-MKP009-20260423,MKP009,dwh_load_completeness,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP009-20260423-suppression_logic_review,RUN-MKP009-20260423,MKP009,suppression_logic_review,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP009-20260423-report_metric_tieout,RUN-MKP009-20260423,MKP009,report_metric_tieout,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP009-20260424-row_count_reconciliation,RUN-MKP009-20260424,MKP009,row_count_reconciliation,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP009-20260424-critical_field_presence,RUN-MKP009-20260424,MKP009,critical_field_presence,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP009-20260424-dedupe_key_uniqueness,RUN-MKP009-20260424,MKP009,dedupe_key_uniqueness,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP009-20260424-dwh_load_completeness,RUN-MKP009-20260424,MKP009,dwh_load_completeness,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP009-20260424-suppression_logic_review,RUN-MKP009-20260424,MKP009,suppression_logic_review,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP009-20260424-report_metric_tieout,RUN-MKP009-20260424,MKP009,report_metric_tieout,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP009-20260425-row_count_reconciliation,RUN-MKP009-20260425,MKP009,row_count_reconciliation,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP009-20260425-critical_field_presence,RUN-MKP009-20260425,MKP009,critical_field_presence,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP009-20260425-dedupe_key_uniqueness,RUN-MKP009-20260425,MKP009,dedupe_key_uniqueness,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP009-20260425-dwh_load_completeness,RUN-MKP009-20260425,MKP009,dwh_load_completeness,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP009-20260425-suppression_logic_review,RUN-MKP009-20260425,MKP009,suppression_logic_review,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP009-20260425-report_metric_tieout,RUN-MKP009-20260425,MKP009,report_metric_tieout,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP009-20260426-row_count_reconciliation,RUN-MKP009-20260426,MKP009,row_count_reconciliation,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP009-20260426-critical_field_presence,RUN-MKP009-20260426,MKP009,critical_field_presence,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP009-20260426-dedupe_key_uniqueness,RUN-MKP009-20260426,MKP009,dedupe_key_uniqueness,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP009-20260426-dwh_load_completeness,RUN-MKP009-20260426,MKP009,dwh_load_completeness,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP009-20260426-suppression_logic_review,RUN-MKP009-20260426,MKP009,suppression_logic_review,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP009-20260426-report_metric_tieout,RUN-MKP009-20260426,MKP009,report_metric_tieout,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP009-20260427-row_count_reconciliation,RUN-MKP009-20260427,MKP009,row_count_reconciliation,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP009-20260427-critical_field_presence,RUN-MKP009-20260427,MKP009,critical_field_presence,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP009-20260427-dedupe_key_uniqueness,RUN-MKP009-20260427,MKP009,dedupe_key_uniqueness,No,High,Reporting Analyst,Investigate source file variance
+QC-RUN-MKP009-20260427-dwh_load_completeness,RUN-MKP009-20260427,MKP009,dwh_load_completeness,No,High,SQL Developer,Investigate source file variance
+QC-RUN-MKP009-20260427-suppression_logic_review,RUN-MKP009-20260427,MKP009,suppression_logic_review,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP009-20260427-report_metric_tieout,RUN-MKP009-20260427,MKP009,report_metric_tieout,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP009-20260428-row_count_reconciliation,RUN-MKP009-20260428,MKP009,row_count_reconciliation,No,High,Programmer Analyst,Rerun DWH load and capture tieout
+QC-RUN-MKP009-20260428-critical_field_presence,RUN-MKP009-20260428,MKP009,critical_field_presence,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP009-20260428-dedupe_key_uniqueness,RUN-MKP009-20260428,MKP009,dedupe_key_uniqueness,No,High,Reporting Analyst,Confirm business rule before report release
+QC-RUN-MKP009-20260428-dwh_load_completeness,RUN-MKP009-20260428,MKP009,dwh_load_completeness,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP009-20260428-suppression_logic_review,RUN-MKP009-20260428,MKP009,suppression_logic_review,No,Medium,Programmer Analyst,Rerun DWH load and capture tieout
+QC-RUN-MKP009-20260428-report_metric_tieout,RUN-MKP009-20260428,MKP009,report_metric_tieout,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP009-20260429-row_count_reconciliation,RUN-MKP009-20260429,MKP009,row_count_reconciliation,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP009-20260429-critical_field_presence,RUN-MKP009-20260429,MKP009,critical_field_presence,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP009-20260429-dedupe_key_uniqueness,RUN-MKP009-20260429,MKP009,dedupe_key_uniqueness,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP009-20260429-dwh_load_completeness,RUN-MKP009-20260429,MKP009,dwh_load_completeness,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP009-20260429-suppression_logic_review,RUN-MKP009-20260429,MKP009,suppression_logic_review,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP009-20260429-report_metric_tieout,RUN-MKP009-20260429,MKP009,report_metric_tieout,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP009-20260430-row_count_reconciliation,RUN-MKP009-20260430,MKP009,row_count_reconciliation,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP009-20260430-critical_field_presence,RUN-MKP009-20260430,MKP009,critical_field_presence,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP009-20260430-dedupe_key_uniqueness,RUN-MKP009-20260430,MKP009,dedupe_key_uniqueness,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP009-20260430-dwh_load_completeness,RUN-MKP009-20260430,MKP009,dwh_load_completeness,No,Critical,Programmer Analyst,Rerun DWH load and capture tieout
+QC-RUN-MKP009-20260430-suppression_logic_review,RUN-MKP009-20260430,MKP009,suppression_logic_review,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP009-20260430-report_metric_tieout,RUN-MKP009-20260430,MKP009,report_metric_tieout,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP009-20260501-row_count_reconciliation,RUN-MKP009-20260501,MKP009,row_count_reconciliation,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP009-20260501-critical_field_presence,RUN-MKP009-20260501,MKP009,critical_field_presence,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP009-20260501-dedupe_key_uniqueness,RUN-MKP009-20260501,MKP009,dedupe_key_uniqueness,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP009-20260501-dwh_load_completeness,RUN-MKP009-20260501,MKP009,dwh_load_completeness,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP009-20260501-suppression_logic_review,RUN-MKP009-20260501,MKP009,suppression_logic_review,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP009-20260501-report_metric_tieout,RUN-MKP009-20260501,MKP009,report_metric_tieout,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP009-20260502-row_count_reconciliation,RUN-MKP009-20260502,MKP009,row_count_reconciliation,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP009-20260502-critical_field_presence,RUN-MKP009-20260502,MKP009,critical_field_presence,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP009-20260502-dedupe_key_uniqueness,RUN-MKP009-20260502,MKP009,dedupe_key_uniqueness,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP009-20260502-dwh_load_completeness,RUN-MKP009-20260502,MKP009,dwh_load_completeness,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP009-20260502-suppression_logic_review,RUN-MKP009-20260502,MKP009,suppression_logic_review,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP009-20260502-report_metric_tieout,RUN-MKP009-20260502,MKP009,report_metric_tieout,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP009-20260503-row_count_reconciliation,RUN-MKP009-20260503,MKP009,row_count_reconciliation,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP009-20260503-critical_field_presence,RUN-MKP009-20260503,MKP009,critical_field_presence,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP009-20260503-dedupe_key_uniqueness,RUN-MKP009-20260503,MKP009,dedupe_key_uniqueness,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP009-20260503-dwh_load_completeness,RUN-MKP009-20260503,MKP009,dwh_load_completeness,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP009-20260503-suppression_logic_review,RUN-MKP009-20260503,MKP009,suppression_logic_review,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP009-20260503-report_metric_tieout,RUN-MKP009-20260503,MKP009,report_metric_tieout,No,Medium,Programmer Analyst,Investigate source file variance
+QC-RUN-MKP009-20260504-row_count_reconciliation,RUN-MKP009-20260504,MKP009,row_count_reconciliation,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP009-20260504-critical_field_presence,RUN-MKP009-20260504,MKP009,critical_field_presence,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP009-20260504-dedupe_key_uniqueness,RUN-MKP009-20260504,MKP009,dedupe_key_uniqueness,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP009-20260504-dwh_load_completeness,RUN-MKP009-20260504,MKP009,dwh_load_completeness,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP009-20260504-suppression_logic_review,RUN-MKP009-20260504,MKP009,suppression_logic_review,No,Critical,Programmer Analyst,Rerun DWH load and capture tieout
+QC-RUN-MKP009-20260504-report_metric_tieout,RUN-MKP009-20260504,MKP009,report_metric_tieout,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP009-20260505-row_count_reconciliation,RUN-MKP009-20260505,MKP009,row_count_reconciliation,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP009-20260505-critical_field_presence,RUN-MKP009-20260505,MKP009,critical_field_presence,No,Medium,SQL Developer,Update wiki with exception handling step
+QC-RUN-MKP009-20260505-dedupe_key_uniqueness,RUN-MKP009-20260505,MKP009,dedupe_key_uniqueness,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP009-20260505-dwh_load_completeness,RUN-MKP009-20260505,MKP009,dwh_load_completeness,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP009-20260505-suppression_logic_review,RUN-MKP009-20260505,MKP009,suppression_logic_review,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP009-20260505-report_metric_tieout,RUN-MKP009-20260505,MKP009,report_metric_tieout,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP009-20260506-row_count_reconciliation,RUN-MKP009-20260506,MKP009,row_count_reconciliation,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP009-20260506-critical_field_presence,RUN-MKP009-20260506,MKP009,critical_field_presence,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP009-20260506-dedupe_key_uniqueness,RUN-MKP009-20260506,MKP009,dedupe_key_uniqueness,No,Medium,SQL Developer,Rerun DWH load and capture tieout
+QC-RUN-MKP009-20260506-dwh_load_completeness,RUN-MKP009-20260506,MKP009,dwh_load_completeness,No,High,Reporting Analyst,Rerun DWH load and capture tieout
+QC-RUN-MKP009-20260506-suppression_logic_review,RUN-MKP009-20260506,MKP009,suppression_logic_review,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP009-20260506-report_metric_tieout,RUN-MKP009-20260506,MKP009,report_metric_tieout,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP009-20260507-row_count_reconciliation,RUN-MKP009-20260507,MKP009,row_count_reconciliation,No,High,SQL Developer,Update wiki with exception handling step
+QC-RUN-MKP009-20260507-critical_field_presence,RUN-MKP009-20260507,MKP009,critical_field_presence,No,High,Programmer Analyst,Investigate source file variance
+QC-RUN-MKP009-20260507-dedupe_key_uniqueness,RUN-MKP009-20260507,MKP009,dedupe_key_uniqueness,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP009-20260507-dwh_load_completeness,RUN-MKP009-20260507,MKP009,dwh_load_completeness,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP009-20260507-suppression_logic_review,RUN-MKP009-20260507,MKP009,suppression_logic_review,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP009-20260507-report_metric_tieout,RUN-MKP009-20260507,MKP009,report_metric_tieout,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP009-20260508-row_count_reconciliation,RUN-MKP009-20260508,MKP009,row_count_reconciliation,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP009-20260508-critical_field_presence,RUN-MKP009-20260508,MKP009,critical_field_presence,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP009-20260508-dedupe_key_uniqueness,RUN-MKP009-20260508,MKP009,dedupe_key_uniqueness,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP009-20260508-dwh_load_completeness,RUN-MKP009-20260508,MKP009,dwh_load_completeness,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP009-20260508-suppression_logic_review,RUN-MKP009-20260508,MKP009,suppression_logic_review,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP009-20260508-report_metric_tieout,RUN-MKP009-20260508,MKP009,report_metric_tieout,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP009-20260509-row_count_reconciliation,RUN-MKP009-20260509,MKP009,row_count_reconciliation,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP009-20260509-critical_field_presence,RUN-MKP009-20260509,MKP009,critical_field_presence,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP009-20260509-dedupe_key_uniqueness,RUN-MKP009-20260509,MKP009,dedupe_key_uniqueness,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP009-20260509-dwh_load_completeness,RUN-MKP009-20260509,MKP009,dwh_load_completeness,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP009-20260509-suppression_logic_review,RUN-MKP009-20260509,MKP009,suppression_logic_review,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP009-20260509-report_metric_tieout,RUN-MKP009-20260509,MKP009,report_metric_tieout,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP010-20260421-row_count_reconciliation,RUN-MKP010-20260421,MKP010,row_count_reconciliation,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP010-20260421-critical_field_presence,RUN-MKP010-20260421,MKP010,critical_field_presence,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP010-20260421-dedupe_key_uniqueness,RUN-MKP010-20260421,MKP010,dedupe_key_uniqueness,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP010-20260421-dwh_load_completeness,RUN-MKP010-20260421,MKP010,dwh_load_completeness,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP010-20260421-suppression_logic_review,RUN-MKP010-20260421,MKP010,suppression_logic_review,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP010-20260421-report_metric_tieout,RUN-MKP010-20260421,MKP010,report_metric_tieout,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP010-20260424-row_count_reconciliation,RUN-MKP010-20260424,MKP010,row_count_reconciliation,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP010-20260424-critical_field_presence,RUN-MKP010-20260424,MKP010,critical_field_presence,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP010-20260424-dedupe_key_uniqueness,RUN-MKP010-20260424,MKP010,dedupe_key_uniqueness,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP010-20260424-dwh_load_completeness,RUN-MKP010-20260424,MKP010,dwh_load_completeness,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP010-20260424-suppression_logic_review,RUN-MKP010-20260424,MKP010,suppression_logic_review,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP010-20260424-report_metric_tieout,RUN-MKP010-20260424,MKP010,report_metric_tieout,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP010-20260428-row_count_reconciliation,RUN-MKP010-20260428,MKP010,row_count_reconciliation,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP010-20260428-critical_field_presence,RUN-MKP010-20260428,MKP010,critical_field_presence,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP010-20260428-dedupe_key_uniqueness,RUN-MKP010-20260428,MKP010,dedupe_key_uniqueness,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP010-20260428-dwh_load_completeness,RUN-MKP010-20260428,MKP010,dwh_load_completeness,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP010-20260428-suppression_logic_review,RUN-MKP010-20260428,MKP010,suppression_logic_review,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP010-20260428-report_metric_tieout,RUN-MKP010-20260428,MKP010,report_metric_tieout,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP010-20260501-row_count_reconciliation,RUN-MKP010-20260501,MKP010,row_count_reconciliation,No,High,Reporting Analyst,Confirm business rule before report release
+QC-RUN-MKP010-20260501-critical_field_presence,RUN-MKP010-20260501,MKP010,critical_field_presence,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP010-20260501-dedupe_key_uniqueness,RUN-MKP010-20260501,MKP010,dedupe_key_uniqueness,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP010-20260501-dwh_load_completeness,RUN-MKP010-20260501,MKP010,dwh_load_completeness,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP010-20260501-suppression_logic_review,RUN-MKP010-20260501,MKP010,suppression_logic_review,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP010-20260501-report_metric_tieout,RUN-MKP010-20260501,MKP010,report_metric_tieout,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP010-20260505-row_count_reconciliation,RUN-MKP010-20260505,MKP010,row_count_reconciliation,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP010-20260505-critical_field_presence,RUN-MKP010-20260505,MKP010,critical_field_presence,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP010-20260505-dedupe_key_uniqueness,RUN-MKP010-20260505,MKP010,dedupe_key_uniqueness,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP010-20260505-dwh_load_completeness,RUN-MKP010-20260505,MKP010,dwh_load_completeness,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP010-20260505-suppression_logic_review,RUN-MKP010-20260505,MKP010,suppression_logic_review,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP010-20260505-report_metric_tieout,RUN-MKP010-20260505,MKP010,report_metric_tieout,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP010-20260508-row_count_reconciliation,RUN-MKP010-20260508,MKP010,row_count_reconciliation,No,High,Programmer Analyst,Investigate source file variance
+QC-RUN-MKP010-20260508-critical_field_presence,RUN-MKP010-20260508,MKP010,critical_field_presence,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP010-20260508-dedupe_key_uniqueness,RUN-MKP010-20260508,MKP010,dedupe_key_uniqueness,No,High,Programmer Analyst,Confirm business rule before report release
+QC-RUN-MKP010-20260508-dwh_load_completeness,RUN-MKP010-20260508,MKP010,dwh_load_completeness,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP010-20260508-suppression_logic_review,RUN-MKP010-20260508,MKP010,suppression_logic_review,No,High,Programmer Analyst,Rerun DWH load and capture tieout
+QC-RUN-MKP010-20260508-report_metric_tieout,RUN-MKP010-20260508,MKP010,report_metric_tieout,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP011-20260421-row_count_reconciliation,RUN-MKP011-20260421,MKP011,row_count_reconciliation,No,Medium,Reporting Analyst,Investigate source file variance
+QC-RUN-MKP011-20260421-critical_field_presence,RUN-MKP011-20260421,MKP011,critical_field_presence,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP011-20260421-dedupe_key_uniqueness,RUN-MKP011-20260421,MKP011,dedupe_key_uniqueness,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP011-20260421-dwh_load_completeness,RUN-MKP011-20260421,MKP011,dwh_load_completeness,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP011-20260421-suppression_logic_review,RUN-MKP011-20260421,MKP011,suppression_logic_review,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP011-20260421-report_metric_tieout,RUN-MKP011-20260421,MKP011,report_metric_tieout,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP011-20260428-row_count_reconciliation,RUN-MKP011-20260428,MKP011,row_count_reconciliation,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP011-20260428-critical_field_presence,RUN-MKP011-20260428,MKP011,critical_field_presence,No,Medium,Programmer Analyst,Investigate source file variance
+QC-RUN-MKP011-20260428-dedupe_key_uniqueness,RUN-MKP011-20260428,MKP011,dedupe_key_uniqueness,No,Medium,Programmer Analyst,Confirm business rule before report release
+QC-RUN-MKP011-20260428-dwh_load_completeness,RUN-MKP011-20260428,MKP011,dwh_load_completeness,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP011-20260428-suppression_logic_review,RUN-MKP011-20260428,MKP011,suppression_logic_review,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP011-20260428-report_metric_tieout,RUN-MKP011-20260428,MKP011,report_metric_tieout,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP011-20260505-row_count_reconciliation,RUN-MKP011-20260505,MKP011,row_count_reconciliation,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP011-20260505-critical_field_presence,RUN-MKP011-20260505,MKP011,critical_field_presence,No,Medium,Programmer Analyst,Investigate source file variance
+QC-RUN-MKP011-20260505-dedupe_key_uniqueness,RUN-MKP011-20260505,MKP011,dedupe_key_uniqueness,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP011-20260505-dwh_load_completeness,RUN-MKP011-20260505,MKP011,dwh_load_completeness,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP011-20260505-suppression_logic_review,RUN-MKP011-20260505,MKP011,suppression_logic_review,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP011-20260505-report_metric_tieout,RUN-MKP011-20260505,MKP011,report_metric_tieout,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP012-20260420-row_count_reconciliation,RUN-MKP012-20260420,MKP012,row_count_reconciliation,No,High,SQL Developer,Rerun DWH load and capture tieout
+QC-RUN-MKP012-20260420-critical_field_presence,RUN-MKP012-20260420,MKP012,critical_field_presence,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP012-20260420-dedupe_key_uniqueness,RUN-MKP012-20260420,MKP012,dedupe_key_uniqueness,No,High,Reporting Analyst,Confirm business rule before report release
+QC-RUN-MKP012-20260420-dwh_load_completeness,RUN-MKP012-20260420,MKP012,dwh_load_completeness,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP012-20260420-suppression_logic_review,RUN-MKP012-20260420,MKP012,suppression_logic_review,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP012-20260420-report_metric_tieout,RUN-MKP012-20260420,MKP012,report_metric_tieout,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP012-20260421-row_count_reconciliation,RUN-MKP012-20260421,MKP012,row_count_reconciliation,No,High,Reporting Analyst,Update wiki with exception handling step
+QC-RUN-MKP012-20260421-critical_field_presence,RUN-MKP012-20260421,MKP012,critical_field_presence,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP012-20260421-dedupe_key_uniqueness,RUN-MKP012-20260421,MKP012,dedupe_key_uniqueness,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP012-20260421-dwh_load_completeness,RUN-MKP012-20260421,MKP012,dwh_load_completeness,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP012-20260421-suppression_logic_review,RUN-MKP012-20260421,MKP012,suppression_logic_review,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP012-20260421-report_metric_tieout,RUN-MKP012-20260421,MKP012,report_metric_tieout,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP012-20260422-row_count_reconciliation,RUN-MKP012-20260422,MKP012,row_count_reconciliation,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP012-20260422-critical_field_presence,RUN-MKP012-20260422,MKP012,critical_field_presence,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP012-20260422-dedupe_key_uniqueness,RUN-MKP012-20260422,MKP012,dedupe_key_uniqueness,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP012-20260422-dwh_load_completeness,RUN-MKP012-20260422,MKP012,dwh_load_completeness,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP012-20260422-suppression_logic_review,RUN-MKP012-20260422,MKP012,suppression_logic_review,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP012-20260422-report_metric_tieout,RUN-MKP012-20260422,MKP012,report_metric_tieout,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP012-20260423-row_count_reconciliation,RUN-MKP012-20260423,MKP012,row_count_reconciliation,No,Critical,Programmer Analyst,Update wiki with exception handling step
+QC-RUN-MKP012-20260423-critical_field_presence,RUN-MKP012-20260423,MKP012,critical_field_presence,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP012-20260423-dedupe_key_uniqueness,RUN-MKP012-20260423,MKP012,dedupe_key_uniqueness,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP012-20260423-dwh_load_completeness,RUN-MKP012-20260423,MKP012,dwh_load_completeness,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP012-20260423-suppression_logic_review,RUN-MKP012-20260423,MKP012,suppression_logic_review,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP012-20260423-report_metric_tieout,RUN-MKP012-20260423,MKP012,report_metric_tieout,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP012-20260424-row_count_reconciliation,RUN-MKP012-20260424,MKP012,row_count_reconciliation,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP012-20260424-critical_field_presence,RUN-MKP012-20260424,MKP012,critical_field_presence,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP012-20260424-dedupe_key_uniqueness,RUN-MKP012-20260424,MKP012,dedupe_key_uniqueness,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP012-20260424-dwh_load_completeness,RUN-MKP012-20260424,MKP012,dwh_load_completeness,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP012-20260424-suppression_logic_review,RUN-MKP012-20260424,MKP012,suppression_logic_review,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP012-20260424-report_metric_tieout,RUN-MKP012-20260424,MKP012,report_metric_tieout,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP012-20260425-row_count_reconciliation,RUN-MKP012-20260425,MKP012,row_count_reconciliation,No,High,Reporting Analyst,Rerun DWH load and capture tieout
+QC-RUN-MKP012-20260425-critical_field_presence,RUN-MKP012-20260425,MKP012,critical_field_presence,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP012-20260425-dedupe_key_uniqueness,RUN-MKP012-20260425,MKP012,dedupe_key_uniqueness,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP012-20260425-dwh_load_completeness,RUN-MKP012-20260425,MKP012,dwh_load_completeness,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP012-20260425-suppression_logic_review,RUN-MKP012-20260425,MKP012,suppression_logic_review,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP012-20260425-report_metric_tieout,RUN-MKP012-20260425,MKP012,report_metric_tieout,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP012-20260426-row_count_reconciliation,RUN-MKP012-20260426,MKP012,row_count_reconciliation,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP012-20260426-critical_field_presence,RUN-MKP012-20260426,MKP012,critical_field_presence,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP012-20260426-dedupe_key_uniqueness,RUN-MKP012-20260426,MKP012,dedupe_key_uniqueness,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP012-20260426-dwh_load_completeness,RUN-MKP012-20260426,MKP012,dwh_load_completeness,No,High,Programmer Analyst,Update wiki with exception handling step
+QC-RUN-MKP012-20260426-suppression_logic_review,RUN-MKP012-20260426,MKP012,suppression_logic_review,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP012-20260426-report_metric_tieout,RUN-MKP012-20260426,MKP012,report_metric_tieout,No,Medium,SQL Developer,Confirm business rule before report release
+QC-RUN-MKP012-20260427-row_count_reconciliation,RUN-MKP012-20260427,MKP012,row_count_reconciliation,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP012-20260427-critical_field_presence,RUN-MKP012-20260427,MKP012,critical_field_presence,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP012-20260427-dedupe_key_uniqueness,RUN-MKP012-20260427,MKP012,dedupe_key_uniqueness,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP012-20260427-dwh_load_completeness,RUN-MKP012-20260427,MKP012,dwh_load_completeness,No,High,Reporting Analyst,Investigate source file variance
+QC-RUN-MKP012-20260427-suppression_logic_review,RUN-MKP012-20260427,MKP012,suppression_logic_review,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP012-20260427-report_metric_tieout,RUN-MKP012-20260427,MKP012,report_metric_tieout,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP012-20260428-row_count_reconciliation,RUN-MKP012-20260428,MKP012,row_count_reconciliation,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP012-20260428-critical_field_presence,RUN-MKP012-20260428,MKP012,critical_field_presence,No,Medium,Programmer Analyst,Update wiki with exception handling step
+QC-RUN-MKP012-20260428-dedupe_key_uniqueness,RUN-MKP012-20260428,MKP012,dedupe_key_uniqueness,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP012-20260428-dwh_load_completeness,RUN-MKP012-20260428,MKP012,dwh_load_completeness,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP012-20260428-suppression_logic_review,RUN-MKP012-20260428,MKP012,suppression_logic_review,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP012-20260428-report_metric_tieout,RUN-MKP012-20260428,MKP012,report_metric_tieout,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP012-20260429-row_count_reconciliation,RUN-MKP012-20260429,MKP012,row_count_reconciliation,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP012-20260429-critical_field_presence,RUN-MKP012-20260429,MKP012,critical_field_presence,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP012-20260429-dedupe_key_uniqueness,RUN-MKP012-20260429,MKP012,dedupe_key_uniqueness,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP012-20260429-dwh_load_completeness,RUN-MKP012-20260429,MKP012,dwh_load_completeness,No,Critical,Programmer Analyst,Confirm business rule before report release
+QC-RUN-MKP012-20260429-suppression_logic_review,RUN-MKP012-20260429,MKP012,suppression_logic_review,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP012-20260429-report_metric_tieout,RUN-MKP012-20260429,MKP012,report_metric_tieout,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP012-20260430-row_count_reconciliation,RUN-MKP012-20260430,MKP012,row_count_reconciliation,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP012-20260430-critical_field_presence,RUN-MKP012-20260430,MKP012,critical_field_presence,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP012-20260430-dedupe_key_uniqueness,RUN-MKP012-20260430,MKP012,dedupe_key_uniqueness,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP012-20260430-dwh_load_completeness,RUN-MKP012-20260430,MKP012,dwh_load_completeness,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP012-20260430-suppression_logic_review,RUN-MKP012-20260430,MKP012,suppression_logic_review,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP012-20260430-report_metric_tieout,RUN-MKP012-20260430,MKP012,report_metric_tieout,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP012-20260501-row_count_reconciliation,RUN-MKP012-20260501,MKP012,row_count_reconciliation,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP012-20260501-critical_field_presence,RUN-MKP012-20260501,MKP012,critical_field_presence,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP012-20260501-dedupe_key_uniqueness,RUN-MKP012-20260501,MKP012,dedupe_key_uniqueness,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP012-20260501-dwh_load_completeness,RUN-MKP012-20260501,MKP012,dwh_load_completeness,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP012-20260501-suppression_logic_review,RUN-MKP012-20260501,MKP012,suppression_logic_review,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP012-20260501-report_metric_tieout,RUN-MKP012-20260501,MKP012,report_metric_tieout,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP012-20260502-row_count_reconciliation,RUN-MKP012-20260502,MKP012,row_count_reconciliation,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP012-20260502-critical_field_presence,RUN-MKP012-20260502,MKP012,critical_field_presence,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP012-20260502-dedupe_key_uniqueness,RUN-MKP012-20260502,MKP012,dedupe_key_uniqueness,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP012-20260502-dwh_load_completeness,RUN-MKP012-20260502,MKP012,dwh_load_completeness,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP012-20260502-suppression_logic_review,RUN-MKP012-20260502,MKP012,suppression_logic_review,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP012-20260502-report_metric_tieout,RUN-MKP012-20260502,MKP012,report_metric_tieout,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP012-20260503-row_count_reconciliation,RUN-MKP012-20260503,MKP012,row_count_reconciliation,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP012-20260503-critical_field_presence,RUN-MKP012-20260503,MKP012,critical_field_presence,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP012-20260503-dedupe_key_uniqueness,RUN-MKP012-20260503,MKP012,dedupe_key_uniqueness,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP012-20260503-dwh_load_completeness,RUN-MKP012-20260503,MKP012,dwh_load_completeness,No,High,Reporting Analyst,Update wiki with exception handling step
+QC-RUN-MKP012-20260503-suppression_logic_review,RUN-MKP012-20260503,MKP012,suppression_logic_review,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP012-20260503-report_metric_tieout,RUN-MKP012-20260503,MKP012,report_metric_tieout,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP012-20260504-row_count_reconciliation,RUN-MKP012-20260504,MKP012,row_count_reconciliation,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP012-20260504-critical_field_presence,RUN-MKP012-20260504,MKP012,critical_field_presence,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP012-20260504-dedupe_key_uniqueness,RUN-MKP012-20260504,MKP012,dedupe_key_uniqueness,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP012-20260504-dwh_load_completeness,RUN-MKP012-20260504,MKP012,dwh_load_completeness,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP012-20260504-suppression_logic_review,RUN-MKP012-20260504,MKP012,suppression_logic_review,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP012-20260504-report_metric_tieout,RUN-MKP012-20260504,MKP012,report_metric_tieout,No,Critical,SQL Developer,Confirm business rule before report release
+QC-RUN-MKP012-20260505-row_count_reconciliation,RUN-MKP012-20260505,MKP012,row_count_reconciliation,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP012-20260505-critical_field_presence,RUN-MKP012-20260505,MKP012,critical_field_presence,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP012-20260505-dedupe_key_uniqueness,RUN-MKP012-20260505,MKP012,dedupe_key_uniqueness,No,High,SQL Developer,Investigate source file variance
+QC-RUN-MKP012-20260505-dwh_load_completeness,RUN-MKP012-20260505,MKP012,dwh_load_completeness,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP012-20260505-suppression_logic_review,RUN-MKP012-20260505,MKP012,suppression_logic_review,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP012-20260505-report_metric_tieout,RUN-MKP012-20260505,MKP012,report_metric_tieout,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP012-20260506-row_count_reconciliation,RUN-MKP012-20260506,MKP012,row_count_reconciliation,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP012-20260506-critical_field_presence,RUN-MKP012-20260506,MKP012,critical_field_presence,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP012-20260506-dedupe_key_uniqueness,RUN-MKP012-20260506,MKP012,dedupe_key_uniqueness,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP012-20260506-dwh_load_completeness,RUN-MKP012-20260506,MKP012,dwh_load_completeness,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP012-20260506-suppression_logic_review,RUN-MKP012-20260506,MKP012,suppression_logic_review,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP012-20260506-report_metric_tieout,RUN-MKP012-20260506,MKP012,report_metric_tieout,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP012-20260507-row_count_reconciliation,RUN-MKP012-20260507,MKP012,row_count_reconciliation,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP012-20260507-critical_field_presence,RUN-MKP012-20260507,MKP012,critical_field_presence,No,High,Reporting Analyst,Confirm business rule before report release
+QC-RUN-MKP012-20260507-dedupe_key_uniqueness,RUN-MKP012-20260507,MKP012,dedupe_key_uniqueness,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP012-20260507-dwh_load_completeness,RUN-MKP012-20260507,MKP012,dwh_load_completeness,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP012-20260507-suppression_logic_review,RUN-MKP012-20260507,MKP012,suppression_logic_review,No,High,SQL Developer,Update wiki with exception handling step
+QC-RUN-MKP012-20260507-report_metric_tieout,RUN-MKP012-20260507,MKP012,report_metric_tieout,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP012-20260508-row_count_reconciliation,RUN-MKP012-20260508,MKP012,row_count_reconciliation,No,Critical,Reporting Analyst,Rerun DWH load and capture tieout
+QC-RUN-MKP012-20260508-critical_field_presence,RUN-MKP012-20260508,MKP012,critical_field_presence,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP012-20260508-dedupe_key_uniqueness,RUN-MKP012-20260508,MKP012,dedupe_key_uniqueness,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP012-20260508-dwh_load_completeness,RUN-MKP012-20260508,MKP012,dwh_load_completeness,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP012-20260508-suppression_logic_review,RUN-MKP012-20260508,MKP012,suppression_logic_review,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP012-20260508-report_metric_tieout,RUN-MKP012-20260508,MKP012,report_metric_tieout,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP012-20260509-row_count_reconciliation,RUN-MKP012-20260509,MKP012,row_count_reconciliation,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP012-20260509-critical_field_presence,RUN-MKP012-20260509,MKP012,critical_field_presence,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP012-20260509-dedupe_key_uniqueness,RUN-MKP012-20260509,MKP012,dedupe_key_uniqueness,No,High,Reporting Analyst,Update wiki with exception handling step
+QC-RUN-MKP012-20260509-dwh_load_completeness,RUN-MKP012-20260509,MKP012,dwh_load_completeness,No,Critical,Reporting Analyst,Update wiki with exception handling step
+QC-RUN-MKP012-20260509-suppression_logic_review,RUN-MKP012-20260509,MKP012,suppression_logic_review,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP012-20260509-report_metric_tieout,RUN-MKP012-20260509,MKP012,report_metric_tieout,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP013-20260421-row_count_reconciliation,RUN-MKP013-20260421,MKP013,row_count_reconciliation,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP013-20260421-critical_field_presence,RUN-MKP013-20260421,MKP013,critical_field_presence,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP013-20260421-dedupe_key_uniqueness,RUN-MKP013-20260421,MKP013,dedupe_key_uniqueness,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP013-20260421-dwh_load_completeness,RUN-MKP013-20260421,MKP013,dwh_load_completeness,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP013-20260421-suppression_logic_review,RUN-MKP013-20260421,MKP013,suppression_logic_review,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP013-20260421-report_metric_tieout,RUN-MKP013-20260421,MKP013,report_metric_tieout,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP013-20260424-row_count_reconciliation,RUN-MKP013-20260424,MKP013,row_count_reconciliation,No,High,SQL Developer,Update wiki with exception handling step
+QC-RUN-MKP013-20260424-critical_field_presence,RUN-MKP013-20260424,MKP013,critical_field_presence,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP013-20260424-dedupe_key_uniqueness,RUN-MKP013-20260424,MKP013,dedupe_key_uniqueness,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP013-20260424-dwh_load_completeness,RUN-MKP013-20260424,MKP013,dwh_load_completeness,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP013-20260424-suppression_logic_review,RUN-MKP013-20260424,MKP013,suppression_logic_review,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP013-20260424-report_metric_tieout,RUN-MKP013-20260424,MKP013,report_metric_tieout,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP013-20260428-row_count_reconciliation,RUN-MKP013-20260428,MKP013,row_count_reconciliation,No,Medium,Programmer Analyst,Update wiki with exception handling step
+QC-RUN-MKP013-20260428-critical_field_presence,RUN-MKP013-20260428,MKP013,critical_field_presence,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP013-20260428-dedupe_key_uniqueness,RUN-MKP013-20260428,MKP013,dedupe_key_uniqueness,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP013-20260428-dwh_load_completeness,RUN-MKP013-20260428,MKP013,dwh_load_completeness,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP013-20260428-suppression_logic_review,RUN-MKP013-20260428,MKP013,suppression_logic_review,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP013-20260428-report_metric_tieout,RUN-MKP013-20260428,MKP013,report_metric_tieout,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP013-20260501-row_count_reconciliation,RUN-MKP013-20260501,MKP013,row_count_reconciliation,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP013-20260501-critical_field_presence,RUN-MKP013-20260501,MKP013,critical_field_presence,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP013-20260501-dedupe_key_uniqueness,RUN-MKP013-20260501,MKP013,dedupe_key_uniqueness,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP013-20260501-dwh_load_completeness,RUN-MKP013-20260501,MKP013,dwh_load_completeness,No,Medium,Programmer Analyst,Rerun DWH load and capture tieout
+QC-RUN-MKP013-20260501-suppression_logic_review,RUN-MKP013-20260501,MKP013,suppression_logic_review,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP013-20260501-report_metric_tieout,RUN-MKP013-20260501,MKP013,report_metric_tieout,No,High,Reporting Analyst,Confirm business rule before report release
+QC-RUN-MKP013-20260505-row_count_reconciliation,RUN-MKP013-20260505,MKP013,row_count_reconciliation,No,Medium,SQL Developer,Investigate source file variance
+QC-RUN-MKP013-20260505-critical_field_presence,RUN-MKP013-20260505,MKP013,critical_field_presence,No,High,Programmer Analyst,Rerun DWH load and capture tieout
+QC-RUN-MKP013-20260505-dedupe_key_uniqueness,RUN-MKP013-20260505,MKP013,dedupe_key_uniqueness,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP013-20260505-dwh_load_completeness,RUN-MKP013-20260505,MKP013,dwh_load_completeness,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP013-20260505-suppression_logic_review,RUN-MKP013-20260505,MKP013,suppression_logic_review,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP013-20260505-report_metric_tieout,RUN-MKP013-20260505,MKP013,report_metric_tieout,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP013-20260508-row_count_reconciliation,RUN-MKP013-20260508,MKP013,row_count_reconciliation,No,Critical,Programmer Analyst,Investigate source file variance
+QC-RUN-MKP013-20260508-critical_field_presence,RUN-MKP013-20260508,MKP013,critical_field_presence,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP013-20260508-dedupe_key_uniqueness,RUN-MKP013-20260508,MKP013,dedupe_key_uniqueness,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP013-20260508-dwh_load_completeness,RUN-MKP013-20260508,MKP013,dwh_load_completeness,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP013-20260508-suppression_logic_review,RUN-MKP013-20260508,MKP013,suppression_logic_review,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP013-20260508-report_metric_tieout,RUN-MKP013-20260508,MKP013,report_metric_tieout,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP014-20260421-row_count_reconciliation,RUN-MKP014-20260421,MKP014,row_count_reconciliation,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP014-20260421-critical_field_presence,RUN-MKP014-20260421,MKP014,critical_field_presence,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP014-20260421-dedupe_key_uniqueness,RUN-MKP014-20260421,MKP014,dedupe_key_uniqueness,No,High,SQL Developer,Rerun DWH load and capture tieout
+QC-RUN-MKP014-20260421-dwh_load_completeness,RUN-MKP014-20260421,MKP014,dwh_load_completeness,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP014-20260421-suppression_logic_review,RUN-MKP014-20260421,MKP014,suppression_logic_review,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP014-20260421-report_metric_tieout,RUN-MKP014-20260421,MKP014,report_metric_tieout,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP014-20260424-row_count_reconciliation,RUN-MKP014-20260424,MKP014,row_count_reconciliation,No,Medium,Reporting Analyst,Rerun DWH load and capture tieout
+QC-RUN-MKP014-20260424-critical_field_presence,RUN-MKP014-20260424,MKP014,critical_field_presence,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP014-20260424-dedupe_key_uniqueness,RUN-MKP014-20260424,MKP014,dedupe_key_uniqueness,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP014-20260424-dwh_load_completeness,RUN-MKP014-20260424,MKP014,dwh_load_completeness,No,Medium,SQL Developer,Update wiki with exception handling step
+QC-RUN-MKP014-20260424-suppression_logic_review,RUN-MKP014-20260424,MKP014,suppression_logic_review,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP014-20260424-report_metric_tieout,RUN-MKP014-20260424,MKP014,report_metric_tieout,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP014-20260428-row_count_reconciliation,RUN-MKP014-20260428,MKP014,row_count_reconciliation,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP014-20260428-critical_field_presence,RUN-MKP014-20260428,MKP014,critical_field_presence,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP014-20260428-dedupe_key_uniqueness,RUN-MKP014-20260428,MKP014,dedupe_key_uniqueness,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP014-20260428-dwh_load_completeness,RUN-MKP014-20260428,MKP014,dwh_load_completeness,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP014-20260428-suppression_logic_review,RUN-MKP014-20260428,MKP014,suppression_logic_review,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP014-20260428-report_metric_tieout,RUN-MKP014-20260428,MKP014,report_metric_tieout,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP014-20260501-row_count_reconciliation,RUN-MKP014-20260501,MKP014,row_count_reconciliation,No,Critical,Programmer Analyst,Rerun DWH load and capture tieout
+QC-RUN-MKP014-20260501-critical_field_presence,RUN-MKP014-20260501,MKP014,critical_field_presence,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP014-20260501-dedupe_key_uniqueness,RUN-MKP014-20260501,MKP014,dedupe_key_uniqueness,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP014-20260501-dwh_load_completeness,RUN-MKP014-20260501,MKP014,dwh_load_completeness,No,Critical,Programmer Analyst,Investigate source file variance
+QC-RUN-MKP014-20260501-suppression_logic_review,RUN-MKP014-20260501,MKP014,suppression_logic_review,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP014-20260501-report_metric_tieout,RUN-MKP014-20260501,MKP014,report_metric_tieout,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP014-20260505-row_count_reconciliation,RUN-MKP014-20260505,MKP014,row_count_reconciliation,No,High,Reporting Analyst,Investigate source file variance
+QC-RUN-MKP014-20260505-critical_field_presence,RUN-MKP014-20260505,MKP014,critical_field_presence,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP014-20260505-dedupe_key_uniqueness,RUN-MKP014-20260505,MKP014,dedupe_key_uniqueness,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP014-20260505-dwh_load_completeness,RUN-MKP014-20260505,MKP014,dwh_load_completeness,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP014-20260505-suppression_logic_review,RUN-MKP014-20260505,MKP014,suppression_logic_review,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP014-20260505-report_metric_tieout,RUN-MKP014-20260505,MKP014,report_metric_tieout,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP014-20260508-row_count_reconciliation,RUN-MKP014-20260508,MKP014,row_count_reconciliation,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP014-20260508-critical_field_presence,RUN-MKP014-20260508,MKP014,critical_field_presence,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP014-20260508-dedupe_key_uniqueness,RUN-MKP014-20260508,MKP014,dedupe_key_uniqueness,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP014-20260508-dwh_load_completeness,RUN-MKP014-20260508,MKP014,dwh_load_completeness,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP014-20260508-suppression_logic_review,RUN-MKP014-20260508,MKP014,suppression_logic_review,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP014-20260508-report_metric_tieout,RUN-MKP014-20260508,MKP014,report_metric_tieout,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP015-20260421-row_count_reconciliation,RUN-MKP015-20260421,MKP015,row_count_reconciliation,No,Critical,Reporting Analyst,Update wiki with exception handling step
+QC-RUN-MKP015-20260421-critical_field_presence,RUN-MKP015-20260421,MKP015,critical_field_presence,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP015-20260421-dedupe_key_uniqueness,RUN-MKP015-20260421,MKP015,dedupe_key_uniqueness,No,Critical,Reporting Analyst,Rerun DWH load and capture tieout
+QC-RUN-MKP015-20260421-dwh_load_completeness,RUN-MKP015-20260421,MKP015,dwh_load_completeness,No,Critical,Reporting Analyst,Confirm business rule before report release
+QC-RUN-MKP015-20260421-suppression_logic_review,RUN-MKP015-20260421,MKP015,suppression_logic_review,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP015-20260421-report_metric_tieout,RUN-MKP015-20260421,MKP015,report_metric_tieout,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP015-20260428-row_count_reconciliation,RUN-MKP015-20260428,MKP015,row_count_reconciliation,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP015-20260428-critical_field_presence,RUN-MKP015-20260428,MKP015,critical_field_presence,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP015-20260428-dedupe_key_uniqueness,RUN-MKP015-20260428,MKP015,dedupe_key_uniqueness,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP015-20260428-dwh_load_completeness,RUN-MKP015-20260428,MKP015,dwh_load_completeness,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP015-20260428-suppression_logic_review,RUN-MKP015-20260428,MKP015,suppression_logic_review,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP015-20260428-report_metric_tieout,RUN-MKP015-20260428,MKP015,report_metric_tieout,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP015-20260505-row_count_reconciliation,RUN-MKP015-20260505,MKP015,row_count_reconciliation,No,Medium,Reporting Analyst,Confirm business rule before report release
+QC-RUN-MKP015-20260505-critical_field_presence,RUN-MKP015-20260505,MKP015,critical_field_presence,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP015-20260505-dedupe_key_uniqueness,RUN-MKP015-20260505,MKP015,dedupe_key_uniqueness,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP015-20260505-dwh_load_completeness,RUN-MKP015-20260505,MKP015,dwh_load_completeness,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP015-20260505-suppression_logic_review,RUN-MKP015-20260505,MKP015,suppression_logic_review,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP015-20260505-report_metric_tieout,RUN-MKP015-20260505,MKP015,report_metric_tieout,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP016-20260420-row_count_reconciliation,RUN-MKP016-20260420,MKP016,row_count_reconciliation,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP016-20260420-critical_field_presence,RUN-MKP016-20260420,MKP016,critical_field_presence,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP016-20260420-dedupe_key_uniqueness,RUN-MKP016-20260420,MKP016,dedupe_key_uniqueness,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP016-20260420-dwh_load_completeness,RUN-MKP016-20260420,MKP016,dwh_load_completeness,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP016-20260420-suppression_logic_review,RUN-MKP016-20260420,MKP016,suppression_logic_review,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP016-20260420-report_metric_tieout,RUN-MKP016-20260420,MKP016,report_metric_tieout,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP016-20260421-row_count_reconciliation,RUN-MKP016-20260421,MKP016,row_count_reconciliation,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP016-20260421-critical_field_presence,RUN-MKP016-20260421,MKP016,critical_field_presence,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP016-20260421-dedupe_key_uniqueness,RUN-MKP016-20260421,MKP016,dedupe_key_uniqueness,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP016-20260421-dwh_load_completeness,RUN-MKP016-20260421,MKP016,dwh_load_completeness,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP016-20260421-suppression_logic_review,RUN-MKP016-20260421,MKP016,suppression_logic_review,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP016-20260421-report_metric_tieout,RUN-MKP016-20260421,MKP016,report_metric_tieout,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP016-20260422-row_count_reconciliation,RUN-MKP016-20260422,MKP016,row_count_reconciliation,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP016-20260422-critical_field_presence,RUN-MKP016-20260422,MKP016,critical_field_presence,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP016-20260422-dedupe_key_uniqueness,RUN-MKP016-20260422,MKP016,dedupe_key_uniqueness,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP016-20260422-dwh_load_completeness,RUN-MKP016-20260422,MKP016,dwh_load_completeness,No,Critical,Programmer Analyst,Rerun DWH load and capture tieout
+QC-RUN-MKP016-20260422-suppression_logic_review,RUN-MKP016-20260422,MKP016,suppression_logic_review,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP016-20260422-report_metric_tieout,RUN-MKP016-20260422,MKP016,report_metric_tieout,No,Critical,SQL Developer,Update wiki with exception handling step
+QC-RUN-MKP016-20260423-row_count_reconciliation,RUN-MKP016-20260423,MKP016,row_count_reconciliation,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP016-20260423-critical_field_presence,RUN-MKP016-20260423,MKP016,critical_field_presence,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP016-20260423-dedupe_key_uniqueness,RUN-MKP016-20260423,MKP016,dedupe_key_uniqueness,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP016-20260423-dwh_load_completeness,RUN-MKP016-20260423,MKP016,dwh_load_completeness,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP016-20260423-suppression_logic_review,RUN-MKP016-20260423,MKP016,suppression_logic_review,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP016-20260423-report_metric_tieout,RUN-MKP016-20260423,MKP016,report_metric_tieout,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP016-20260424-row_count_reconciliation,RUN-MKP016-20260424,MKP016,row_count_reconciliation,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP016-20260424-critical_field_presence,RUN-MKP016-20260424,MKP016,critical_field_presence,No,Medium,SQL Developer,Update wiki with exception handling step
+QC-RUN-MKP016-20260424-dedupe_key_uniqueness,RUN-MKP016-20260424,MKP016,dedupe_key_uniqueness,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP016-20260424-dwh_load_completeness,RUN-MKP016-20260424,MKP016,dwh_load_completeness,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP016-20260424-suppression_logic_review,RUN-MKP016-20260424,MKP016,suppression_logic_review,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP016-20260424-report_metric_tieout,RUN-MKP016-20260424,MKP016,report_metric_tieout,No,Critical,SQL Developer,Confirm business rule before report release
+QC-RUN-MKP016-20260425-row_count_reconciliation,RUN-MKP016-20260425,MKP016,row_count_reconciliation,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP016-20260425-critical_field_presence,RUN-MKP016-20260425,MKP016,critical_field_presence,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP016-20260425-dedupe_key_uniqueness,RUN-MKP016-20260425,MKP016,dedupe_key_uniqueness,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP016-20260425-dwh_load_completeness,RUN-MKP016-20260425,MKP016,dwh_load_completeness,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP016-20260425-suppression_logic_review,RUN-MKP016-20260425,MKP016,suppression_logic_review,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP016-20260425-report_metric_tieout,RUN-MKP016-20260425,MKP016,report_metric_tieout,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP016-20260426-row_count_reconciliation,RUN-MKP016-20260426,MKP016,row_count_reconciliation,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP016-20260426-critical_field_presence,RUN-MKP016-20260426,MKP016,critical_field_presence,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP016-20260426-dedupe_key_uniqueness,RUN-MKP016-20260426,MKP016,dedupe_key_uniqueness,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP016-20260426-dwh_load_completeness,RUN-MKP016-20260426,MKP016,dwh_load_completeness,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP016-20260426-suppression_logic_review,RUN-MKP016-20260426,MKP016,suppression_logic_review,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP016-20260426-report_metric_tieout,RUN-MKP016-20260426,MKP016,report_metric_tieout,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP016-20260427-row_count_reconciliation,RUN-MKP016-20260427,MKP016,row_count_reconciliation,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP016-20260427-critical_field_presence,RUN-MKP016-20260427,MKP016,critical_field_presence,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP016-20260427-dedupe_key_uniqueness,RUN-MKP016-20260427,MKP016,dedupe_key_uniqueness,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP016-20260427-dwh_load_completeness,RUN-MKP016-20260427,MKP016,dwh_load_completeness,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP016-20260427-suppression_logic_review,RUN-MKP016-20260427,MKP016,suppression_logic_review,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP016-20260427-report_metric_tieout,RUN-MKP016-20260427,MKP016,report_metric_tieout,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP016-20260428-row_count_reconciliation,RUN-MKP016-20260428,MKP016,row_count_reconciliation,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP016-20260428-critical_field_presence,RUN-MKP016-20260428,MKP016,critical_field_presence,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP016-20260428-dedupe_key_uniqueness,RUN-MKP016-20260428,MKP016,dedupe_key_uniqueness,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP016-20260428-dwh_load_completeness,RUN-MKP016-20260428,MKP016,dwh_load_completeness,No,Critical,SQL Developer,Confirm business rule before report release
+QC-RUN-MKP016-20260428-suppression_logic_review,RUN-MKP016-20260428,MKP016,suppression_logic_review,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP016-20260428-report_metric_tieout,RUN-MKP016-20260428,MKP016,report_metric_tieout,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP016-20260429-row_count_reconciliation,RUN-MKP016-20260429,MKP016,row_count_reconciliation,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP016-20260429-critical_field_presence,RUN-MKP016-20260429,MKP016,critical_field_presence,No,High,SQL Developer,Confirm business rule before report release
+QC-RUN-MKP016-20260429-dedupe_key_uniqueness,RUN-MKP016-20260429,MKP016,dedupe_key_uniqueness,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP016-20260429-dwh_load_completeness,RUN-MKP016-20260429,MKP016,dwh_load_completeness,No,High,SQL Developer,Rerun DWH load and capture tieout
+QC-RUN-MKP016-20260429-suppression_logic_review,RUN-MKP016-20260429,MKP016,suppression_logic_review,No,High,Programmer Analyst,Update wiki with exception handling step
+QC-RUN-MKP016-20260429-report_metric_tieout,RUN-MKP016-20260429,MKP016,report_metric_tieout,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP016-20260430-row_count_reconciliation,RUN-MKP016-20260430,MKP016,row_count_reconciliation,No,High,SQL Developer,Update wiki with exception handling step
+QC-RUN-MKP016-20260430-critical_field_presence,RUN-MKP016-20260430,MKP016,critical_field_presence,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP016-20260430-dedupe_key_uniqueness,RUN-MKP016-20260430,MKP016,dedupe_key_uniqueness,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP016-20260430-dwh_load_completeness,RUN-MKP016-20260430,MKP016,dwh_load_completeness,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP016-20260430-suppression_logic_review,RUN-MKP016-20260430,MKP016,suppression_logic_review,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP016-20260430-report_metric_tieout,RUN-MKP016-20260430,MKP016,report_metric_tieout,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP016-20260501-row_count_reconciliation,RUN-MKP016-20260501,MKP016,row_count_reconciliation,No,Medium,Programmer Analyst,Investigate source file variance
+QC-RUN-MKP016-20260501-critical_field_presence,RUN-MKP016-20260501,MKP016,critical_field_presence,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP016-20260501-dedupe_key_uniqueness,RUN-MKP016-20260501,MKP016,dedupe_key_uniqueness,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP016-20260501-dwh_load_completeness,RUN-MKP016-20260501,MKP016,dwh_load_completeness,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP016-20260501-suppression_logic_review,RUN-MKP016-20260501,MKP016,suppression_logic_review,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP016-20260501-report_metric_tieout,RUN-MKP016-20260501,MKP016,report_metric_tieout,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP016-20260502-row_count_reconciliation,RUN-MKP016-20260502,MKP016,row_count_reconciliation,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP016-20260502-critical_field_presence,RUN-MKP016-20260502,MKP016,critical_field_presence,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP016-20260502-dedupe_key_uniqueness,RUN-MKP016-20260502,MKP016,dedupe_key_uniqueness,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP016-20260502-dwh_load_completeness,RUN-MKP016-20260502,MKP016,dwh_load_completeness,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP016-20260502-suppression_logic_review,RUN-MKP016-20260502,MKP016,suppression_logic_review,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP016-20260502-report_metric_tieout,RUN-MKP016-20260502,MKP016,report_metric_tieout,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP016-20260503-row_count_reconciliation,RUN-MKP016-20260503,MKP016,row_count_reconciliation,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP016-20260503-critical_field_presence,RUN-MKP016-20260503,MKP016,critical_field_presence,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP016-20260503-dedupe_key_uniqueness,RUN-MKP016-20260503,MKP016,dedupe_key_uniqueness,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP016-20260503-dwh_load_completeness,RUN-MKP016-20260503,MKP016,dwh_load_completeness,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP016-20260503-suppression_logic_review,RUN-MKP016-20260503,MKP016,suppression_logic_review,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP016-20260503-report_metric_tieout,RUN-MKP016-20260503,MKP016,report_metric_tieout,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP016-20260504-row_count_reconciliation,RUN-MKP016-20260504,MKP016,row_count_reconciliation,No,Critical,SQL Developer,Investigate source file variance
+QC-RUN-MKP016-20260504-critical_field_presence,RUN-MKP016-20260504,MKP016,critical_field_presence,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP016-20260504-dedupe_key_uniqueness,RUN-MKP016-20260504,MKP016,dedupe_key_uniqueness,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP016-20260504-dwh_load_completeness,RUN-MKP016-20260504,MKP016,dwh_load_completeness,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP016-20260504-suppression_logic_review,RUN-MKP016-20260504,MKP016,suppression_logic_review,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP016-20260504-report_metric_tieout,RUN-MKP016-20260504,MKP016,report_metric_tieout,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP016-20260505-row_count_reconciliation,RUN-MKP016-20260505,MKP016,row_count_reconciliation,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP016-20260505-critical_field_presence,RUN-MKP016-20260505,MKP016,critical_field_presence,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP016-20260505-dedupe_key_uniqueness,RUN-MKP016-20260505,MKP016,dedupe_key_uniqueness,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP016-20260505-dwh_load_completeness,RUN-MKP016-20260505,MKP016,dwh_load_completeness,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP016-20260505-suppression_logic_review,RUN-MKP016-20260505,MKP016,suppression_logic_review,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP016-20260505-report_metric_tieout,RUN-MKP016-20260505,MKP016,report_metric_tieout,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP016-20260506-row_count_reconciliation,RUN-MKP016-20260506,MKP016,row_count_reconciliation,No,Critical,Reporting Analyst,Update wiki with exception handling step
+QC-RUN-MKP016-20260506-critical_field_presence,RUN-MKP016-20260506,MKP016,critical_field_presence,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP016-20260506-dedupe_key_uniqueness,RUN-MKP016-20260506,MKP016,dedupe_key_uniqueness,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP016-20260506-dwh_load_completeness,RUN-MKP016-20260506,MKP016,dwh_load_completeness,No,High,SQL Developer,Rerun DWH load and capture tieout
+QC-RUN-MKP016-20260506-suppression_logic_review,RUN-MKP016-20260506,MKP016,suppression_logic_review,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP016-20260506-report_metric_tieout,RUN-MKP016-20260506,MKP016,report_metric_tieout,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP016-20260507-row_count_reconciliation,RUN-MKP016-20260507,MKP016,row_count_reconciliation,No,High,Reporting Analyst,Confirm business rule before report release
+QC-RUN-MKP016-20260507-critical_field_presence,RUN-MKP016-20260507,MKP016,critical_field_presence,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP016-20260507-dedupe_key_uniqueness,RUN-MKP016-20260507,MKP016,dedupe_key_uniqueness,No,High,SQL Developer,Confirm business rule before report release
+QC-RUN-MKP016-20260507-dwh_load_completeness,RUN-MKP016-20260507,MKP016,dwh_load_completeness,No,High,Programmer Analyst,Investigate source file variance
+QC-RUN-MKP016-20260507-suppression_logic_review,RUN-MKP016-20260507,MKP016,suppression_logic_review,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP016-20260507-report_metric_tieout,RUN-MKP016-20260507,MKP016,report_metric_tieout,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP016-20260508-row_count_reconciliation,RUN-MKP016-20260508,MKP016,row_count_reconciliation,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP016-20260508-critical_field_presence,RUN-MKP016-20260508,MKP016,critical_field_presence,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP016-20260508-dedupe_key_uniqueness,RUN-MKP016-20260508,MKP016,dedupe_key_uniqueness,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP016-20260508-dwh_load_completeness,RUN-MKP016-20260508,MKP016,dwh_load_completeness,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP016-20260508-suppression_logic_review,RUN-MKP016-20260508,MKP016,suppression_logic_review,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP016-20260508-report_metric_tieout,RUN-MKP016-20260508,MKP016,report_metric_tieout,No,Medium,SQL Developer,Rerun DWH load and capture tieout
+QC-RUN-MKP016-20260509-row_count_reconciliation,RUN-MKP016-20260509,MKP016,row_count_reconciliation,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP016-20260509-critical_field_presence,RUN-MKP016-20260509,MKP016,critical_field_presence,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP016-20260509-dedupe_key_uniqueness,RUN-MKP016-20260509,MKP016,dedupe_key_uniqueness,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP016-20260509-dwh_load_completeness,RUN-MKP016-20260509,MKP016,dwh_load_completeness,No,Medium,Programmer Analyst,Rerun DWH load and capture tieout
+QC-RUN-MKP016-20260509-suppression_logic_review,RUN-MKP016-20260509,MKP016,suppression_logic_review,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP016-20260509-report_metric_tieout,RUN-MKP016-20260509,MKP016,report_metric_tieout,No,High,Reporting Analyst,Rerun DWH load and capture tieout
+QC-RUN-MKP017-20260420-row_count_reconciliation,RUN-MKP017-20260420,MKP017,row_count_reconciliation,No,Medium,Reporting Analyst,Update wiki with exception handling step
+QC-RUN-MKP017-20260420-critical_field_presence,RUN-MKP017-20260420,MKP017,critical_field_presence,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP017-20260420-dedupe_key_uniqueness,RUN-MKP017-20260420,MKP017,dedupe_key_uniqueness,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP017-20260420-dwh_load_completeness,RUN-MKP017-20260420,MKP017,dwh_load_completeness,No,Critical,Reporting Analyst,Update wiki with exception handling step
+QC-RUN-MKP017-20260420-suppression_logic_review,RUN-MKP017-20260420,MKP017,suppression_logic_review,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP017-20260420-report_metric_tieout,RUN-MKP017-20260420,MKP017,report_metric_tieout,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP017-20260421-row_count_reconciliation,RUN-MKP017-20260421,MKP017,row_count_reconciliation,No,High,Programmer Analyst,Update wiki with exception handling step
+QC-RUN-MKP017-20260421-critical_field_presence,RUN-MKP017-20260421,MKP017,critical_field_presence,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP017-20260421-dedupe_key_uniqueness,RUN-MKP017-20260421,MKP017,dedupe_key_uniqueness,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP017-20260421-dwh_load_completeness,RUN-MKP017-20260421,MKP017,dwh_load_completeness,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP017-20260421-suppression_logic_review,RUN-MKP017-20260421,MKP017,suppression_logic_review,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP017-20260421-report_metric_tieout,RUN-MKP017-20260421,MKP017,report_metric_tieout,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP017-20260422-row_count_reconciliation,RUN-MKP017-20260422,MKP017,row_count_reconciliation,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP017-20260422-critical_field_presence,RUN-MKP017-20260422,MKP017,critical_field_presence,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP017-20260422-dedupe_key_uniqueness,RUN-MKP017-20260422,MKP017,dedupe_key_uniqueness,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP017-20260422-dwh_load_completeness,RUN-MKP017-20260422,MKP017,dwh_load_completeness,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP017-20260422-suppression_logic_review,RUN-MKP017-20260422,MKP017,suppression_logic_review,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP017-20260422-report_metric_tieout,RUN-MKP017-20260422,MKP017,report_metric_tieout,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP017-20260423-row_count_reconciliation,RUN-MKP017-20260423,MKP017,row_count_reconciliation,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP017-20260423-critical_field_presence,RUN-MKP017-20260423,MKP017,critical_field_presence,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP017-20260423-dedupe_key_uniqueness,RUN-MKP017-20260423,MKP017,dedupe_key_uniqueness,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP017-20260423-dwh_load_completeness,RUN-MKP017-20260423,MKP017,dwh_load_completeness,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP017-20260423-suppression_logic_review,RUN-MKP017-20260423,MKP017,suppression_logic_review,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP017-20260423-report_metric_tieout,RUN-MKP017-20260423,MKP017,report_metric_tieout,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP017-20260424-row_count_reconciliation,RUN-MKP017-20260424,MKP017,row_count_reconciliation,No,High,Programmer Analyst,Investigate source file variance
+QC-RUN-MKP017-20260424-critical_field_presence,RUN-MKP017-20260424,MKP017,critical_field_presence,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP017-20260424-dedupe_key_uniqueness,RUN-MKP017-20260424,MKP017,dedupe_key_uniqueness,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP017-20260424-dwh_load_completeness,RUN-MKP017-20260424,MKP017,dwh_load_completeness,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP017-20260424-suppression_logic_review,RUN-MKP017-20260424,MKP017,suppression_logic_review,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP017-20260424-report_metric_tieout,RUN-MKP017-20260424,MKP017,report_metric_tieout,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP017-20260425-row_count_reconciliation,RUN-MKP017-20260425,MKP017,row_count_reconciliation,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP017-20260425-critical_field_presence,RUN-MKP017-20260425,MKP017,critical_field_presence,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP017-20260425-dedupe_key_uniqueness,RUN-MKP017-20260425,MKP017,dedupe_key_uniqueness,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP017-20260425-dwh_load_completeness,RUN-MKP017-20260425,MKP017,dwh_load_completeness,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP017-20260425-suppression_logic_review,RUN-MKP017-20260425,MKP017,suppression_logic_review,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP017-20260425-report_metric_tieout,RUN-MKP017-20260425,MKP017,report_metric_tieout,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP017-20260426-row_count_reconciliation,RUN-MKP017-20260426,MKP017,row_count_reconciliation,No,High,SQL Developer,Confirm business rule before report release
+QC-RUN-MKP017-20260426-critical_field_presence,RUN-MKP017-20260426,MKP017,critical_field_presence,No,High,Programmer Analyst,Confirm business rule before report release
+QC-RUN-MKP017-20260426-dedupe_key_uniqueness,RUN-MKP017-20260426,MKP017,dedupe_key_uniqueness,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP017-20260426-dwh_load_completeness,RUN-MKP017-20260426,MKP017,dwh_load_completeness,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP017-20260426-suppression_logic_review,RUN-MKP017-20260426,MKP017,suppression_logic_review,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP017-20260426-report_metric_tieout,RUN-MKP017-20260426,MKP017,report_metric_tieout,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP017-20260427-row_count_reconciliation,RUN-MKP017-20260427,MKP017,row_count_reconciliation,No,Medium,SQL Developer,Confirm business rule before report release
+QC-RUN-MKP017-20260427-critical_field_presence,RUN-MKP017-20260427,MKP017,critical_field_presence,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP017-20260427-dedupe_key_uniqueness,RUN-MKP017-20260427,MKP017,dedupe_key_uniqueness,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP017-20260427-dwh_load_completeness,RUN-MKP017-20260427,MKP017,dwh_load_completeness,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP017-20260427-suppression_logic_review,RUN-MKP017-20260427,MKP017,suppression_logic_review,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP017-20260427-report_metric_tieout,RUN-MKP017-20260427,MKP017,report_metric_tieout,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP017-20260428-row_count_reconciliation,RUN-MKP017-20260428,MKP017,row_count_reconciliation,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP017-20260428-critical_field_presence,RUN-MKP017-20260428,MKP017,critical_field_presence,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP017-20260428-dedupe_key_uniqueness,RUN-MKP017-20260428,MKP017,dedupe_key_uniqueness,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP017-20260428-dwh_load_completeness,RUN-MKP017-20260428,MKP017,dwh_load_completeness,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP017-20260428-suppression_logic_review,RUN-MKP017-20260428,MKP017,suppression_logic_review,No,Medium,Reporting Analyst,Rerun DWH load and capture tieout
+QC-RUN-MKP017-20260428-report_metric_tieout,RUN-MKP017-20260428,MKP017,report_metric_tieout,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP017-20260429-row_count_reconciliation,RUN-MKP017-20260429,MKP017,row_count_reconciliation,No,High,SQL Developer,Investigate source file variance
+QC-RUN-MKP017-20260429-critical_field_presence,RUN-MKP017-20260429,MKP017,critical_field_presence,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP017-20260429-dedupe_key_uniqueness,RUN-MKP017-20260429,MKP017,dedupe_key_uniqueness,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP017-20260429-dwh_load_completeness,RUN-MKP017-20260429,MKP017,dwh_load_completeness,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP017-20260429-suppression_logic_review,RUN-MKP017-20260429,MKP017,suppression_logic_review,No,High,SQL Developer,Confirm business rule before report release
+QC-RUN-MKP017-20260429-report_metric_tieout,RUN-MKP017-20260429,MKP017,report_metric_tieout,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP017-20260430-row_count_reconciliation,RUN-MKP017-20260430,MKP017,row_count_reconciliation,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP017-20260430-critical_field_presence,RUN-MKP017-20260430,MKP017,critical_field_presence,No,High,Programmer Analyst,Confirm business rule before report release
+QC-RUN-MKP017-20260430-dedupe_key_uniqueness,RUN-MKP017-20260430,MKP017,dedupe_key_uniqueness,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP017-20260430-dwh_load_completeness,RUN-MKP017-20260430,MKP017,dwh_load_completeness,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP017-20260430-suppression_logic_review,RUN-MKP017-20260430,MKP017,suppression_logic_review,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP017-20260430-report_metric_tieout,RUN-MKP017-20260430,MKP017,report_metric_tieout,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP017-20260501-row_count_reconciliation,RUN-MKP017-20260501,MKP017,row_count_reconciliation,No,Medium,SQL Developer,Confirm business rule before report release
+QC-RUN-MKP017-20260501-critical_field_presence,RUN-MKP017-20260501,MKP017,critical_field_presence,No,High,SQL Developer,Update wiki with exception handling step
+QC-RUN-MKP017-20260501-dedupe_key_uniqueness,RUN-MKP017-20260501,MKP017,dedupe_key_uniqueness,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP017-20260501-dwh_load_completeness,RUN-MKP017-20260501,MKP017,dwh_load_completeness,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP017-20260501-suppression_logic_review,RUN-MKP017-20260501,MKP017,suppression_logic_review,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP017-20260501-report_metric_tieout,RUN-MKP017-20260501,MKP017,report_metric_tieout,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP017-20260502-row_count_reconciliation,RUN-MKP017-20260502,MKP017,row_count_reconciliation,No,Critical,SQL Developer,Update wiki with exception handling step
+QC-RUN-MKP017-20260502-critical_field_presence,RUN-MKP017-20260502,MKP017,critical_field_presence,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP017-20260502-dedupe_key_uniqueness,RUN-MKP017-20260502,MKP017,dedupe_key_uniqueness,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP017-20260502-dwh_load_completeness,RUN-MKP017-20260502,MKP017,dwh_load_completeness,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP017-20260502-suppression_logic_review,RUN-MKP017-20260502,MKP017,suppression_logic_review,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP017-20260502-report_metric_tieout,RUN-MKP017-20260502,MKP017,report_metric_tieout,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP017-20260503-row_count_reconciliation,RUN-MKP017-20260503,MKP017,row_count_reconciliation,No,Medium,SQL Developer,Update wiki with exception handling step
+QC-RUN-MKP017-20260503-critical_field_presence,RUN-MKP017-20260503,MKP017,critical_field_presence,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP017-20260503-dedupe_key_uniqueness,RUN-MKP017-20260503,MKP017,dedupe_key_uniqueness,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP017-20260503-dwh_load_completeness,RUN-MKP017-20260503,MKP017,dwh_load_completeness,No,High,SQL Developer,Confirm business rule before report release
+QC-RUN-MKP017-20260503-suppression_logic_review,RUN-MKP017-20260503,MKP017,suppression_logic_review,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP017-20260503-report_metric_tieout,RUN-MKP017-20260503,MKP017,report_metric_tieout,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP017-20260504-row_count_reconciliation,RUN-MKP017-20260504,MKP017,row_count_reconciliation,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP017-20260504-critical_field_presence,RUN-MKP017-20260504,MKP017,critical_field_presence,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP017-20260504-dedupe_key_uniqueness,RUN-MKP017-20260504,MKP017,dedupe_key_uniqueness,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP017-20260504-dwh_load_completeness,RUN-MKP017-20260504,MKP017,dwh_load_completeness,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP017-20260504-suppression_logic_review,RUN-MKP017-20260504,MKP017,suppression_logic_review,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP017-20260504-report_metric_tieout,RUN-MKP017-20260504,MKP017,report_metric_tieout,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP017-20260505-row_count_reconciliation,RUN-MKP017-20260505,MKP017,row_count_reconciliation,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP017-20260505-critical_field_presence,RUN-MKP017-20260505,MKP017,critical_field_presence,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP017-20260505-dedupe_key_uniqueness,RUN-MKP017-20260505,MKP017,dedupe_key_uniqueness,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP017-20260505-dwh_load_completeness,RUN-MKP017-20260505,MKP017,dwh_load_completeness,No,High,Programmer Analyst,Investigate source file variance
+QC-RUN-MKP017-20260505-suppression_logic_review,RUN-MKP017-20260505,MKP017,suppression_logic_review,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP017-20260505-report_metric_tieout,RUN-MKP017-20260505,MKP017,report_metric_tieout,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP017-20260506-row_count_reconciliation,RUN-MKP017-20260506,MKP017,row_count_reconciliation,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP017-20260506-critical_field_presence,RUN-MKP017-20260506,MKP017,critical_field_presence,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP017-20260506-dedupe_key_uniqueness,RUN-MKP017-20260506,MKP017,dedupe_key_uniqueness,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP017-20260506-dwh_load_completeness,RUN-MKP017-20260506,MKP017,dwh_load_completeness,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP017-20260506-suppression_logic_review,RUN-MKP017-20260506,MKP017,suppression_logic_review,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP017-20260506-report_metric_tieout,RUN-MKP017-20260506,MKP017,report_metric_tieout,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP017-20260507-row_count_reconciliation,RUN-MKP017-20260507,MKP017,row_count_reconciliation,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP017-20260507-critical_field_presence,RUN-MKP017-20260507,MKP017,critical_field_presence,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP017-20260507-dedupe_key_uniqueness,RUN-MKP017-20260507,MKP017,dedupe_key_uniqueness,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP017-20260507-dwh_load_completeness,RUN-MKP017-20260507,MKP017,dwh_load_completeness,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP017-20260507-suppression_logic_review,RUN-MKP017-20260507,MKP017,suppression_logic_review,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP017-20260507-report_metric_tieout,RUN-MKP017-20260507,MKP017,report_metric_tieout,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP017-20260508-row_count_reconciliation,RUN-MKP017-20260508,MKP017,row_count_reconciliation,No,High,Reporting Analyst,Update wiki with exception handling step
+QC-RUN-MKP017-20260508-critical_field_presence,RUN-MKP017-20260508,MKP017,critical_field_presence,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP017-20260508-dedupe_key_uniqueness,RUN-MKP017-20260508,MKP017,dedupe_key_uniqueness,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP017-20260508-dwh_load_completeness,RUN-MKP017-20260508,MKP017,dwh_load_completeness,No,Medium,Programmer Analyst,Confirm business rule before report release
+QC-RUN-MKP017-20260508-suppression_logic_review,RUN-MKP017-20260508,MKP017,suppression_logic_review,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP017-20260508-report_metric_tieout,RUN-MKP017-20260508,MKP017,report_metric_tieout,No,Critical,Reporting Analyst,Confirm business rule before report release
+QC-RUN-MKP017-20260509-row_count_reconciliation,RUN-MKP017-20260509,MKP017,row_count_reconciliation,No,High,Programmer Analyst,Confirm business rule before report release
+QC-RUN-MKP017-20260509-critical_field_presence,RUN-MKP017-20260509,MKP017,critical_field_presence,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP017-20260509-dedupe_key_uniqueness,RUN-MKP017-20260509,MKP017,dedupe_key_uniqueness,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP017-20260509-dwh_load_completeness,RUN-MKP017-20260509,MKP017,dwh_load_completeness,No,High,Reporting Analyst,Investigate source file variance
+QC-RUN-MKP017-20260509-suppression_logic_review,RUN-MKP017-20260509,MKP017,suppression_logic_review,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP017-20260509-report_metric_tieout,RUN-MKP017-20260509,MKP017,report_metric_tieout,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP018-20260421-row_count_reconciliation,RUN-MKP018-20260421,MKP018,row_count_reconciliation,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP018-20260421-critical_field_presence,RUN-MKP018-20260421,MKP018,critical_field_presence,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP018-20260421-dedupe_key_uniqueness,RUN-MKP018-20260421,MKP018,dedupe_key_uniqueness,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP018-20260421-dwh_load_completeness,RUN-MKP018-20260421,MKP018,dwh_load_completeness,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP018-20260421-suppression_logic_review,RUN-MKP018-20260421,MKP018,suppression_logic_review,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP018-20260421-report_metric_tieout,RUN-MKP018-20260421,MKP018,report_metric_tieout,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP018-20260428-row_count_reconciliation,RUN-MKP018-20260428,MKP018,row_count_reconciliation,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP018-20260428-critical_field_presence,RUN-MKP018-20260428,MKP018,critical_field_presence,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP018-20260428-dedupe_key_uniqueness,RUN-MKP018-20260428,MKP018,dedupe_key_uniqueness,Yes,None,Programmer Analyst,Passed threshold
+QC-RUN-MKP018-20260428-dwh_load_completeness,RUN-MKP018-20260428,MKP018,dwh_load_completeness,No,Critical,Reporting Analyst,Rerun DWH load and capture tieout
+QC-RUN-MKP018-20260428-suppression_logic_review,RUN-MKP018-20260428,MKP018,suppression_logic_review,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP018-20260428-report_metric_tieout,RUN-MKP018-20260428,MKP018,report_metric_tieout,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP018-20260505-row_count_reconciliation,RUN-MKP018-20260505,MKP018,row_count_reconciliation,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP018-20260505-critical_field_presence,RUN-MKP018-20260505,MKP018,critical_field_presence,Yes,None,Reporting Analyst,Passed threshold
+QC-RUN-MKP018-20260505-dedupe_key_uniqueness,RUN-MKP018-20260505,MKP018,dedupe_key_uniqueness,No,High,SQL Developer,Investigate source file variance
+QC-RUN-MKP018-20260505-dwh_load_completeness,RUN-MKP018-20260505,MKP018,dwh_load_completeness,No,Medium,Programmer Analyst,Update wiki with exception handling step
+QC-RUN-MKP018-20260505-suppression_logic_review,RUN-MKP018-20260505,MKP018,suppression_logic_review,Yes,None,SQL Developer,Passed threshold
+QC-RUN-MKP018-20260505-report_metric_tieout,RUN-MKP018-20260505,MKP018,report_metric_tieout,Yes,None,SQL Developer,Passed threshold

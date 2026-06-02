@@ -1,0 +1,76 @@
+report_id,run_id,process_id,report_name,tableau_extract_status,metric_tieout_status,stakeholder_feedback,minor_enhancement,release_decision
+RPT-RUN-MKP002-20260420,RUN-MKP002-20260420,MKP002,Travel and Leisure campaign performance workbook,Refreshed,Needs review,Clarify suppression count,Rename KPI label,Hold
+RPT-RUN-MKP002-20260423,RUN-MKP002-20260423,MKP002,Travel and Leisure campaign performance workbook,Refreshed,Needs review,Clarify suppression count,Add prior-week variance,Hold
+RPT-RUN-MKP002-20260425,RUN-MKP002-20260425,MKP002,Travel and Leisure campaign performance workbook,Refreshed,Needs review,Add notes on match rate,Add prior-week variance,Hold
+RPT-RUN-MKP002-20260503,RUN-MKP002-20260503,MKP002,Travel and Leisure campaign performance workbook,Refreshed,Needs review,Clarify suppression count,Rename KPI label,Hold
+RPT-RUN-MKP003-20260430,RUN-MKP003-20260430,MKP003,Financial Services campaign performance workbook,Refreshed,Needs review,Clarify suppression count,Add prior-week variance,Hold
+RPT-RUN-MKP003-20260503,RUN-MKP003-20260503,MKP003,Financial Services campaign performance workbook,Refreshed,Needs review,Hold for QC fix,Rename KPI label,Hold
+RPT-RUN-MKP005-20260421,RUN-MKP005-20260421,MKP005,Telecom campaign performance workbook,Refreshed,Needs review,Hold for QC fix,No change,Hold
+RPT-RUN-MKP005-20260505,RUN-MKP005-20260505,MKP005,Telecom campaign performance workbook,Refreshed,Needs review,Add notes on match rate,Add campaign filter,Hold
+RPT-RUN-MKP007-20260509,RUN-MKP007-20260509,MKP007,Financial Services campaign performance workbook,Refreshed,Needs review,Clarify suppression count,Add campaign filter,Hold
+RPT-RUN-MKP008-20260424,RUN-MKP008-20260424,MKP008,Insurance campaign performance workbook,Refreshed,Needs review,Clarify suppression count,Add prior-week variance,Hold
+RPT-RUN-MKP008-20260505,RUN-MKP008-20260505,MKP008,Insurance campaign performance workbook,Refreshed,Needs review,Ready for client send,Rename KPI label,Hold
+RPT-RUN-MKP009-20260430,RUN-MKP009-20260430,MKP009,Telecom campaign performance workbook,Refreshed,Needs review,Clarify suppression count,Add campaign filter,Hold
+RPT-RUN-MKP010-20260501,RUN-MKP010-20260501,MKP010,Travel and Leisure campaign performance workbook,Refreshed,Needs review,Add notes on match rate,No change,Hold
+RPT-RUN-MKP010-20260508,RUN-MKP010-20260508,MKP010,Travel and Leisure campaign performance workbook,Refreshed,Needs review,Clarify suppression count,Rename KPI label,Hold
+RPT-RUN-MKP012-20260423,RUN-MKP012-20260423,MKP012,Insurance campaign performance workbook,Refreshed,Needs review,Add notes on match rate,Rename KPI label,Hold
+RPT-RUN-MKP012-20260426,RUN-MKP012-20260426,MKP012,Insurance campaign performance workbook,Refreshed,Needs review,Hold for QC fix,No change,Hold
+RPT-RUN-MKP012-20260429,RUN-MKP012-20260429,MKP012,Insurance campaign performance workbook,Refreshed,Needs review,Clarify suppression count,Rename KPI label,Hold
+RPT-RUN-MKP012-20260503,RUN-MKP012-20260503,MKP012,Insurance campaign performance workbook,Refreshed,Needs review,Clarify suppression count,Rename KPI label,Hold
+RPT-RUN-MKP012-20260504,RUN-MKP012-20260504,MKP012,Insurance campaign performance workbook,Refreshed,Needs review,Clarify suppression count,Add prior-week variance,Hold
+RPT-RUN-MKP012-20260505,RUN-MKP012-20260505,MKP012,Insurance campaign performance workbook,Refreshed,Needs review,Add notes on match rate,No change,Hold
+RPT-RUN-MKP012-20260508,RUN-MKP012-20260508,MKP012,Insurance campaign performance workbook,Refreshed,Needs review,Add notes on match rate,Add prior-week variance,Hold
+RPT-RUN-MKP012-20260509,RUN-MKP012-20260509,MKP012,Insurance campaign performance workbook,Refreshed,Needs review,Add notes on match rate,Add prior-week variance,Hold
+RPT-RUN-MKP013-20260501,RUN-MKP013-20260501,MKP013,Telecom campaign performance workbook,Refreshed,Needs review,Ready for client send,Add campaign filter,Hold
+RPT-RUN-MKP014-20260421,RUN-MKP014-20260421,MKP014,Travel and Leisure campaign performance workbook,Refreshed,Needs review,Add notes on match rate,Add campaign filter,Hold
+RPT-RUN-MKP014-20260501,RUN-MKP014-20260501,MKP014,Travel and Leisure campaign performance workbook,Refreshed,Needs review,Ready for client send,No change,Hold
+RPT-RUN-MKP015-20260421,RUN-MKP015-20260421,MKP015,Financial Services campaign performance workbook,Refreshed,Needs review,Ready for client send,No change,Hold
+RPT-RUN-MKP016-20260429,RUN-MKP016-20260429,MKP016,Insurance campaign performance workbook,Refreshed,Needs review,Hold for QC fix,No change,Hold
+RPT-RUN-MKP016-20260506,RUN-MKP016-20260506,MKP016,Insurance campaign performance workbook,Refreshed,Needs review,Clarify suppression count,No change,Hold
+RPT-RUN-MKP017-20260420,RUN-MKP017-20260420,MKP017,Telecom campaign performance workbook,Refreshed,Needs review,Hold for QC fix,No change,Hold
+RPT-RUN-MKP017-20260421,RUN-MKP017-20260421,MKP017,Telecom campaign performance workbook,Refreshed,Needs review,Hold for QC fix,No change,Hold
+RPT-RUN-MKP017-20260424,RUN-MKP017-20260424,MKP017,Telecom campaign performance workbook,Refreshed,Needs review,Clarify suppression count,No change,Hold
+RPT-RUN-MKP017-20260501,RUN-MKP017-20260501,MKP017,Telecom campaign performance workbook,Refreshed,Needs review,Add notes on match rate,Add campaign filter,Hold
+RPT-RUN-MKP017-20260505,RUN-MKP017-20260505,MKP017,Telecom campaign performance workbook,Refreshed,Needs review,Ready for client send,No change,Hold
+RPT-RUN-MKP017-20260509,RUN-MKP017-20260509,MKP017,Telecom campaign performance workbook,Refreshed,Needs review,Add notes on match rate,No change,Hold
+RPT-RUN-MKP018-20260428,RUN-MKP018-20260428,MKP018,Travel and Leisure campaign performance workbook,Refreshed,Needs review,Clarify suppression count,No change,Hold
+RPT-RUN-MKP018-20260505,RUN-MKP018-20260505,MKP018,Travel and Leisure campaign performance workbook,Refreshed,Needs review,Ready for client send,Add campaign filter,Hold
+RPT-RUN-MKP002-20260424,RUN-MKP002-20260424,MKP002,Travel and Leisure campaign performance workbook,Refreshed,Pass,Clarify suppression count,No change,Internal review
+RPT-RUN-MKP002-20260427,RUN-MKP002-20260427,MKP002,Travel and Leisure campaign performance workbook,Refreshed,Pass,Hold for QC fix,Add prior-week variance,Internal review
+RPT-RUN-MKP002-20260508,RUN-MKP002-20260508,MKP002,Travel and Leisure campaign performance workbook,Refreshed,Pass,Clarify suppression count,Rename KPI label,Release
+RPT-RUN-MKP003-20260502,RUN-MKP003-20260502,MKP003,Financial Services campaign performance workbook,Refreshed,Pass,Hold for QC fix,Add campaign filter,Release
+RPT-RUN-MKP003-20260505,RUN-MKP003-20260505,MKP003,Financial Services campaign performance workbook,Refreshed,Pass,Ready for client send,Rename KPI label,Internal review
+RPT-RUN-MKP004-20260421,RUN-MKP004-20260421,MKP004,Insurance campaign performance workbook,Refreshed,Pass,Add notes on match rate,Rename KPI label,Internal review
+RPT-RUN-MKP004-20260505,RUN-MKP004-20260505,MKP004,Insurance campaign performance workbook,Refreshed,Pass,Add notes on match rate,Rename KPI label,Internal review
+RPT-RUN-MKP005-20260428,RUN-MKP005-20260428,MKP005,Telecom campaign performance workbook,Refreshed,Pass,Add notes on match rate,Add campaign filter,Release
+RPT-RUN-MKP006-20260421,RUN-MKP006-20260421,MKP006,Travel and Leisure campaign performance workbook,Refreshed,Pass,Add notes on match rate,Rename KPI label,Internal review
+RPT-RUN-MKP006-20260504,RUN-MKP006-20260504,MKP006,Travel and Leisure campaign performance workbook,Refreshed,Pass,Ready for client send,Add campaign filter,Release
+RPT-RUN-MKP007-20260423,RUN-MKP007-20260423,MKP007,Financial Services campaign performance workbook,Refreshed,Pass,Ready for client send,Add prior-week variance,Release
+RPT-RUN-MKP007-20260424,RUN-MKP007-20260424,MKP007,Financial Services campaign performance workbook,Refreshed,Pass,Add notes on match rate,Add campaign filter,Release
+RPT-RUN-MKP007-20260501,RUN-MKP007-20260501,MKP007,Financial Services campaign performance workbook,Refreshed,Pass,Ready for client send,Add campaign filter,Internal review
+RPT-RUN-MKP007-20260503,RUN-MKP007-20260503,MKP007,Financial Services campaign performance workbook,Refreshed,Pass,Add notes on match rate,No change,Release
+RPT-RUN-MKP008-20260420,RUN-MKP008-20260420,MKP008,Insurance campaign performance workbook,Refreshed,Pass,Add notes on match rate,Add campaign filter,Release
+RPT-RUN-MKP008-20260425,RUN-MKP008-20260425,MKP008,Insurance campaign performance workbook,Refreshed,Pass,Add notes on match rate,Rename KPI label,Internal review
+RPT-RUN-MKP008-20260501,RUN-MKP008-20260501,MKP008,Insurance campaign performance workbook,Refreshed,Pass,Hold for QC fix,No change,Release
+RPT-RUN-MKP009-20260422,RUN-MKP009-20260422,MKP009,Telecom campaign performance workbook,Refreshed,Pass,Clarify suppression count,Rename KPI label,Internal review
+RPT-RUN-MKP009-20260426,RUN-MKP009-20260426,MKP009,Telecom campaign performance workbook,Refreshed,Pass,Add notes on match rate,No change,Release
+RPT-RUN-MKP009-20260502,RUN-MKP009-20260502,MKP009,Telecom campaign performance workbook,Refreshed,Pass,Clarify suppression count,Add campaign filter,Release
+RPT-RUN-MKP009-20260505,RUN-MKP009-20260505,MKP009,Telecom campaign performance workbook,Refreshed,Pass,Add notes on match rate,Add prior-week variance,Release
+RPT-RUN-MKP010-20260421,RUN-MKP010-20260421,MKP010,Travel and Leisure campaign performance workbook,Refreshed,Pass,Clarify suppression count,Add prior-week variance,Release
+RPT-RUN-MKP010-20260424,RUN-MKP010-20260424,MKP010,Travel and Leisure campaign performance workbook,Refreshed,Pass,Hold for QC fix,Add campaign filter,Release
+RPT-RUN-MKP010-20260428,RUN-MKP010-20260428,MKP010,Travel and Leisure campaign performance workbook,Refreshed,Pass,Hold for QC fix,No change,Internal review
+RPT-RUN-MKP010-20260505,RUN-MKP010-20260505,MKP010,Travel and Leisure campaign performance workbook,Refreshed,Pass,Ready for client send,No change,Internal review
+RPT-RUN-MKP011-20260505,RUN-MKP011-20260505,MKP011,Financial Services campaign performance workbook,Refreshed,Pass,Hold for QC fix,No change,Internal review
+RPT-RUN-MKP012-20260424,RUN-MKP012-20260424,MKP012,Insurance campaign performance workbook,Refreshed,Pass,Add notes on match rate,No change,Release
+RPT-RUN-MKP014-20260428,RUN-MKP014-20260428,MKP014,Travel and Leisure campaign performance workbook,Refreshed,Pass,Add notes on match rate,Rename KPI label,Release
+RPT-RUN-MKP014-20260508,RUN-MKP014-20260508,MKP014,Travel and Leisure campaign performance workbook,Refreshed,Pass,Add notes on match rate,Rename KPI label,Release
+RPT-RUN-MKP015-20260428,RUN-MKP015-20260428,MKP015,Financial Services campaign performance workbook,Refreshed,Pass,Add notes on match rate,Add campaign filter,Release
+RPT-RUN-MKP015-20260505,RUN-MKP015-20260505,MKP015,Financial Services campaign performance workbook,Refreshed,Pass,Add notes on match rate,Add prior-week variance,Release
+RPT-RUN-MKP016-20260420,RUN-MKP016-20260420,MKP016,Insurance campaign performance workbook,Refreshed,Pass,Add notes on match rate,Rename KPI label,Internal review
+RPT-RUN-MKP016-20260427,RUN-MKP016-20260427,MKP016,Insurance campaign performance workbook,Refreshed,Pass,Add notes on match rate,Add prior-week variance,Release
+RPT-RUN-MKP016-20260501,RUN-MKP016-20260501,MKP016,Insurance campaign performance workbook,Refreshed,Pass,Clarify suppression count,Add prior-week variance,Internal review
+RPT-RUN-MKP016-20260503,RUN-MKP016-20260503,MKP016,Insurance campaign performance workbook,Refreshed,Pass,Hold for QC fix,Add campaign filter,Internal review
+RPT-RUN-MKP016-20260508,RUN-MKP016-20260508,MKP016,Insurance campaign performance workbook,Refreshed,Pass,Clarify suppression count,No change,Release
+RPT-RUN-MKP017-20260423,RUN-MKP017-20260423,MKP017,Telecom campaign performance workbook,Refreshed,Pass,Add notes on match rate,Add prior-week variance,Release
+RPT-RUN-MKP017-20260425,RUN-MKP017-20260425,MKP017,Telecom campaign performance workbook,Refreshed,Pass,Clarify suppression count,Add prior-week variance,Internal review
+RPT-RUN-MKP017-20260427,RUN-MKP017-20260427,MKP017,Telecom campaign performance workbook,Refreshed,Pass,Hold for QC fix,No change,Release

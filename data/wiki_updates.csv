@@ -1,0 +1,19 @@
+doc_id,process_id,wiki_page,last_updated_days,missing_steps,owner,update_priority
+DOC-MKP001,MKP001,Prospect file intake SOP for Telecom,11,4,Data Processing,Low
+DOC-MKP002,MKP002,Trigger append SOP for Travel and Leisure,80,6,Analytics,High
+DOC-MKP003,MKP003,Audience build SOP for Financial Services,75,5,Reporting,High
+DOC-MKP004,MKP004,DWH load SOP for Insurance,91,2,Client Success,High
+DOC-MKP005,MKP005,Client report SOP for Telecom,16,2,Campaign Ops,Medium
+DOC-MKP006,MKP006,Prospect file intake SOP for Travel and Leisure,29,3,Data Processing,Medium
+DOC-MKP007,MKP007,Trigger append SOP for Financial Services,43,4,Analytics,Low
+DOC-MKP008,MKP008,Audience build SOP for Insurance,60,1,Reporting,High
+DOC-MKP009,MKP009,DWH load SOP for Telecom,59,2,Client Success,High
+DOC-MKP010,MKP010,Client report SOP for Travel and Leisure,67,6,Campaign Ops,High
+DOC-MKP011,MKP011,Prospect file intake SOP for Financial Services,44,2,Data Processing,Medium
+DOC-MKP012,MKP012,Trigger append SOP for Insurance,11,2,Analytics,Medium
+DOC-MKP013,MKP013,Audience build SOP for Telecom,33,3,Reporting,Medium
+DOC-MKP014,MKP014,DWH load SOP for Travel and Leisure,62,5,Client Success,High
+DOC-MKP015,MKP015,Client report SOP for Financial Services,49,3,Campaign Ops,High
+DOC-MKP016,MKP016,Prospect file intake SOP for Insurance,23,4,Data Processing,Low
+DOC-MKP017,MKP017,Trigger append SOP for Telecom,40,1,Analytics,Medium
+DOC-MKP018,MKP018,Audience build SOP for Travel and Leisure,86,5,Reporting,High
